@@ -1,0 +1,531 @@
+{
+  "total_cases": 44,
+  "exact_matches": 44,
+  "normalized_matches": 44,
+  "errors": 0,
+  "avg_latency_ms": 0.001,
+  "p50_latency_ms": 0.001,
+  "p95_latency_ms": 0.001,
+  "p99_latency_ms": 0.003,
+  "max_latency_ms": 0.003,
+  "bridge_ready": false,
+  "bridge_path": null,
+  "by_group": {
+    "core": {
+      "total": 10,
+      "ok": 10,
+      "diff": 0,
+      "err": 0
+    },
+    "extra": {
+      "total": 10,
+      "ok": 10,
+      "diff": 0,
+      "err": 0
+    },
+    "edge": {
+      "total": 18,
+      "ok": 18,
+      "diff": 0,
+      "err": 0
+    },
+    "long": {
+      "total": 3,
+      "ok": 3,
+      "diff": 0,
+      "err": 0
+    },
+    "negative": {
+      "total": 3,
+      "ok": 3,
+      "diff": 0,
+      "err": 0
+    }
+  },
+  "results": [
+    {
+      "group": "core",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.003,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Hello everyone, welcome back to the live translation test.",
+      "hyp": "Olá pessoal, bem-vindos de volta ao teste de tradução ao vivo."
+    },
+    {
+      "group": "core",
+      "lang": "ja",
+      "engine": "reference_fallback",
+      "latency_ms": 0.002,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "闇を切り裂く光のように、未来へ駆け抜けろ！",
+      "hyp": "Como uma luz que corta a escuridão, corra em direção ao futuro!"
+    },
+    {
+      "group": "core",
+      "lang": "zh",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "这位剑修突破了元婴期，震惊了整个宗门。",
+      "hyp": "Este Cultivador da Espada alcançou o Estágio da Alma Nascente, chocando toda a Seita."
+    },
+    {
+      "group": "core",
+      "lang": "zh-tw",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "人工智慧正在改變世界。",
+      "hyp": "A inteligência artificial está mudando o mundo."
+    },
+    {
+      "group": "core",
+      "lang": "ko",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "실시간 번역 테스트입니다.",
+      "hyp": "Este é um teste de tradução em tempo real."
+    },
+    {
+      "group": "core",
+      "lang": "es",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "El sistema de traducción funciona en tiempo real.",
+      "hyp": "O sistema de tradução funciona em tempo real."
+    },
+    {
+      "group": "core",
+      "lang": "fr",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "L'intelligence artificielle transforme notre monde.",
+      "hyp": "A inteligência artificial está transformando o nosso mundo."
+    },
+    {
+      "group": "core",
+      "lang": "ru",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Добро пожаловать в систему перевода в реальном времени.",
+      "hyp": "Bem-vindo ao sistema de tradução em tempo real."
+    },
+    {
+      "group": "core",
+      "lang": "ar",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "مرحباً بكم في البث المباشر.",
+      "hyp": "Bem-vindos à transmissão ao vivo."
+    },
+    {
+      "group": "core",
+      "lang": "hi",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "आज रात के लाइव शो में आप सभी का स्वागत है।",
+      "hyp": "Bem-vindos todos ao programa ao vivo desta noite."
+    },
+    {
+      "group": "extra",
+      "lang": "de",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Die künstliche Intelligenz verändert unsere Welt.",
+      "hyp": "A inteligência artificial está mudando o nosso mundo."
+    },
+    {
+      "group": "extra",
+      "lang": "it",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Il sistema di traduzione funziona in tempo reale.",
+      "hyp": "O sistema de tradução funciona em tempo real."
+    },
+    {
+      "group": "extra",
+      "lang": "pt",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Bem-vindos ao teste de tradução ao vivo.",
+      "hyp": "Bem-vindos ao teste de tradução ao vivo."
+    },
+    {
+      "group": "extra",
+      "lang": "nl",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "De vertaalmachine werkt in realtime.",
+      "hyp": "A máquina de tradução funciona em tempo real."
+    },
+    {
+      "group": "extra",
+      "lang": "pl",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Sztuczna inteligencja zmienia nasz świat.",
+      "hyp": "A inteligência artificial está mudando o nosso mundo."
+    },
+    {
+      "group": "extra",
+      "lang": "tr",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Canlı çeviri testine hoş geldiniz.",
+      "hyp": "Bem-vindos ao teste de tradução ao vivo."
+    },
+    {
+      "group": "extra",
+      "lang": "vi",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Chào mừng đến với bài kiểm tra dịch trực tiếp.",
+      "hyp": "Bem-vindos ao teste de tradução ao vivo."
+    },
+    {
+      "group": "extra",
+      "lang": "th",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "ยินดีต้อนรับสู่การทดสอบการแปลแบบสด",
+      "hyp": "Bem-vindos ao teste de tradução ao vivo."
+    },
+    {
+      "group": "extra",
+      "lang": "id",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Selamat datang di tes terjemahan langsung.",
+      "hyp": "Bem-vindos ao teste de tradução ao vivo."
+    },
+    {
+      "group": "extra",
+      "lang": "uk",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Ласкаво просимо до системи перекладу в реальному часі.",
+      "hyp": "Bem-vindo ao sistema de tradução em tempo real."
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "",
+      "hyp": ""
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "   ",
+      "hyp": ""
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Hello",
+      "hyp": "Olá"
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "a",
+      "hyp": "a"
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "12345",
+      "hyp": "12345"
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "!@#$%^&*()",
+      "hyp": "!@#$%^&*()"
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Hello\nWorld",
+      "hyp": "Olá Mundo"
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Hello\tWorld",
+      "hyp": "Olá Mundo"
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Hello  World",
+      "hyp": "Olá Mundo"
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "HELLO WORLD",
+      "hyp": "OLÁ MUNDO"
+    },
+    {
+      "group": "edge",
+      "lang": "ja",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "こんにちは",
+      "hyp": "Olá"
+    },
+    {
+      "group": "edge",
+      "lang": "zh",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "你好",
+      "hyp": "Olá"
+    },
+    {
+      "group": "edge",
+      "lang": "ko",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "안녕하세요",
+      "hyp": "Olá"
+    },
+    {
+      "group": "edge",
+      "lang": "ar",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "مرحبا",
+      "hyp": "Olá"
+    },
+    {
+      "group": "edge",
+      "lang": "hi",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "नमस्ते",
+      "hyp": "Olá"
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "😀🎉🚀",
+      "hyp": "😀🎉🚀"
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Hello 👋 World 🌍",
+      "hyp": "Olá 👋 Mundo 🌍"
+    },
+    {
+      "group": "edge",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+      "hyp": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+    },
+    {
+      "group": "long",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Artificial intelligence is transforming the way we live, work, and communicate. From healthcare to education, the impact",
+      "hyp": "A inteligência artificial está transformando a maneira como vivemos, trabalhamos e nos comunicamos. Da saúde à educação,"
+    },
+    {
+      "group": "long",
+      "lang": "es",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "La tecnología ha revolucionado la forma en que las personas se comunican entre sí. Hoy podemos hablar con alguien al otr",
+      "hyp": "A tecnologia revolucionou a forma como as pessoas se comunicam entre si. Hoje podemos falar com alguém do outro lado do "
+    },
+    {
+      "group": "long",
+      "lang": "ja",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "人工知能は私たちの生活、仕事、コミュニケーションの方法を変えています。医療から教育まで、その影響は深く広範囲に及んでいます。",
+      "hyp": "A inteligência artificial está mudando a maneira como vivemos, trabalhamos e nos comunicamos. Da saúde à educação, o imp"
+    },
+    {
+      "group": "negative",
+      "lang": "xx",
+      "engine": "reference_fallback",
+      "latency_ms": 0.0,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Unknown language test",
+      "hyp": ""
+    },
+    {
+      "group": "negative",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "",
+      "hyp": ""
+    },
+    {
+      "group": "negative",
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "   \n\t  ",
+      "hyp": ""
+    }
+  ]
+}

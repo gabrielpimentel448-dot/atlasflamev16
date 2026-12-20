@@ -1,0 +1,79 @@
+{
+  "ai_name": "AtlasFlame AI v11.0 (Hyperion-Ascendant)",
+  "music_lrc_demo": {
+    "input": "/tmp/AtlasFlame_AI_v11/output/demo_musica_original.lrc",
+    "output_lyrics": "/tmp/AtlasFlame_AI_v11/output/demo_musica_ptbr.lrc",
+    "output_srt": "/tmp/AtlasFlame_AI_v11/output/demo_musica_ptbr.srt",
+    "lines_translated": 5,
+    "timed_cues_generated": 5,
+    "bilingual": true
+  },
+  "live_media_14langs_cues": 16,
+  "languages_demonstrated": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fr",
+    "hi",
+    "it",
+    "ja",
+    "ko",
+    "nl",
+    "ru",
+    "tr",
+    "zh",
+    "zh-tw"
+  ],
+  "subtitles_saved": "/tmp/AtlasFlame_AI_v11/output/hyperion_live_media_14langs.srt",
+  "samples": [
+    {
+      "source_label": "TV/Programa Ao Vivo (EN)",
+      "lang": "en",
+      "media_type": "tv_program_live",
+      "tone": "urgent_dramatic",
+      "translated": "Bem-vindos de volta à transmissão ao vivo, temos notícias de última hora hoje à noite.",
+      "latency_ms": 1.391
+    },
+    {
+      "source_label": "Reality TV (EN)",
+      "lang": "en",
+      "media_type": "general_video_audio",
+      "tone": "neutral_informative",
+      "translated": "Eu fiz as malas e cruzei o oceano só para ficar com você.",
+      "latency_ms": 1.317
+    },
+    {
+      "source_label": "Podcast/Áudio (EN)",
+      "lang": "en",
+      "media_type": "tv_program_live",
+      "tone": "conversational_live",
+      "translated": "Muito obrigado por participar do nosso podcast hoje, é uma honra.",
+      "latency_ms": 1.281
+    },
+    {
+      "source_label": "Programa TV (ES)",
+      "lang": "es",
+      "media_type": "tv_program_live",
+      "tone": "conversational_live",
+      "translated": "Boa noite a todos, bem-vindos ao nosso programa ao vivo.",
+      "latency_ms": 1.255
+    },
+    {
+      "source_label": "Anime OST/Música (JA)",
+      "lang": "ja",
+      "media_type": "general_video_audio",
+      "tone": "neutral_informative",
+      "translated": "Como uma luz que corta a escuridão, corra em direção ao futuro!",
+      "latency_ms": 0.846
+    },
+    {
+      "source_label": "K-Pop/Show Ao Vivo (KO)",
+      "lang": "ko",
+      "media_type": "tv_program_live",
+      "tone": "neutral_informative",
+      "translated": "Bem-vindos ao programa ao vivo desta noite.",
+      "latency_ms": 0.87
+    }
+  ]
+}

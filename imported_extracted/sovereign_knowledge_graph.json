@@ -1,0 +1,61 @@
+{
+  "version": "11.0.0",
+  "codename": "Hyperion-Ascendant",
+  "updated_at": "2026-12-18T01:40:11.753106+00:00",
+  "concepts": {
+    "AtlasFlame": {
+      "domain": "ai_system",
+      "translations": {
+        "pt": "AtlasFlame",
+        "en": "AtlasFlame"
+      },
+      "relations": [
+        "uses:Hyperion-Sovereign",
+        "has:9_layers"
+      ]
+    },
+    "Knowledge Graph": {
+      "domain": "ai_architecture",
+      "translations": {
+        "pt": "grafo de conhecimento",
+        "es": "grafo de conocimiento",
+        "fr": "graphe de connaissances"
+      },
+      "relations": [
+        "part_of:Layer_9"
+      ]
+    },
+    "Self-Reflection": {
+      "domain": "ai_architecture",
+      "translations": {
+        "pt": "autorreflexão",
+        "es": "autorreflexión",
+        "ja": "自己省察"
+      },
+      "relations": [
+        "validates:Translation"
+      ]
+    },
+    "SimulStreaming": {
+      "domain": "realtime_voice",
+      "translations": {
+        "pt": "SimulStreaming",
+        "en": "SimulStreaming"
+      },
+      "relations": [
+        "uses:LocalAgreementBuffer"
+      ]
+    },
+    "Zero-Trust": {
+      "domain": "security",
+      "translations": {
+        "pt": "zero-trust",
+        "en": "zero-trust"
+      },
+      "relations": [
+        "enforces:Ed25519",
+        "enforces:AES-256-GCM"
+      ]
+    }
+  }
+}

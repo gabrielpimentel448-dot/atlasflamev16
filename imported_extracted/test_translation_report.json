@@ -1,0 +1,114 @@
+{
+  "total_cases": 10,
+  "exact_matches": 10,
+  "normalized_matches": 10,
+  "errors": 0,
+  "avg_latency_ms": 0.001,
+  "p50_latency_ms": 0.001,
+  "p95_latency_ms": 0.003,
+  "max_latency_ms": 0.003,
+  "bridge_ready": false,
+  "bridge_path": null,
+  "results": [
+    {
+      "lang": "en",
+      "engine": "reference_fallback",
+      "latency_ms": 0.003,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Hello everyone, welcome back to the live translation test.",
+      "hyp": "Olá pessoal, bem-vindos de volta ao teste de tradução ao vivo."
+    },
+    {
+      "lang": "ja",
+      "engine": "reference_fallback",
+      "latency_ms": 0.002,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "闇を切り裂く光のように、未来へ駆け抜けろ！",
+      "hyp": "Como uma luz que corta a escuridão, corra em direção ao futuro!"
+    },
+    {
+      "lang": "zh",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "这位剑修突破了元婴期，震惊了整个宗门。",
+      "hyp": "Este Cultivador da Espada alcançou o Estágio da Alma Nascente, chocando toda a Seita."
+    },
+    {
+      "lang": "zh-tw",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "人工智慧正在改變世界。",
+      "hyp": "A inteligência artificial está mudando o mundo."
+    },
+    {
+      "lang": "ko",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "실시간 번역 테스트입니다.",
+      "hyp": "Este é um teste de tradução em tempo real."
+    },
+    {
+      "lang": "es",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "El sistema de traducción funciona en tiempo real.",
+      "hyp": "O sistema de tradução funciona em tempo real."
+    },
+    {
+      "lang": "fr",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "L'intelligence artificielle transforme notre monde.",
+      "hyp": "A inteligência artificial está transformando o nosso mundo."
+    },
+    {
+      "lang": "ru",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "Добро пожаловать в систему перевода в реальном времени.",
+      "hyp": "Bem-vindo ao sistema de tradução em tempo real."
+    },
+    {
+      "lang": "ar",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "مرحباً بكم في البث المباشر.",
+      "hyp": "Bem-vindos à transmissão ao vivo."
+    },
+    {
+      "lang": "hi",
+      "engine": "reference_fallback",
+      "latency_ms": 0.001,
+      "exact_match": true,
+      "normalized_match": true,
+      "error": "",
+      "src": "आज रात के लाइव शो में आप सभी का स्वागत है।",
+      "hyp": "Bem-vindos todos ao programa ao vivo desta noite."
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+[Unit]
+Description=AtlasFlame AI v4.5 (Ignis-Aegis) — Serviço Linux Eco para Notebook (Watchdog + Cofre AEAD + Watch-Folder)
+After=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory=%h/AtlasFlame_AI_v45
+ExecStart=/usr/bin/python3 %h/AtlasFlame_AI_v45/atlasflame_cli.py --profile notebook_linux_eco daemon
+Restart=always
+RestartSec=4
+Nice=10
+CPUQuota=65%
+MemoryMax=1536M
+Environment=PYTHONUNBUFFERED=1
+Environment=OMP_NUM_THREADS=2
+Environment=OPENBLAS_NUM_THREADS=2
+
+[Install]
+WantedBy=default.target

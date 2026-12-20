@@ -1,0 +1,25 @@
+[Script Info]
+Title: Legendas IA PT-BR (Sistema Integrado v3.0)
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,22,&H00FFFFFF,&H00B8C4D9,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,28,1
+Style: Original,DejaVu Sans,16,&H00B8C4D9,&H00FFFFFF,&H00000000,&H80000000,0,-1,0,0,100,100,0,0,1,1,1,2,30,30,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:01.00,0:00:05.16,Default,,0,0,0,,Dançando ao luar enquanto a cidade dorme.
+Dialogue: 0,0:00:01.00,0:00:05.16,Original,,0,0,0,,Dancing in the moonlight while the city sleeps.
+Dialogue: 1,0:00:05.20,0:00:09.46,Default,,0,0,0,,Cada batida do coração chama o seu nome pela noite silenciosa.
+Dialogue: 0,0:00:05.20,0:00:09.46,Original,,0,0,0,,Every heartbeat calls your name across the silent night.
+Dialogue: 1,0:00:09.50,0:00:13.96,Default,,0,0,0,,Erga-se das cinzas e incendeie o céu com fogo.
+Dialogue: 0,0:00:09.50,0:00:13.96,Original,,0,0,0,,Rise from the ashes and ignite the sky with fire.
+Dialogue: 1,0:00:14.00,0:00:18.46,Default,,0,0,0,,Aumente o grave e sinta o ritmo tomar conta.
+Dialogue: 0,0:00:14.00,0:00:18.46,Original,,0,0,0,,Turn up the bass and feel the rhythm taking over.
+Dialogue: 1,0:00:18.50,0:00:21.96,Default,,0,0,0,,Mesmo quando as luzes se apagarem, nossa melodia continuará viva.
+Dialogue: 0,0:00:18.50,0:00:21.96,Original,,0,0,0,,Even when the lights go out, our melody will stay alive.

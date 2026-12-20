@@ -1,0 +1,183 @@
+{
+  "version": "13.0-motog60-android11-atlasflame",
+  "subtitles": {
+    "auto_activate_on_connect": true,
+    "enabled": true,
+    "bilingual": false,
+    "default_source_lang": "auto",
+    "default_target_lang": "pt-BR",
+    "max_lines": 2,
+    "auto_hide_sec": 6,
+    "position": "bottom",
+    "font_size_sp": 18,
+    "text_color": "#FFFFFF",
+    "bg_opacity_pct": 75,
+    "force_all_to_ptbr": true
+  },
+  "audio_pipeline": {
+    "sample_rate_hz": 16000,
+    "channels": 1,
+    "chunk_duration_sec": 1.8,
+    "overlap_ms": 300,
+    "vad_rms_threshold": 240,
+    "high_pass_120hz": true,
+    "software_gain": 1.1
+  },
+  "ai_routing": {
+    "primary_engine": "atlasflame_v11_ascendant",
+    "auto_fallback": true,
+    "fallback_chain": [
+      "atlasflame_v11_ascendant",
+      "gemini",
+      "groq",
+      "deepseek_openai",
+      "index_translate",
+      "ollama_local",
+      "offline_whisper",
+      "sqlite_polyglot_db"
+    ],
+    "domain_profile": "anime",
+    "use_translation_memory_cache": true,
+    "context_window_lines": 4,
+    "providers": {
+      "gemini": {
+        "model": "gemini-2.5-flash",
+        "fallback_model": "gemini-2.0-flash",
+        "temperature": 0.15,
+        "supports_direct_audio": true
+      },
+      "groq": {
+        "stt_model": "whisper-large-v3-turbo",
+        "llm_model": "llama-3.3-70b-versatile",
+        "api_base": "https://api.groq.com/openai/v1"
+      },
+      "deepseek_openai": {
+        "api_base": "https://api.openai.com/v1",
+        "llm_model": "gpt-4o-mini",
+        "stt_model": "whisper-1"
+      },
+      "index_translate": {
+        "api_base": "https://api.bilibili.com/x/ai/translate/v1",
+        "note": "Compativel com padrao OpenAI / Bilibili Index-Translate"
+      },
+      "ollama_local": {
+        "api_base": "http://127.0.0.1:11434/v1",
+        "llm_model": "qwen2.5:7b"
+      },
+      "offline_whisper": {
+        "model_size": "base",
+        "compute_type": "int8",
+        "device": "cpu"
+      },
+      "atlasflame_v10_omni": {
+        "enabled": true,
+        "codename": "Hyperion-Omni",
+        "profile": "hyperion_omni_v10",
+        "weights_path": "atlasflame_v10/output/training/atlasflame_hyperion_v10.npz",
+        "languages_supported": 17,
+        "target_lang": "pt-BR",
+        "self_reflection_enabled": true,
+        "always_on": true
+      },
+      "atlasflame_v11_ascendant": {
+        "enabled": true,
+        "codename": "Hyperion-Ascendant",
+        "profile": "hyperion_ascendant_v11",
+        "weights_path": "atlasflame_v11/output/training/atlasflame_hyperion_v11.npz",
+        "languages_supported": 17,
+        "distilled_pairs": 450,
+        "target_lang": "pt-BR",
+        "self_reflection_enabled": true,
+        "always_on": true
+      }
+    }
+  },
+  "supported_languages": [
+    {
+      "code": "pt-BR",
+      "name": "Português (Brasil)",
+      "native": "Português",
+      "tts_locale": "pt-BR"
+    },
+    {
+      "code": "en",
+      "name": "Inglês",
+      "native": "English",
+      "tts_locale": "en-US"
+    },
+    {
+      "code": "zh",
+      "name": "Chinês (Mandarim)",
+      "native": "中文 (简体)",
+      "tts_locale": "zh-CN"
+    },
+    {
+      "code": "ja",
+      "name": "Japonês",
+      "native": "日本語",
+      "tts_locale": "ja-JP"
+    },
+    {
+      "code": "ko",
+      "name": "Coreano",
+      "native": "한국어",
+      "tts_locale": "ko-KR"
+    }
+  ],
+  "security": {
+    "e2ee_aes256_gcm": true,
+    "hmac_sha256_auth": true,
+    "lan_only_firewall": true,
+    "max_auth_failures_before_ban": 5,
+    "ban_duration_sec": 900,
+    "zero_log_disk": false
+  },
+  "always_on_wifi": {
+    "enabled": true,
+    "wifi_high_perf_lock": true,
+    "auto_discovery_udp_port": 8766,
+    "websocket_port": 8765,
+    "keepalive_ping_sec": 4,
+    "auto_reconnect_ms": 1200,
+    "background_24_7": true
+  },
+  "tv_background_global": {
+    "enabled": true,
+    "translate_all_apps": true,
+    "supported_sources": [
+      "tv_ao_vivo",
+      "youtube",
+      "iptv",
+      "bilibili",
+      "streaming",
+      "videos_locais"
+    ],
+    "overlay_non_intrusive_dpad": true,
+    "tv_overscan_safe_margin_dp": 42,
+    "prevent_doze_whitelist": true,
+    "wakelock_partial": true,
+    "wifi_low_latency_lock": true,
+    "auto_restart_on_task_removed": true,
+    "dpad_zero_focus_steal": true
+  },
+  "mobile_android11_profile": {
+    "device": "Motorola Moto G60 (Android 11 / API 30)",
+    "enabled": true,
+    "internal_audio_capture": true,
+    "microphone_fallback": true,
+    "touch_draggable_subtitles": true,
+    "portrait_and_landscape": true,
+    "translate_all_apps": true,
+    "supported_apps": [
+      "YouTube",
+      "TikTok",
+      "Bilibili",
+      "IPTV",
+      "Netflix/Streaming",
+      "Navegador",
+      "Jogos",
+      "Videos Locais"
+    ],
+    "ram_profile": "6GB_high_performance_120hz"
+  }
+}

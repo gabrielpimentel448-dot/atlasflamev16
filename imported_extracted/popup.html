@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <style>
+    body { width: 310px; margin: 0; padding: 14px; background: #0f172a; color: #f8fafc; font-family: system-ui, sans-serif; font-size: 13px; }
+    h1 { font-size: 15px; margin: 0 0 10px 0; }
+    label { display: block; margin-bottom: 8px; }
+    input[type="text"], select { width: 100%; margin-top: 3px; padding: 6px; border-radius: 6px; border: 1px solid #334155; background: #1e293b; color: #f8fafc; box-sizing: border-box; }
+    .row { display: flex; gap: 8px; margin-top: 10px; }
+    button { flex: 1; padding: 8px; border: none; border-radius: 6px; font-weight: 700; cursor: pointer; background: #38bdf8; color: #082f49; }
+    button.sec { background: #334155; color: #f8fafc; }
+    #msg { margin-top: 8px; color: #94a3b8; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <h1>IA Open-Source Translator</h1>
+  <label>Endpoint Local:<input id="endpoint" type="text" value="http://localhost:8080/translate" /></label>
+  <label>Motor:
+    <select id="engine">
+      <option value="argos">Argos Translate (CPU Offline)</option>
+      <option value="nllb">Meta NLLB-200</option>
+      <option value="opus">OPUS-MT / Marian</option>
+      <option value="ollama">Ollama LLM Local</option>
+      <option value="hunyuan_mt">Tencent HY-MT1.5</option>
+    </select>
+  </label>
+  <div class="row">
+    <label style="flex:1;">Origem:<input id="source" type="text" value="en" /></label>
+    <label style="flex:1;">Destino:<input id="target" type="text" value="pt" /></label>
+  </div>
+  <label><input id="bilingual" type="checkbox" checked /> Modo bilíngue (manter original)</label>
+  <label><input id="watchDynamic" type="checkbox" /> Observar conteúdo dinâmico (SPA)</label>
+  <div class="row">
+    <button id="translatePageBtn">Traduzir Página</button>
+    <button id="undoBtn" class="sec">Restaurar</button>
+  </div>
+  <div id="msg">Configure sua API local e clique em Traduzir.</div>
+  <script src="popup.js"></script>
+</body>
+</html>

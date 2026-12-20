@@ -1,0 +1,53 @@
+# Configuração Pronta de Treinamento Transformer NMT — OpenNMT-py / Eole
+save_data: ./run_opennmt/vocab_dump
+src_vocab: ./run_opennmt/vocab.src
+tgt_vocab: ./run_opennmt/vocab.tgt
+share_vocab: true
+overwrite: true
+
+data:
+  corpus_1:
+    path_src: ./prepared_corpus/train.src
+    path_tgt: ./prepared_corpus/train.tgt
+    transforms: [sentencepiece, filtertoolong]
+    weight: 1
+  valid:
+    path_src: ./prepared_corpus/val.src
+    path_tgt: ./prepared_corpus/val.tgt
+    transforms: [sentencepiece]
+
+src_subword_model: ./run_opennmt/spm.model
+tgt_subword_model: ./run_opennmt/spm.model
+src_seq_length: 150
+tgt_seq_length: 150
+
+encoder_type: transformer
+decoder_type: transformer
+position_encoding: true
+enc_layers: 6
+dec_layers: 6
+heads: 8
+hidden_size: 512
+word_vec_size: 512
+transformer_ff: 2048
+dropout_steps: [0]
+dropout: [0.1]
+attention_dropout: [0.1]
+
+optim: adam
+adam_beta2: 0.998
+decay_method: noam
+warmup_steps: 4000
+learning_rate: 2.0
+batch_type: tokens
+batch_size: 4096
+valid_batch_size: 2048
+accum_count: [2]
+label_smoothing: 0.1
+
+save_model: ./run_opennmt/model_transformer
+save_checkpoint_steps: 2500
+valid_steps: 1000
+train_steps: 50000
+world_size: 1
+gpu_ranks: [0]

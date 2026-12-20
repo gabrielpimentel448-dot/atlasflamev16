@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "titulo": "Catálogo de Projetos Open-Source de IA para Tradução (Foco em Chinês)",
+    "total_repositorios": 17,
+    "categorias": 3
+  },
+  "categorias": {
+    "01_modelos_chineses": [
+      {
+        "nome": "Hy-MT",
+        "organizacao": "Tencent-Hunyuan",
+        "url": "https://github.com/Tencent-Hunyuan/Hy-MT.git",
+        "foco": "Tradução dedicada (33 idiomas + 5 línguas/dialetos chineses) com glossário e preservação de tags",
+        "stack": [
+          "Python",
+          "PyTorch",
+          "vLLM",
+          "TensorRT-LLM"
+        ]
+      },
+      {
+        "nome": "SakuraLLM",
+        "organizacao": "SakuraLLM",
+        "url": "https://github.com/SakuraLLM/SakuraLLM.git",
+        "foco": "Tradução literária de Light Novels, Webnovels e Galgames (JP/ZH) com dicionário de termos",
+        "stack": [
+          "Python",
+          "GGUF",
+          "llama.cpp",
+          "Qwen"
+        ]
+      },
+      {
+        "nome": "awesome-chinese-ai-models",
+        "organizacao": "TheRouter-ai",
+        "url": "https://github.com/TheRouter-ai/awesome-chinese-ai-models.git",
+        "foco": "Curadoria do ecossistema chinês de LLMs abertos (Qwen, DeepSeek, GLM)",
+        "stack": [
+          "Markdown",
+          "Hugging Face",
+          "ModelScope"
+        ]
+      }
+    ],
+    "02_motores_nmt": [
+      {
+        "nome": "CTranslate2",
+        "organizacao": "OpenNMT",
+        "url": "https://github.com/OpenNMT/CTranslate2.git",
+        "foco": "Motor de inferência C++/Python ultrarrápido com quantização INT8/INT4 para Transformers",
+        "stack": [
+          "C++",
+          "Python"
+        ]
+      },
+      {
+        "nome": "seamless_communication",
+        "organizacao": "facebookresearch",
+        "url": "https://github.com/facebookresearch/seamless_communication.git",
+        "foco": "Tradução multimodal (voz-voz, voz-texto, texto-texto) para quase 100 idiomas",
+        "stack": [
+          "Python",
+          "PyTorch",
+          "C++"
+        ]
+      },
+      {
+        "nome": "fairseq",
+        "organizacao": "facebookresearch",
+        "url": "https://github.com/facebookresearch/fairseq.git",
+        "foco": "Treinamento e inferência Seq2Seq (base de NLLB-200 e M2M100)",
+        "stack": [
+          "Python",
+          "PyTorch"
+        ]
+      },
+      {
+        "nome": "Opus-MT",
+        "organizacao": "Helsinki-NLP",
+        "url": "https://github.com/Helsinki-NLP/Opus-MT.git",
+        "foco": "Modelos leves MarianMT pré-treinados por par de idiomas",
+        "stack": [
+          "C++",
+          "Python",
+          "MarianMT"
+        ]
+      },
+      {
+        "nome": "LibreTranslate",
+        "organizacao": "LibreTranslate",
+        "url": "https://github.com/LibreTranslate/LibreTranslate.git",
+        "foco": "API local de tradução self-hosted e offline",
+        "stack": [
+          "Python",
+          "Argos Translate"
+        ]
+      },
+      {
+        "nome": "LTEngine",
+        "organizacao": "LibreTranslate",
+        "url": "https://github.com/LibreTranslate/LTEngine.git",
+        "foco": "Motor otimizado de tradução para integração com LibreTranslate",
+        "stack": [
+          "Rust",
+          "Python"
+        ]
+      }
+    ],
+    "03_midia_e_agentes": [
+      {
+        "nome": "manga-image-translator",
+        "organizacao": "zyddnys",
+        "url": "https://github.com/zyddnys/manga-image-translator.git",
+        "foco": "OCR, detecção de balões, inpainting e tradução de manhuas, mangás e imagens",
+        "stack": [
+          "Python",
+          "PyTorch",
+          "OCR"
+        ]
+      },
+      {
+        "nome": "LinguaGacha",
+        "organizacao": "neavo",
+        "url": "https://github.com/neavo/LinguaGacha.git",
+        "foco": "Pipeline tudo-em-um para mangás, jogos, EPUB, PDF e vídeo com glossário e revisão",
+        "stack": [
+          "Python",
+          "LLM Agents"
+        ]
+      },
+      {
+        "nome": "PDFMathTranslate",
+        "organizacao": "PDFMathTranslate",
+        "url": "https://github.com/PDFMathTranslate/PDFMathTranslate.git",
+        "foco": "Tradução bilíngue de PDFs preservando layout, gráficos e fórmulas",
+        "stack": [
+          "Python"
+        ]
+      },
+      {
+        "nome": "pyvideotrans",
+        "organizacao": "jianchang512",
+        "url": "https://github.com/jianchang512/pyvideotrans.git",
+        "foco": "Legendagem, tradução e dublagem automática de vídeos com clonagem de voz",
+        "stack": [
+          "Python",
+          "Whisper",
+          "TTS"
+        ]
+      },
+      {
+        "nome": "VideoLingo",
+        "organizacao": "Huanshere",
+        "url": "https://github.com/Huanshere/VideoLingo.git",
+        "foco": "Corte, alinhamento, tradução de legendas estilo Netflix e dublagem via LLMs",
+        "stack": [
+          "Python",
+          "Streamlit"
+        ]
+      },
+      {
+        "nome": "translation-agent",
+        "organizacao": "andrewyng",
+        "url": "https://github.com/andrewyng/translation-agent.git",
+        "foco": "Tradução agêntica em 3 etapas com reflexão e revisão cultural",
+        "stack": [
+          "Python",
+          "LLM"
+        ]
+      },
+      {
+        "nome": "enhanced_chinese_translator",
+        "organizacao": "jasonlau233",
+        "url": "https://github.com/jasonlau233/enhanced_chinese_translator.git",
+        "foco": "Tradução automatizada de comentários e strings em código-fonte chinês",
+        "stack": [
+          "Python"
+        ]
+      },
+      {
+        "nome": "Neural-Model-Translation",
+        "organizacao": "JasonFengGit",
+        "url": "https://github.com/JasonFengGit/Neural-Model-Translation.git",
+        "foco": "Implementação didática de tradução neural ZH-EN do zero (Seq2Seq + Attention)",
+        "stack": [
+          "Python",
+          "PyTorch",
+          "SentencePiece"
+        ]
+      }
+    ]
+  }
+}

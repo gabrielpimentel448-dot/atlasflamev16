@@ -1,0 +1,63 @@
+1
+00:00:00,500 --> 00:00:03,700
+Bem-vindos de volta à transmissão ao vivo, temos notícias de última hora hoje à noite.
+
+2
+00:00:03,900 --> 00:00:07,100
+Eu fiz as malas e cruzei o oceano só para ficar com você.
+
+3
+00:00:07,300 --> 00:00:10,500
+Muito obrigado por participar do nosso podcast hoje, é uma honra.
+
+4
+00:00:10,700 --> 00:00:13,900
+Boa noite a todos, bem-vindos ao nosso programa ao vivo.
+
+5
+00:00:14,100 --> 00:00:17,300
+Como uma luz que corta a escuridão, corra em direção ao futuro!
+
+6
+00:00:17,500 --> 00:00:20,700
+Bem-vindos ao programa ao vivo desta noite.
+
+7
+00:00:20,900 --> 00:00:24,100
+Bem-vindos ao programa ao vivo desta noite, o conteúdo incrível começa já.
+
+8
+00:00:24,300 --> 00:00:27,500
+Bem-vindos à transmissão ao vivo do festival de música desta noite.
+
+9
+00:00:27,700 --> 00:00:30,900
+Sob o céu de Paris, a música faz nossos corações baterem mais forte.
+
+10
+00:00:31,100 --> 00:00:34,300
+A inteligência artificial traduz vídeos e músicas sem atraso.
+
+11
+00:00:34,500 --> 00:00:37,700
+Bem-vindos à transmissão ao vivo do nosso programa.
+
+12
+00:00:37,900 --> 00:00:41,100
+Boa noite a todos, bem-vindos à transmissão ao vivo desta noite.
+
+13
+00:00:41,300 --> 00:00:44,500
+Bem-vindos à transmissão ao vivo do nosso programa desta noite.
+
+14
+00:00:44,700 --> 00:00:47,900
+Bem-vindos todos ao programa ao vivo desta noite.
+
+15
+00:00:48,100 --> 00:00:51,300
+Bem-vindos ao nosso programa de transmissão ao vivo desta noite.
+
+16
+00:00:51,500 --> 00:00:54,700
+Bem-vindos à transmissão ao vivo do nosso festival de música desta noite.

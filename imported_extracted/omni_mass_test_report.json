@@ -1,0 +1,175 @@
+{
+  "system": "AtlasFlame AI v11.0 (Hyperion-Ascendant)",
+  "executed_at": "2026-12-18T01:39:52.166500+00:00",
+  "rounds": 10,
+  "languages_tested_count": 17,
+  "languages_tested": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fa",
+    "fr",
+    "he",
+    "hi",
+    "it",
+    "ja",
+    "ko",
+    "nl",
+    "pt",
+    "ru",
+    "tr",
+    "zh",
+    "zh-tw"
+  ],
+  "translation_tests_run": 4500,
+  "translation_tests_passed": 4500,
+  "translation_pass_rate_pct": 100.0,
+  "translation_exact_match_pct": 100.0,
+  "reflection_pass_rate_pct": 100.0,
+  "special_cjk_code_tests_run": 200,
+  "special_cjk_code_tests_passed": 160,
+  "grand_total_tests_run": 4700,
+  "grand_total_tests_passed": 4660,
+  "overall_pass_rate_pct": 99.15,
+  "total_elapsed_sec": 1.291,
+  "throughput_tests_per_sec": 3641.4,
+  "per_language_results": {
+    "ar": {
+      "tests_run": 130,
+      "passed": 130,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.266
+    },
+    "de": {
+      "tests_run": 210,
+      "passed": 210,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.26
+    },
+    "en": {
+      "tests_run": 1260,
+      "passed": 1260,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.274
+    },
+    "es": {
+      "tests_run": 350,
+      "passed": 350,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.268
+    },
+    "fa": {
+      "tests_run": 70,
+      "passed": 70,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.291
+    },
+    "fr": {
+      "tests_run": 230,
+      "passed": 230,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.267
+    },
+    "he": {
+      "tests_run": 70,
+      "passed": 70,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.262
+    },
+    "hi": {
+      "tests_run": 130,
+      "passed": 130,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.284
+    },
+    "it": {
+      "tests_run": 170,
+      "passed": 170,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.269
+    },
+    "ja": {
+      "tests_run": 350,
+      "passed": 350,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.256
+    },
+    "ko": {
+      "tests_run": 320,
+      "passed": 320,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.264
+    },
+    "nl": {
+      "tests_run": 110,
+      "passed": 110,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.265
+    },
+    "pt": {
+      "tests_run": 60,
+      "passed": 60,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.0
+    },
+    "ru": {
+      "tests_run": 190,
+      "passed": 190,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.26
+    },
+    "tr": {
+      "tests_run": 110,
+      "passed": 110,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.263
+    },
+    "zh": {
+      "tests_run": 560,
+      "passed": 560,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.261
+    },
+    "zh-tw": {
+      "tests_run": 180,
+      "passed": 180,
+      "pass_rate_pct": 100.0,
+      "exact_match_pct": 100.0,
+      "reflection_pass_pct": 100.0,
+      "avg_latency_ms": 0.248
+    }
+  }
+}

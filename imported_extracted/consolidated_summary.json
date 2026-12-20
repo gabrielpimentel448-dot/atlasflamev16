@@ -1,0 +1,51 @@
+{
+  "total_reports": 6,
+  "reports": [
+    {
+      "file": "advanced_test_report.json",
+      "total": 113,
+      "ok": 113,
+      "errors": 0,
+      "p95_ms": 0.001
+    },
+    {
+      "file": "english_300_report.json",
+      "total": 300,
+      "ok": 300,
+      "errors": 0,
+      "p95_ms": 0.001
+    },
+    {
+      "file": "extended_test_report.json",
+      "total": 44,
+      "ok": 44,
+      "errors": 0,
+      "p95_ms": 0.001
+    },
+    {
+      "file": "multilang_900_report.json",
+      "total": 900,
+      "ok": 900,
+      "errors": 0,
+      "p95_ms": 0.001
+    },
+    {
+      "file": "stress_test_report.json",
+      "total": 102,
+      "ok": 102,
+      "errors": 0,
+      "p95_ms": 0.001
+    },
+    {
+      "file": "test_translation_report.json",
+      "total": 10,
+      "ok": 10,
+      "errors": 0,
+      "p95_ms": 0.003
+    }
+  ],
+  "grand_total": 1469,
+  "grand_ok": 1469,
+  "grand_errors": 0,
+  "generated_at": "2026-12-20T00:05:39.615458+00:00"
+}

@@ -1,0 +1,32 @@
+{
+  "version": "4.0",
+  "algorithm": "Ed25519+SHA256",
+  "signed_at_utc": "2026-12-18T01:40:06.686885+00:00",
+  "artifacts": {
+    "atlasflame_config.json": {
+      "sha256": "e6c6cc0951c3a5eb927b691ad986e40fa9219f15c81734012df94ec5d945728f",
+      "size_bytes": 18405,
+      "signature_b64": "7mqvB76VNzEV6oSrkEbj83HJGNc7lXtBaEr84qsRBnAhpnWqRO56B2K3zCRXC4D9/c1RQeNKoR8dJd0vTwpXAA=="
+    },
+    "atlasflame/knowledge/corpus_seed.json": {
+      "sha256": "cc22931930645c1d4a5ef6d1d2c09874394a3f42e340fb08fc6422b56da01c03",
+      "size_bytes": 92425,
+      "signature_b64": "QZB7QV+xfIkXmEM2I9ylVN12VcBf6rfdlUdDC/vdQxE54FktyV9rPbxtGvym+yYqVyxze2KzpYUYJI9ZQDPRDQ=="
+    },
+    "atlasflame/knowledge/idioms_chengyu.json": {
+      "sha256": "761144980a4495bfd9dcdb23150c8dac4f090ce8ae54f0678f22d3e7a6e00d27",
+      "size_bytes": 3093,
+      "signature_b64": "woqLwOEC6hirmGWSGykemldo54wVwEgSKPaYxJPuXV2M8LBhjsm6lHVLiuIJEKK7UzEk7dVj7yV3YYItv/YYAQ=="
+    },
+    "output/training/atlasflame_hyperion_v11.npz": {
+      "sha256": "fd261d3c0f0bb1563ff13a5d9ed475f60c21df5e38c0ce2f7034f8f08e12e316",
+      "size_bytes": 408192,
+      "signature_b64": "+HtWFyb99thAj7r95e+aEwaHGDiRj6OGNqjN4H6hSF22M81iUEHU/2Z8ebYxTU8RrcDjS0nft3lelPKa6uZMCA=="
+    },
+    "atlasflame/plugins/custom_ptbr_polisher.py": {
+      "sha256": "fec14c2b9bddaf6bc25557bc6280669fe97fd0bf79ea8b7e184ba72b83b07b58",
+      "size_bytes": 496,
+      "signature_b64": "b1uaUN5PSoED+IDqIcZOXiEREAKjBikU7euc21H4ILEJKNaVvqPc6FSUaq2xpB1NJdhLDiJadJnkXYtHHBGnDQ=="
+    }
+  }
+}

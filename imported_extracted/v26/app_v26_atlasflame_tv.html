@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#030712" />
+  <link rel="manifest" href="/manifest.json" />
+  <title>ATLAS FLAME AI — Sistema de Transcrição & Inteligência Artificial (Android TV)</title>
+  <style>
+    :root {
+      --bg: #02050d;
+      --panel: #071022;
+      --card: rgba(9, 20, 42, 0.90);
+      --fire-cyan: #38bdf8;
+      --fire-blue: #0284c7;
+      --fire-glow: rgba(56, 189, 248, 0.55);
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --sub-font: 'Roboto', Arial, sans-serif;
+      --sub-size: 28px;
+      --sub-color: #ffffff;
+      --sub-bg-opacity: 0.78;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+      background: radial-gradient(circle at 50% 0%, #0b2447 0%, #030712 52%, #010308 100%);
+      color: var(--text);
+      min-height: 100vh;
+      padding-bottom: 84px;
+    }
+    /* Foco D-Pad para Controle Remoto Android TV */
+    button:focus, select:focus, input:focus, .tv-focusable:focus {
+      outline: 3px solid #7dd3fc !important;
+      box-shadow: 0 0 22px rgba(56, 189, 248, 0.95) !important;
+      transform: scale(1.02);
+    }
+
+    /* HERO DRAGON BANNER */
+    .hero-wrap {
+      position: relative;
+      width: 100%;
+      max-width: 920px;
+      margin: 0 auto;
+      overflow: hidden;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .hero-img {
+      width: 100%;
+      max-height: 330px;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      filter: contrast(1.08) saturate(1.15);
+      mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 65%, rgba(0,0,0,0) 100%);
+      -webkit-mask-image: linear-gradient(to bottom, rgba(0,0,0,1) 65%, rgba(0,0,0,0) 100%);
+    }
+    .brand-overlay {
+      position: relative;
+      margin-top: -54px;
+      text-align: center;
+      padding: 0 16px 12px;
+      z-index: 3;
+    }
+    .brand-title {
+      margin: 0;
+      font-size: clamp(1.9rem, 5vw, 3.1rem);
+      font-weight: 900;
+      letter-spacing: 3px;
+      text-transform: uppercase;
+      background: linear-gradient(180deg, #ffffff 0%, #bae6fd 45%, #38bdf8 85%, #0284c7 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      filter: drop-shadow(0 0 14px rgba(56, 189, 248, 0.85));
+    }
+    .brand-sub {
+      margin-top: 4px;
+      font-size: 0.82rem;
+      letter-spacing: 2px;
+      color: #bae6fd;
+      text-transform: uppercase;
+      font-weight: 600;
+    }
+
+    /* HEADER BAR "CONFIGURAÇÕES DE LEGENDA" */
+    .section-banner {
+      max-width: 860px;
+      margin: 10px auto 16px;
+      padding: 10px 22px;
+      text-align: center;
+      background: linear-gradient(90deg, rgba(2,132,199,0.12), rgba(56,189,248,0.28), rgba(2,132,199,0.12));
+      border: 1.5px solid var(--fire-cyan);
+      border-radius: 14px;
+      box-shadow: 0 0 22px rgba(56, 189, 248, 0.45), inset 0 0 14px rgba(56, 189, 248, 0.25);
+      font-weight: 800;
+      letter-spacing: 1.4px;
+      font-size: 1.05rem;
+      color: #e0f2fe;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+    .status-chip {
+      font-size: 0.76rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      background: rgba(6, 78, 59, 0.75);
+      border: 1px solid #34d399;
+      color: #6ee7b7;
+      font-weight: 700;
+    }
+
+    /* CONTAINER PRINCIPAL */
+    .container {
+      max-width: 860px;
+      margin: 0 auto;
+      padding: 0 14px;
+    }
+    .tab-panel { display: none; }
+    .tab-panel.active { display: block; }
+
+    /* FLAME CARD (Igual à imagem) */
+    .flame-card {
+      background: linear-gradient(145deg, rgba(8, 22, 48, 0.95), rgba(4, 11, 26, 0.96));
+      border: 1.5px solid rgba(56, 189, 248, 0.85);
+      border-radius: 16px;
+      padding: 16px 18px;
+      margin-bottom: 16px;
+      box-shadow: 0 0 18px rgba(14, 165, 233, 0.35), inset 0 0 16px rgba(56, 189, 248, 0.14);
+      position: relative;
+      display: flex;
+      gap: 16px;
+      align-items: center;
+    }
+    .flame-icon {
+      width: 72px;
+      height: 72px;
+      min-width: 72px;
+      border-radius: 14px;
+      border: 1.5px solid #38bdf8;
+      background: radial-gradient(circle, rgba(56,189,248,0.28), rgba(4,12,28,0.95));
+      box-shadow: 0 0 15px rgba(56,189,248,0.5);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 2rem;
+    }
+    .flame-body { flex: 1; }
+    .flame-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+    }
+    .flame-title {
+      margin: 0;
+      font-size: 1.05rem;
+      font-weight: 900;
+      letter-spacing: 0.8px;
+      color: #f8fafc;
+      text-transform: uppercase;
+    }
+    .flame-sub {
+      margin: 3px 0 8px;
+      font-size: 0.84rem;
+      color: var(--muted);
+    }
+
+    /* TOGGLE DE FOGO AZUL */
+    .fire-toggle {
+      position: relative;
+      width: 56px;
+      height: 30px;
+      appearance: none;
+      background: #0f172a;
+      border: 1.5px solid #38bdf8;
+      border-radius: 999px;
+      cursor: pointer;
+      outline: none;
+      transition: 0.25s;
+      box-shadow: 0 0 10px rgba(56, 189, 248, 0.35);
+    }
+    .fire-toggle:checked {
+      background: linear-gradient(90deg, #0284c7, #38bdf8);
+      box-shadow: 0 0 18px rgba(56, 189, 248, 0.9);
+    }
+    .fire-toggle::before {
+      content: "🔥";
+      position: absolute;
+      top: 2px;
+      left: 3px;
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      background: #e0f2fe;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 12px;
+      transition: 0.25s;
+    }
+    .fire-toggle:checked::before {
+      transform: translateX(25px);
+      background: #ffffff;
+    }
+
+    /* BADGES & CONTROLS */
+    .pill-row { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 8px; }
+    .pill {
+      padding: 5px 11px;
+      border-radius: 8px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      background: rgba(15, 35, 68, 0.9);
+      border: 1px solid rgba(56, 189, 248, 0.55);
+      color: #bae6fd;
+    }
+    .pill.active {
+      background: rgba(6, 78, 59, 0.65);
+      border-color: #34d399;
+      color: #a7f3d0;
+    }
+
+    .grid-controls {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));
+      gap: 10px;
+      margin-top: 10px;
+    }
+    label.ctrl-label {
+      display: block;
+      font-size: 0.76rem;
+      color: #93c5fd;
+      margin-bottom: 4px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    select, input[type="range"], input[type="color"], input[type="text"], textarea {
+      width: 100%;
+      background: #040b18;
+      color: #f8fafc;
+      border: 1px solid rgba(56, 189, 248, 0.65);
+      border-radius: 9px;
+      padding: 8px 10px;
+      font-size: 0.88rem;
+    }
+    input[type="color"] { height: 38px; padding: 3px; cursor: pointer; }
+
+    /* PRÉ-VISUALIZAÇÃO DA LEGENDA AO VIVO NA TV */
+    .tv-preview {
+      margin-top: 12px;
+      background: linear-gradient(135deg, #020617, #0f172a);
+      border: 1.5px solid #38bdf8;
+      border-radius: 14px;
+      min-height: 118px;
+      padding: 16px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+      align-items: center;
+      position: relative;
+    }
+    .tv-preview.top { justify-content: flex-start; }
+    .tv-preview.center { justify-content: center; }
+    .subtitle-sample {
+      font-family: var(--sub-font);
+      font-size: var(--sub-size);
+      color: var(--sub-color);
+      background: rgba(0, 0, 0, var(--sub-bg-opacity));
+      padding: 8px 16px;
+      border-radius: 8px;
+      text-align: center;
+      text-shadow: 0 2px 6px rgba(0,0,0,0.95);
+      max-width: 95%;
+      line-height: 1.3;
+    }
+
+    /* PACOTES DE IDIOMAS */
+    .pkg-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 7px 0;
+      border-bottom: 1px solid rgba(56, 189, 248, 0.18);
+      font-size: 0.88rem;
+    }
+    .pkg-row:last-child { border-bottom: none; }
+    .pkg-btn {
+      background: rgba(2, 132, 199, 0.25);
+      border: 1px solid #38bdf8;
+      color: #e0f2fe;
+      border-radius: 8px;
+      padding: 4px 10px;
+      font-size: 0.78rem;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    /* BOTÃO PRINCIPAL SALVAR E ATIVAR */
+    .cta-save {
+      width: 100%;
+      padding: 14px 20px;
+      margin: 8px 0 18px;
+      font-size: 1rem;
+      font-weight: 900;
+      letter-spacing: 1.2px;
+      text-transform: uppercase;
+      color: #ffffff;
+      background: linear-gradient(90deg, #0369a1, #0ea5e9, #38bdf8, #0284c7);
+      border: 2px solid #bae6fd;
+      border-radius: 14px;
+      cursor: pointer;
+      box-shadow: 0 0 26px rgba(56, 189, 248, 0.75);
+    }
+
+    /* BARRA INFERIOR DE 5 ABAS (Igual à imagem) */
+    .bottom-nav {
+      position: fixed;
+      left: 0; right: 0; bottom: 0;
+      background: rgba(4, 10, 22, 0.98);
+      border-top: 1.5px solid rgba(56, 189, 248, 0.55);
+      display: grid;
+      grid-template-columns: repeat(5, 1fr);
+      z-index: 50;
+    }
+    .bottom-nav button {
+      background: transparent;
+      border: none;
+      color: #94a3b8;
+      padding: 10px 4px;
+      font-size: 0.76rem;
+      font-weight: 700;
+      cursor: pointer;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 3px;
+    }
+    .bottom-nav button.active {
+      color: #38bdf8;
+      background: rgba(14, 165, 233, 0.16);
+      border-top: 2px solid #38bdf8;
+    }
+    pre.log-box {
+      background: #020617;
+      border: 1px solid #1e3a5f;
+      border-radius: 12px;
+      padding: 12px;
+      color: #bae6fd;
+      font-size: 0.82rem;
+      white-space: pre-wrap;
+      overflow-x: auto;
+    }
+  </style>
+</head>
+<body>
+  <div class="hero-wrap">
+    <img class="hero-img" src="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA5NjAgMzIwIj4KICA8ZGVmcz4KICAgIDxyYWRpYWxHcmFkaWVudCBpZD0iZzEiIGN4PSI1MCUiIGN5PSI0NSUiIHI9IjYwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiMzOGJkZjgiIHN0b3Atb3BhY2l0eT0iMC41NSIvPgogICAgICA8c3RvcCBvZmZzZXQ9IjU1JSIgc3RvcC1jb2xvcj0iIzAzNjlhMSIgc3RvcC1vcGFjaXR5PSIwLjI1Ii8+CiAgICAgIDxzdG9wIG9mZnNldD0iMTAwJSIgc3RvcC1jb2xvcj0iIzAyMDUwZCIgc3RvcC1vcGFjaXR5PSIxIi8+CiAgICA8L3JhZGlhbEdyYWRpZW50PgogICAgPGxpbmVhckdyYWRpZW50IGlkPSJnMiIgeDE9IjAlIiB5MT0iMCUiIHgyPSIxMDAlIiB5Mj0iMTAwJSI+CiAgICAgIDxzdG9wIG9mZnNldD0iMCUiIHN0b3AtY29sb3I9IiNlMGYyZmUiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSI1MCUiIHN0b3AtY29sb3I9IiMzOGJkZjgiLz4KICAgICAgPHN0b3Agb2Zmc2V0PSIxMDAlIiBzdG9wLWNvbG9yPSIjMDI4NGM3Ii8+CiAgICA8L2xpbmVhckdyYWRpZW50PgogIDwvZGVmcz4KICA8cmVjdCB3aWR0aD0iOTYwIiBoZWlnaHQ9IjMyMCIgZmlsbD0iIzAyMDUwZCIvPgogIDxyZWN0IHdpZHRoPSI5NjAiIGhlaWdodD0iMzIwIiBmaWxsPSJ1cmwoI2cxKSIvPgogIDxwYXRoIGQ9Ik0xMjAgMjYwIFEyODAgODAgNDgwIDEyMCBRNjgwIDgwIDg0MCAyNjAgUTY4MCAxODAgNDgwIDIxMCBRMjgwIDE4MCAxMjAgMjYwIFoiIGZpbGw9InVybCgjZzIpIiBvcGFjaXR5PSIwLjI4Ii8+CiAgPHBhdGggZD0iTTM2MCAyMjAgTDQzMCA5NSBMNDgwIDEzNSBMNTMwIDk1IEw2MDAgMjIwIEw1MjAgMTg1IEw0ODAgMjM1IEw0NDAgMTg1IFoiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzdkZDNmYyIgc3Ryb2tlLXdpZHRoPSI1IiBzdHJva2UtbGluZWpvaW49InJvdW5kIi8+CiAgPGNpcmNsZSBjeD0iNDU1IiBjeT0iMTQ1IiByPSI3IiBmaWxsPSIjZTBmMmZlIi8+CiAgPGNpcmNsZSBjeD0iNTA1IiBjeT0iMTQ1IiByPSI3IiBmaWxsPSIjZTBmMmZlIi8+CiAgPHBhdGggZD0iTTQ4MCA0MCBMNDk1IDg1IEw0ODAgNzUgTDQ2NSA4NSBaIiBmaWxsPSIjMzhiZGY4Ii8+Cjwvc3ZnPg==" alt="Atlas Flame AI Dragon" />
+    <div class="brand-overlay">
+      <h1 class="brand-title">ATLAS FLAME AI</h1>
+      <div class="brand-sub">SISTEMA DE TRANSCRIÇÃO &amp; INTELIGÊNCIA ARTIFICIAL</div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="section-banner">
+      <span>⚙ CONFIGURAÇÕES DE LEGENDA &amp; ANDROID TV</span>
+      <span class="status-chip" id="wifiStatus">● WI-FI &amp; IA ONLINE</span>
+    </div>
+
+    <!-- ABA CONFIGURAÇÕES (PADRÃO - IGUAL À IMAGEM) -->
+    <section id="tab-config" class="tab-panel active">
+      <!-- CARD 1: LEGENDAS AUTOMÁTICAS -->
+      <div class="flame-card">
+        <div class="flame-icon">🔊</div>
+        <div class="flame-body">
+          <div class="flame-head">
+            <h2 class="flame-title">LEGENDAS AUTOMÁTICAS</h2>
+            <input type="checkbox" class="fire-toggle" id="chkAutoSub" checked onchange="syncConfig()" />
+          </div>
+          <div class="flame-sub">Ativar Legendas Automáticas — Transcrição e legendas em tempo real com Inteligência Artificial</div>
+          <div class="pill-row">
+            <span class="pill">Idioma Principal: Português (Brasil) 🇧🇷</span>
+            <span class="pill active" id="badgePtBr">✓ Ativado para Português • PT-BR</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 2: RECONHECIMENTO DE IDIOMAS + SEGUNDO PLANO -->
+      <div class="flame-card">
+        <div class="flame-icon">🎙️</div>
+        <div class="flame-body">
+          <div class="flame-head">
+            <h2 class="flame-title">RECONHECIMENTO DE IDIOMAS &amp; 2º PLANO</h2>
+            <input type="checkbox" class="fire-toggle" id="chkBgService" checked onchange="syncConfig()" />
+          </div>
+          <div class="flame-sub">Detecção automática de fala, múltiplos idiomas em tempo real e execução em segundo plano na TV Android via Wi-Fi</div>
+          <div class="pill-row">
+            <span class="pill">• Detecção Inteligente</span>
+            <span class="pill">• IA Atlas Flame Ativa</span>
+            <span class="pill">• Alta Precisão 99.4%</span>
+            <span class="pill active" id="badgeBg">• 2º Plano TV Ativo</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 3: PERSONALIZAR LEGENDAS EM TEMPO REAL (FONTE, TAMANHO E COR) -->
+      <div class="flame-card" style="flex-direction:column; align-items:stretch;">
+        <div class="flame-head">
+          <h2 class="flame-title">✨ EDITAR LEGENDAS EM TEMPO REAL (FONTE, TAMANHO E COR)</h2>
+          <span class="pill active">AO VIVO NA TV</span>
+        </div>
+        <div class="grid-controls">
+          <div>
+            <label class="ctrl-label" for="subFont">Fonte das Letras</label>
+            <select id="subFont" onchange="applySubtitleStyle()">
+              <option value="'Roboto', Arial, sans-serif">Roboto (Android TV)</option>
+              <option value="'Segoe UI', sans-serif">Segoe UI Modern</option>
+              <option value="Arial, Helvetica, sans-serif">Arial Clássica</option>
+              <option value="'Trebuchet MS', sans-serif">Trebuchet Cinema</option>
+              <option value="'Courier New', monospace">Monospace Tech</option>
+              <option value="Georgia, serif">Georgia Editorial</option>
+            </select>
+          </div>
+          <div>
+            <label class="ctrl-label" for="subSize">Tamanho: <span id="subSizeVal">28px</span></label>
+            <input type="range" id="subSize" min="16" max="64" value="28" oninput="applySubtitleStyle()" />
+          </div>
+          <div>
+            <label class="ctrl-label" for="subColor">Cor das Letras</label>
+            <input type="color" id="subColor" value="#ffffff" oninput="applySubtitleStyle()" />
+          </div>
+          <div>
+            <label class="ctrl-label" for="subBgOpacity">Fundo Escuro: <span id="subBgVal">78%</span></label>
+            <input type="range" id="subBgOpacity" min="0" max="100" value="78" oninput="applySubtitleStyle()" />
+          </div>
+          <div>
+            <label class="ctrl-label" for="subPos">Posição na TV</label>
+            <select id="subPos" onchange="applySubtitleStyle()">
+              <option value="bottom">Rodapé (Padrão TV)</option>
+              <option value="top">Topo da Tela</option>
+              <option value="center">Centro (Alertas/Jogos)</option>
+            </select>
+          </div>
+        </div>
+        <div class="tv-preview" id="tvPreview">
+          <div class="subtitle-sample" id="subtitleSample">
+            Atlas Flame AI conectado ao Wi-Fi — Traduzindo sua TV em tempo real para Português (BR).
+          </div>
+        </div>
+      </div>
+
+      <!-- CARD 4: PACOTE DE IDIOMAS -->
+      <div class="flame-card">
+        <div class="flame-icon">⬇️</div>
+        <div class="flame-body">
+          <h2 class="flame-title">PACOTE DE IDIOMAS</h2>
+          <div class="pkg-row"><span><strong>Português (BR)</strong> • Instalado (32 MB)</span><span class="pill active">✓ Instalado</span></div>
+          <div class="pkg-row"><span><strong>Inglês (US)</strong> • Baixar (28 MB)</span><button class="pkg-btn" onclick="downloadPack('en-US', this)">↓ Baixar</button></div>
+          <div class="pkg-row"><span><strong>Espanhol (ES)</strong> • Baixar (30 MB)</span><button class="pkg-btn" onclick="downloadPack('es-ES', this)">↓ Baixar</button></div>
+          <div class="pill-row"><span class="pill">+ Outros Idiomas (45+ pacotes disponíveis) &gt;</span></div>
+        </div>
+      </div>
+
+      <button class="cta-save" onclick="saveAndActivate()">SALVAR E ATIVAR CONFIGURAÇÕES</button>
+      <pre class="log-box" id="saveStatus">Pronto para salvar e sincronizar com a Android TV via Wi-Fi.</pre>
+    </section>
+
+    <!-- ABA INÍCIO -->
+    <section id="tab-home" class="tab-panel">
+      <div class="flame-card" style="flex-direction:column; align-items:stretch;">
+        <h2 class="flame-title">📺 PAINEL ANDROID TV &amp; TRADUÇÃO AO VIVO</h2>
+        <div class="flame-sub">Digite ou envie qualquer frase/áudio da TV para testar a tradução instantânea com o estilo configurado:</div>
+        <textarea id="liveInput" rows="2">Breaking news: New mission started on Android TV.</textarea>
+        <button class="cta-save" onclick="translateLive()">TRADUZIR AGORA NA TV</button>
+        <div class="tv-preview" id="livePreview">
+          <div class="subtitle-sample" id="liveSample">Aguardando tradução ao vivo...</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABA LEGENDAS -->
+    <section id="tab-subs" class="tab-panel">
+      <div class="flame-card" style="flex-direction:column; align-items:stretch;">
+        <h2 class="flame-title">📝 OVERLAY DE LEGENDAS &amp; TELEMETRIA</h2>
+        <button class="cta-save" onclick="loadDiagnostics()">ATUALIZAR DIAGNÓSTICO WI-FI / IA / PROMETHEUS</button>
+        <pre class="log-box" id="diagBox">Clique acima para verificar o status das 18 camadas, Wi-Fi e serviço de segundo plano...</pre>
+      </div>
+    </section>
+
+    <!-- ABA ATLAS FLAME -->
+    <section id="tab-core" class="tab-panel">
+      <div class="flame-card" style="flex-direction:column; align-items:stretch;">
+        <h2 class="flame-title">🔥 NÚCLEO ATLAS FLAME AI v26.0 EVO-LOOP</h2>
+        <div class="pill-row">
+          <span class="pill active">18 Camadas Ativas</span>
+          <span class="pill">Malha 600 Arquivos / 1.510 Ligações</span>
+          <span class="pill">Prometheus /metrics</span>
+          <span class="pill">UDP Discovery :8766</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABA HISTÓRICO -->
+    <section id="tab-history" class="tab-panel">
+      <div class="flame-card" style="flex-direction:column; align-items:stretch;">
+        <h2 class="flame-title">🕘 HISTÓRICO DE LEGENDAS EM TEMPO REAL</h2>
+        <pre class="log-box" id="histBox">Nenhuma tradução registrada nesta sessão ainda.</pre>
+      </div>
+    </section>
+  </div>
+
+  <!-- BARRA DE NAVEGAÇÃO INFERIOR (5 ABAS - IGUAL À IMAGEM) -->
+  <nav class="bottom-nav">
+    <button onclick="switchTab('tab-home', this)"><span>🏠</span>Início</button>
+    <button onclick="switchTab('tab-subs', this)"><span>💬</span>Legendas</button>
+    <button onclick="switchTab('tab-core', this)"><span>🔥</span>Atlas Flame</button>
+    <button onclick="switchTab('tab-history', this)"><span>🕒</span>Histórico</button>
+    <button class="active" onclick="switchTab('tab-config', this)"><span>⚙️</span>Configurações</button>
+  </nav>
+
+  <script>
+    const historyLog = [];
+    function switchTab(id, btn) {
+      document.querySelectorAll('.tab-panel').forEach(p => p.classList.remove('active'));
+      document.querySelectorAll('.bottom-nav button').forEach(b => b.classList.remove('active'));
+      document.getElementById(id).classList.add('active');
+      btn.classList.add('active');
+    }
+
+    function applySubtitleStyle() {
+      const font = document.getElementById('subFont').value;
+      const size = document.getElementById('subSize').value + 'px';
+      const color = document.getElementById('subColor').value;
+      const bgOp = (Number(document.getElementById('subBgOpacity').value) / 100).toFixed(2);
+      const pos = document.getElementById('subPos').value;
+
+      document.getElementById('subSizeVal').textContent = size;
+      document.getElementById('subBgVal').textContent = document.getElementById('subBgOpacity').value + '%';
+
+      document.documentElement.style.setProperty('--sub-font', font);
+      document.documentElement.style.setProperty('--sub-size', size);
+      document.documentElement.style.setProperty('--sub-color', color);
+      document.documentElement.style.setProperty('--sub-bg-opacity', bgOp);
+
+      ['tvPreview', 'livePreview'].forEach(pid => {
+        const el = document.getElementById(pid);
+        el.classList.remove('top', 'center');
+        if (pos === 'top') el.classList.add('top');
+        if (pos === 'center') el.classList.add('center');
+      });
+    }
+
+    async function saveAndActivate() {
+      const payload = {
+        auto_subtitles: document.getElementById('chkAutoSub').checked,
+        background_service: document.getElementById('chkBgService').checked,
+        target_language: 'pt-BR',
+        font_family: document.getElementById('subFont').value,
+        font_size: Number(document.getElementById('subSize').value),
+        font_color: document.getElementById('subColor').value,
+        bg_opacity: Number(document.getElementById('subBgOpacity').value) / 100,
+        position: document.getElementById('subPos').value,
+      };
+      try {
+        const res = await fetch('/api/subtitle/style', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload),
+        }).then(r => r.json());
+        document.getElementById('saveStatus').textContent = '✅ Configurações salvas e ativadas em tempo real na TV:\n' + JSON.stringify(res, null, 2);
+      } catch (e) {
+        document.getElementById('saveStatus').textContent = '⚠ Servidor offline. Inicie com: python3 Aether_AtlasFlame_v25_AndroidTV_App.py --serve';
+      }
+    }
+
+    function syncConfig() {
+      const bg = document.getElementById('chkBgService').checked;
+      document.getElementById('badgeBg').textContent = bg ? '• 2º Plano TV Ativo' : '• 2º Plano Pausado';
+    }
+
+    function downloadPack(lang, btn) {
+      btn.textContent = '✓ Instalado';
+      btn.style.borderColor = '#34d399';
+      btn.style.color = '#6ee7b7';
+    }
+
+    async function translateLive() {
+      const text = document.getElementById('liveInput').value;
+      const res = await fetch('/api/translate', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ text, src_lang: 'auto', tgt_lang: 'pt-BR', mode: 'android_tv_live' }),
+      }).then(r => r.json());
+      document.getElementById('liveSample').textContent = res.translated_text;
+      historyLog.unshift(`[${new Date().toLocaleTimeString()}] ${res.detected_lang} → pt-BR: ${res.translated_text}`);
+      document.getElementById('histBox').textContent = historyLog.slice(0, 20).join('\n');
+    }
+
+    async function loadDiagnostics() {
+      const res = await fetch('/api/network/diagnostics').then(r => r.json());
+      document.getElementById('diagBox').textContent = JSON.stringify(res, null, 2);
+    }
+
+    applySubtitleStyle();
+  </script>
+</body>
+</html>

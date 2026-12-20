@@ -1,0 +1,23 @@
+# Atlas Flame — Manifesto de Exportação
+# Gerado em: 2026-12-19T23:01:14Z
+# Host: Linux localhost 4.14.190-perf+ #1 SMP PREEMPT Tue Jul 25 12:21:17 CDT 2023 aarch64 Android
+#
+# SHA256 | Tamanho | Caminho relativo
+#
+437b5a7c2e99e2b36a862bc976c356587be8acd7e955982784751b2976963cf6 |    33756 | ./advanced_test_report.json
+b51493998f7128aae856c8ca9fecd37056884f47d42ecbc34db69a75f66346df |      822 | ./consolidated_summary.json
+6e112f5e412d92253d73dd8f0199c0a2fd3d29049c04f42a455e20ce1b360e7e |    94457 | ./english_300_report.json
+ddaa767f35985a516fbaf64991390637c77902af0051bbe93a3c9b2b87885fd1 |     5036 | ./export_all.sh
+ce50340917f42dc28e704e50759651454d07d85d2919c67722f4e60433690fb1 |    14498 | ./extended_test_report.json
+1f6124e58b1bf1446f9a6ea557d3b9bd8fa5a60be5f98e1c9fac470ba0282f60 |     3981 | ./intelligence/activate_connection.py
+01f6165c5f34216dc7cd16d2cd7e6b18581f9b4795ece166695afaccd48ecb74 |     3820 | ./intelligence/atlas_flame_intelligence.json
+e58837a9bb84d40fb37637ca5204b3b7932323aa61528f6042f1111639b89021 |     7499 | ./intelligence/atlas_flame_intelligence.py
+bb02856b2a720d16792282ee55fc3d9a68cce2bc920a5271dba087cf53d1f5f5 |    23655 | ./run_300_english_tests.py
+e581daa8a05448596209d5b6b370286884db24d70aaa66b4c5acadbabfa442b0 |    64884 | ./run_800_multilang_tests.py
+2f8151921503d3362d41fb0c30ee3df9d463a12c46c66f376c0a86eed1133b69 |    13188 | ./run_advanced_tests.py
+e545439d80f6771caf7892b0aa59e479a4272d07e9e8ff1c678843b6f1fa4b1c |    10146 | ./run_extended_tests.py
+60d105306937edb28a1d78c8a5b49da719a02ad0ab1ee5664eceff5bdf2e634d |    16625 | ./run_stress_tests.py
+d3806c38ea27291f922e53d64f9755d8aade34a7591f66755e82098c48c17790 |     4626 | ./run_translation_tests.py
+1502be7b3592bdaaf1a9fe68c027506b8a7eab7c45f0863fd426e2f8dd04e790 |     5420 | ./start_atlas_flame.sh
+2fac47d3aa165a0029962ba1d885216802afb379c78781329e1b9f1ebe2f6ff5 |    33557 | ./stress_test_report.json
+2bc9329d6a29582c286bd4072a910bcba24d11cf7bce61c67be9da650081d57e |     3509 | ./test_translation_report.json

@@ -1,0 +1,42 @@
+# Configuração Pronta de Treinamento Transformer NMT — MarianNMT (C++ / CUDA)
+model: ./run_marian/model.npz
+type: transformer
+train-sets:
+  - ./prepared_corpus/train.src
+  - ./prepared_corpus/train.tgt
+valid-sets:
+  - ./prepared_corpus/val.src
+  - ./prepared_corpus/val.tgt
+vocabs:
+  - ./run_marian/vocab.spm
+  - ./run_marian/vocab.spm
+
+max-length: 150
+mini-batch-fit: true
+workspace: 6000
+valid-freq: 1000
+save-freq: 2500
+disp-freq: 100
+valid-metrics:
+  - ce-mean-words
+  - perplexity
+  - bleu-detok
+early-stopping: 10
+beam-size: 6
+normalize: 0.6
+
+enc-depth: 6
+dec-depth: 6
+transformer-heads: 8
+transformer-dim-ffn: 2048
+transformer-dropout: 0.1
+label-smoothing: 0.1
+learn-rate: 0.0003
+lr-warmup: 4000
+lr-decay-inv-sqrt: 4000
+optimizer-params: [0.9, 0.98, 1e-09]
+clip-norm: 5
+tied-embeddings-all: true
+fp16: true
+devices: [0]
+seed: 42

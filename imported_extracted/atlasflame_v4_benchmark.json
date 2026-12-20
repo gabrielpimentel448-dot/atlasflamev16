@@ -1,0 +1,155 @@
+{
+  "ai_name": "AtlasFlame",
+  "codename": "Ignis-Aegis",
+  "version": "4.0.0",
+  "security_crypto": {
+    "aes256_gcm_scrypt_roundtrip_ms": 88.7,
+    "roundtrip_ok": true,
+    "waf_multi_attack_signatures_detected": 3,
+    "waf_scan_ms": 0.0451,
+    "ed25519_manifest_valid": true
+  },
+  "batch_200_cues": {
+    "first_pass_ms": 10.48,
+    "second_pass_cache_ms": 3.21,
+    "throughput_cues_per_sec": 19084.0
+  },
+  "metrics": {
+    "ai_name": "AtlasFlame",
+    "codename": "Hyperion-Ascendant",
+    "version": "11.0.0",
+    "strategy": "atlasflame_neural",
+    "registered_engines": [
+      "atlasflame_neural",
+      "nllb",
+      "hunyuan",
+      "llm",
+      "marian",
+      "seamless",
+      "sakura",
+      "libretranslate",
+      "cloud_api",
+      "translategemma",
+      "seedx_7b",
+      "madlad_m2m",
+      "agentic_mqm_3pass"
+    ],
+    "loaded_plugins": [
+      "custom_ptbr_polisher.py"
+    ],
+    "blocked_plugins": [],
+    "neural_core": {
+      "vocab_size": 1591,
+      "bpe_merges": 360,
+      "memory_pairs": 450,
+      "hybrid_rrf_enabled": true,
+      "checkpoint_loaded": true,
+      "residual_proj_trained": true,
+      "idioms_chengyu": 23,
+      "transformer_d_model": 64,
+      "transformer_heads": 4
+    },
+    "entities_tracked": 0,
+    "cost_and_tokens": {
+      "total_input_tokens": 174,
+      "total_output_tokens": 204,
+      "actual_cost_usd": 0.0,
+      "actual_cost_brl": 0.0,
+      "estimated_savings_vs_paid_usd": 0.00712,
+      "estimated_savings_vs_paid_brl": 0.0399
+    },
+    "stats": {
+      "total_requests": 10,
+      "cache_hits": 10,
+      "consensus_runs": 0,
+      "quality_fallbacks": 0,
+      "circuit_skips": 0,
+      "learned_pairs": 0,
+      "entity_drifts_flagged": 0,
+      "by_engine": {
+        "atlasflame_neural": 10
+      },
+      "by_lang": {
+        "en": 2,
+        "zh": 4,
+        "ja": 2,
+        "es": 2
+      },
+      "by_domain": {
+        "literary_general": 8,
+        "xianxia_cultivation": 2
+      },
+      "avg_latency_ms": 1.744,
+      "p50_latency_ms": 0.221,
+      "p95_latency_ms": 3.593,
+      "max_latency_ms": 5.205
+    },
+    "circuit_breakers": {
+      "atlasflame_neural": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "nllb": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "hunyuan": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "llm": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "marian": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "seamless": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "sakura": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "libretranslate": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "cloud_api": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "translategemma": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "seedx_7b": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "madlad_m2m": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      },
+      "agentic_mqm_3pass": {
+        "state": "CLOSED",
+        "consecutive_failures": 0,
+        "last_error": ""
+      }
+    }
+  }
+}

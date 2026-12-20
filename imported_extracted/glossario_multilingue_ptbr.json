@@ -1,0 +1,38 @@
+{
+  "zh": {
+    "剑修": "Cultivador da Espada",
+    "元婴期": "Estágio da Alma Nascente",
+    "金丹期": "Estágio do Núcleo Dourado",
+    "筑基期": "Estágio da Fundação",
+    "宗门": "Seita",
+    "灵气": "Energia Espiritual",
+    "天道": "Caminho Celestial",
+    "人工智能": "Inteligência Artificial",
+    "大语言模型": "Grande Modelo de Linguagem",
+    "神经网络": "Rede Neural",
+    "实时字幕": "Legendas em Tempo Real"
+  },
+  "en": {
+    "K-1 visa": "visto K-1",
+    "fiancé": "noivo",
+    "fiancée": "noiva",
+    "Tell All": "Especial de Reencontro",
+    "machine learning": "aprendizado de máquina",
+    "artificial intelligence": "inteligência artificial",
+    "neural network": "rede neural",
+    "real-time subtitles": "legendas em tempo real",
+    "open source": "código aberto",
+    "backpressure": "contrapressão",
+    "circuit breaker": "disjuntor de falha"
+  },
+  "ja": {
+    "先輩": "senpai",
+    "魔力": "energia mágica",
+    "人工知能": "inteligência artificial",
+    "字幕": "legendas"
+  },
+  "global": {
+    "AtlasFlame": "AtlasFlame",
+    "PT-BR": "PT-BR"
+  }
+}

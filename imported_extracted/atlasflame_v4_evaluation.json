@@ -1,0 +1,4531 @@
+{
+  "ai_name": "AtlasFlame v4.0 (Ignis-Aegis)",
+  "engine_tested": "atlasflame_neural",
+  "samples": 450,
+  "languages_covered": [
+    "ar",
+    "de",
+    "en",
+    "es",
+    "fa",
+    "fr",
+    "he",
+    "hi",
+    "it",
+    "ja",
+    "ko",
+    "nl",
+    "pt",
+    "ru",
+    "tr",
+    "zh",
+    "zh-tw"
+  ],
+  "avg_bleu4": 100.0,
+  "avg_chrfpp": 100.0,
+  "avg_ter": 0.0,
+  "exact_matches": 450,
+  "exact_match_rate_pct": 100.0,
+  "details": [
+    {
+      "index": 1,
+      "source": "人工智能正在改变世界。",
+      "hypothesis": "A inteligência artificial está mudando o mundo.",
+      "reference": "A inteligência artificial está mudando o mundo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 2,
+      "source": "这位剑修突破了元婴期，震惊了整个宗门。",
+      "hypothesis": "Este Cultivador da Espada alcançou o Estágio da Alma Nascente, chocando toda a Seita.",
+      "reference": "Este Cultivador da Espada alcançou o Estágio da Alma Nascente, chocando toda a Seita.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 3,
+      "source": "他的灵气已经达到了巅峰。",
+      "hypothesis": "A Energia Espiritual dele já atingiu o ápice.",
+      "reference": "A Energia Espiritual dele já atingiu o ápice.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 4,
+      "source": "欢迎来到实时人工智能字幕翻译系统。",
+      "hypothesis": "Bem-vindo ao sistema de tradução de legendas por inteligência artificial em tempo real.",
+      "reference": "Bem-vindo ao sistema de tradução de legendas por inteligência artificial em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 5,
+      "source": "画蛇添足这个成语用来形容做了多余的事。",
+      "hypothesis": "A expressão 'desenhar patas numa cobra' descreve fazer algo desnecessário que estraga o resultado.",
+      "reference": "A expressão 'desenhar patas numa cobra' descreve fazer algo desnecessário que estraga o resultado.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 6,
+      "source": "这个项目的代码完全开源。",
+      "hypothesis": "O código deste projeto é totalmente de código aberto.",
+      "reference": "O código deste projeto é totalmente de código aberto.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 7,
+      "source": "一石二鸟的策略非常聪明。",
+      "hypothesis": "A estratégia de matar dois coelhos com uma cajadada só é muito inteligente.",
+      "reference": "A estratégia de matar dois coelhos com uma cajadada só é muito inteligente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 8,
+      "source": "无论发生什么，我们都不能半途而废。",
+      "hypothesis": "Aconteça o que acontecer, não podemos desistir no meio do caminho.",
+      "reference": "Aconteça o que acontecer, não podemos desistir no meio do caminho.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 9,
+      "source": "真相终究会水落石出。",
+      "hypothesis": "A verdade acabará vindo à tona.",
+      "reference": "A verdade acabará vindo à tona.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 10,
+      "source": "这个宗门真是卧虎藏龙。",
+      "hypothesis": "Esta Seita realmente esconde talentos extraordinários.",
+      "reference": "Esta Seita realmente esconde talentos extraordinários.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 11,
+      "source": "你好，很高兴认识你。",
+      "hypothesis": "Olá, muito prazer em conhecer você.",
+      "reference": "Olá, muito prazer em conhecer você.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 12,
+      "source": "谢谢你的帮助，我们明天见。",
+      "hypothesis": "Obrigado pela sua ajuda, nos vemos amanhã.",
+      "reference": "Obrigado pela sua ajuda, nos vemos amanhã.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 13,
+      "source": "请开启实时字幕翻译模式。",
+      "hypothesis": "Por favor, ative o modo de tradução de legendas em tempo real.",
+      "reference": "Por favor, ative o modo de tradução de legendas em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 14,
+      "source": "大语言模型可以理解复杂的语境。",
+      "hypothesis": "Grandes Modelos de Linguagem conseguem compreender contextos complexos.",
+      "reference": "Grandes Modelos de Linguagem conseguem compreender contextos complexos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 15,
+      "source": "人工智慧正在改變世界。",
+      "hypothesis": "A inteligência artificial está mudando o mundo.",
+      "reference": "A inteligência artificial está mudando o mundo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 16,
+      "source": "歡迎使用即時字幕翻譯系統。",
+      "hypothesis": "Bem-vindo ao sistema de tradução de legendas em tempo real.",
+      "reference": "Bem-vindo ao sistema de tradução de legendas em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 17,
+      "source": "Hello everyone, welcome back to the show!",
+      "hypothesis": "Olá pessoal, bem-vindos de volta ao programa!",
+      "reference": "Olá pessoal, bem-vindos de volta ao programa!",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 18,
+      "source": "I cannot believe what just happened.",
+      "hypothesis": "Eu não consigo acreditar no que acabou de acontecer.",
+      "reference": "Eu não consigo acreditar no que acabou de acontecer.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 19,
+      "source": "We need to talk about our future right now.",
+      "hypothesis": "Precisamos conversar sobre o nosso futuro agora mesmo.",
+      "reference": "Precisamos conversar sobre o nosso futuro agora mesmo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 20,
+      "source": "The artificial intelligence subtitle system is live.",
+      "hypothesis": "O sistema de legendas por inteligência artificial está ao vivo.",
+      "reference": "O sistema de legendas por inteligência artificial está ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 21,
+      "source": "Good evening and thank you for watching.",
+      "hypothesis": "Boa noite e obrigado por assistir.",
+      "reference": "Boa noite e obrigado por assistir.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 22,
+      "source": "Please synchronize the subtitles right now.",
+      "hypothesis": "Por favor, sincronize as legendas agora mesmo.",
+      "reference": "Por favor, sincronize as legendas agora mesmo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 23,
+      "source": "She applied for the K-1 visa to move to the United States.",
+      "hypothesis": "Ela solicitou o visto K-1 para se mudar para os Estados Unidos.",
+      "reference": "Ela solicitou o visto K-1 para se mudar para os Estados Unidos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 24,
+      "source": "Everything will be revealed in the Tell All episode.",
+      "hypothesis": "Tudo será revelado no episódio Especial de Reencontro.",
+      "reference": "Tudo será revelado no episódio Especial de Reencontro.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 25,
+      "source": "AtlasFlame translates multiple languages in real time.",
+      "hypothesis": "O AtlasFlame traduz vários idiomas em tempo real.",
+      "reference": "O AtlasFlame traduz vários idiomas em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 26,
+      "source": "Initialize the neural network and load the glossary.",
+      "hypothesis": "Inicialize a rede neural e carregue o glossário.",
+      "reference": "Inicialize a rede neural e carregue o glossário.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 27,
+      "source": "Export the synchronized subtitles as SRT and VTT.",
+      "hypothesis": "Exporte as legendas sincronizadas em SRT e VTT.",
+      "reference": "Exporte as legendas sincronizadas em SRT e VTT.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 28,
+      "source": "This open source project runs locally on CPU or GPU.",
+      "hypothesis": "Este projeto de código aberto roda localmente em CPU ou GPU.",
+      "reference": "Este projeto de código aberto roda localmente em CPU ou GPU.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 29,
+      "source": "おはようございます、みんなさん！",
+      "hypothesis": "Bom dia a todos!",
+      "reference": "Bom dia a todos!",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 30,
+      "source": "これはリアルタイム字幕翻訳システムです。",
+      "hypothesis": "Este é um sistema de tradução de legendas em tempo real.",
+      "reference": "Este é um sistema de tradução de legendas em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 31,
+      "source": "先輩、本当にありがとうございます。",
+      "hypothesis": "Senpai, muito obrigado mesmo.",
+      "reference": "Senpai, muito obrigado mesmo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 32,
+      "source": "魔力がどんどん高まっている！",
+      "hypothesis": "A energia mágica está aumentando cada vez mais!",
+      "reference": "A energia mágica está aumentando cada vez mais!",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 33,
+      "source": "안녕하세요 여러분, 실시간 번역 테스트입니다.",
+      "hypothesis": "Olá a todos, este é um teste de tradução em tempo real.",
+      "reference": "Olá a todos, este é um teste de tradução em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 34,
+      "source": "인공지능 번역 시스템이 시작되었습니다.",
+      "hypothesis": "O sistema de tradução por inteligência artificial foi iniciado.",
+      "reference": "O sistema de tradução por inteligência artificial foi iniciado.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 35,
+      "source": "Hola amigos, esto es una prueba en vivo.",
+      "hypothesis": "Olá amigos, isto é um teste ao vivo.",
+      "reference": "Olá amigos, isto é um teste ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 36,
+      "source": "El sistema de traducción funciona en tiempo real.",
+      "hypothesis": "O sistema de tradução funciona em tempo real.",
+      "reference": "O sistema de tradução funciona em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 37,
+      "source": "Necesitamos hablar sobre el futuro ahora mismo.",
+      "hypothesis": "Precisamos falar sobre o futuro agora mesmo.",
+      "reference": "Precisamos falar sobre o futuro agora mesmo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 38,
+      "source": "Bonjour à tous, bienvenue dans le programme.",
+      "hypothesis": "Olá a todos, bem-vindos ao programa.",
+      "reference": "Olá a todos, bem-vindos ao programa.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 39,
+      "source": "L'intelligence artificielle transforme notre monde.",
+      "hypothesis": "A inteligência artificial está transformando o nosso mundo.",
+      "reference": "A inteligência artificial está transformando o nosso mundo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 40,
+      "source": "Willkommen im Echtzeit-Übersetzungssystem.",
+      "hypothesis": "Bem-vindo ao sistema de tradução em tempo real.",
+      "reference": "Bem-vindo ao sistema de tradução em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 41,
+      "source": "Добро пожаловать в систему перевода в реальном времени.",
+      "hypothesis": "Bem-vindo ao sistema de tradução em tempo real.",
+      "reference": "Bem-vindo ao sistema de tradução em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 42,
+      "source": "天地灵气汇聚于丹田之中。",
+      "hypothesis": "O Qi Espiritual do Céu e da Terra convergiu para o interior do Dantian.",
+      "reference": "O Qi Espiritual do Céu e da Terra convergiu para o interior do Dantian.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 43,
+      "source": "他一剑斩断了苍穹的雷劫。",
+      "hypothesis": "Com um único golpe de espada, ele partiu a Tribulação Celestial dos céus.",
+      "reference": "Com um único golpe de espada, ele partiu a Tribulação Celestial dos céus.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 44,
+      "source": "这位炼丹师炼制出了极品灵丹。",
+      "hypothesis": "Este Alquimista refinou uma pílula espiritual de grau supremo.",
+      "reference": "Este Alquimista refinou uma pílula espiritual de grau supremo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 45,
+      "source": "魔尊苏醒，整个修真界陷入恐慌。",
+      "hypothesis": "O Soberano Demônio despertou, mergulhando todo o mundo do cultivo em pânico.",
+      "reference": "O Soberano Demônio despertou, mergulhando todo o mundo do cultivo em pânico.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 46,
+      "source": "师尊，弟子已经领悟了剑意。",
+      "hypothesis": "Mestre, este discípulo já compreendeu a Intenção da Espada.",
+      "reference": "Mestre, este discípulo já compreendeu a Intenção da Espada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 47,
+      "source": "古老的阵法正在逐渐崩塌。",
+      "hypothesis": "A antiga formação arcana está desmoronando gradualmente.",
+      "reference": "A antiga formação arcana está desmoronando gradualmente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 48,
+      "source": "神兽发出一声震动山河的怒吼。",
+      "hypothesis": "A fera divina soltou um rugido que fez tremer montanhas e rios.",
+      "reference": "A fera divina soltou um rugido que fez tremer montanhas e rios.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 49,
+      "source": "只有强者才能在残酷的秘境中生存。",
+      "hypothesis": "Apenas os fortes conseguem sobreviver no reino secreto implacável.",
+      "reference": "Apenas os fortes conseguem sobreviver no reino secreto implacável.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 50,
+      "source": "他毫不犹豫地祭出了本命法宝。",
+      "hypothesis": "Ele invocou seu tesouro mágico vital sem hesitar.",
+      "reference": "Ele invocou seu tesouro mágico vital sem hesitar.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 51,
+      "source": "逆天改命需要无比坚定的道心。",
+      "hypothesis": "Desafiar os céus e mudar o destino exige um Coração do Dao inabalável.",
+      "reference": "Desafiar os céus e mudar o destino exige um Coração do Dao inabalável.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 52,
+      "source": "端到端加密保护用户隐私和数据安全。",
+      "hypothesis": "A criptografia de ponta a ponta protege a privacidade dos usuários e a segurança dos dados.",
+      "reference": "A criptografia de ponta a ponta protege a privacidade dos usuários e a segurança dos dados.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 53,
+      "source": "系统检测到异常网络攻击并自动封禁。",
+      "hypothesis": "O sistema detectou um ataque de rede anômalo e aplicou bloqueio automático.",
+      "reference": "O sistema detectou um ataque de rede anômalo e aplicou bloqueio automático.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 54,
+      "source": "神经网络通过自主训练不断进化。",
+      "hypothesis": "A rede neural evolui continuamente por meio do autotreinamento.",
+      "reference": "A rede neural evolui continuamente por meio do autotreinamento.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 55,
+      "source": "实时字幕引擎延迟低于一百毫秒。",
+      "hypothesis": "O motor de legendas em tempo real opera com latência inferior a cem milissegundos.",
+      "reference": "O motor de legendas em tempo real opera com latência inferior a cem milissegundos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 56,
+      "source": "零信任架构防止未经授权的访问。",
+      "hypothesis": "A arquitetura Zero Trust impede qualquer acesso não autorizado.",
+      "reference": "A arquitetura Zero Trust impede qualquer acesso não autorizado.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 57,
+      "source": "数字签名验证了模型权重的完整性。",
+      "hypothesis": "A assinatura digital verificou a integridade dos pesos do modelo.",
+      "reference": "A assinatura digital verificou a integridade dos pesos do modelo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 58,
+      "source": "這套翻譯系統支援即時語音辨識與加密保護。",
+      "hypothesis": "Este sistema de tradução oferece suporte a reconhecimento de voz em tempo real e proteção criptográfica.",
+      "reference": "Este sistema de tradução oferece suporte a reconhecimento de voz em tempo real e proteção criptográfica.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 59,
+      "source": "請確保所有檔案都已備份並完成驗證。",
+      "hypothesis": "Certifique-se de que todos os arquivos tenham sido salvos em backup e verificados.",
+      "reference": "Certifique-se de que todos os arquivos tenham sido salvos em backup e verificados.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 60,
+      "source": "傳說中的神劍封印在古老遺跡裡。",
+      "hypothesis": "A espada divina lendária está selada nas ruínas antigas.",
+      "reference": "A espada divina lendária está selada nas ruínas antigas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 61,
+      "source": "我們必須在天黑之前離開這座城市。",
+      "hypothesis": "Precisamos sair desta cidade antes de anoitecer.",
+      "reference": "Precisamos sair desta cidade antes de anoitecer.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 62,
+      "source": "The security shield blocked an unauthorized intrusion attempt.",
+      "hypothesis": "O escudo de segurança bloqueou uma tentativa de intrusão não autorizada.",
+      "reference": "O escudo de segurança bloqueou uma tentativa de intrusão não autorizada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 63,
+      "source": "All API keys are encrypted at rest with AES-256-GCM.",
+      "hypothesis": "Todas as chaves de API são criptografadas em repouso com AES-256-GCM.",
+      "reference": "Todas as chaves de API são criptografadas em repouso com AES-256-GCM.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 64,
+      "source": "Self-training improves cross-lingual alignment every generation.",
+      "hypothesis": "O autotreinamento melhora o alinhamento multilíngue a cada geração.",
+      "reference": "O autotreinamento melhora o alinhamento multilíngue a cada geração.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 65,
+      "source": "The watchdog restarted the background worker automatically.",
+      "hypothesis": "O watchdog reiniciou automaticamente o worker em segundo plano.",
+      "reference": "O watchdog reiniciou automaticamente o worker em segundo plano.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 66,
+      "source": "I gave up everything to move here and be with you.",
+      "hypothesis": "Eu abri mão de tudo para me mudar para cá e ficar com você.",
+      "reference": "Eu abri mão de tudo para me mudar para cá e ficar com você.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 67,
+      "source": "We need to talk honestly about our future together.",
+      "hypothesis": "Precisamos conversar com sinceridade sobre o nosso futuro juntos.",
+      "reference": "Precisamos conversar com sinceridade sobre o nosso futuro juntos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 68,
+      "source": "She did not expect her family to react like that.",
+      "hypothesis": "Ela não esperava que a família reagisse daquele jeito.",
+      "reference": "Ela não esperava que a família reagisse daquele jeito.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 69,
+      "source": "The seeds of the gods awaken beneath the forgotten mountain.",
+      "hypothesis": "As sementes dos deuses despertam sob a montanha esquecida.",
+      "reference": "As sementes dos deuses despertam sob a montanha esquecida.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 70,
+      "source": "Custom AI chatbots automate customer support around the clock.",
+      "hypothesis": "Chatbots de IA personalizados automatizam o atendimento ao cliente 24 horas por dia.",
+      "reference": "Chatbots de IA personalizados automatizam o atendimento ao cliente 24 horas por dia.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 71,
+      "source": "Please check the subtitle timing and broadcast quality report.",
+      "hypothesis": "Por favor, verifique a sincronização das legendas e o relatório de qualidade broadcast.",
+      "reference": "Por favor, verifique a sincronização das legendas e o relatório de qualidade broadcast.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 72,
+      "source": "Tamper-evident logs detect any modification immediately.",
+      "hypothesis": "Logs à prova de adulteração detectam qualquer modificação imediatamente.",
+      "reference": "Logs à prova de adulteração detectam qualquer modificação imediatamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 73,
+      "source": "The model checkpoint passed every integrity verification test.",
+      "hypothesis": "O checkpoint do modelo passou em todos os testes de verificação de integridade.",
+      "reference": "O checkpoint do modelo passou em todos os testes de verificação de integridade.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 74,
+      "source": "Stay calm and trust the process, we are almost there.",
+      "hypothesis": "Mantenha a calma e confie no processo, estamos quase lá.",
+      "reference": "Mantenha a calma e confie no processo, estamos quase lá.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 75,
+      "source": "The server remains active twenty-four hours a day with zero downtime.",
+      "hypothesis": "O servidor permanece ativo vinte e quatro horas por dia sem interrupções.",
+      "reference": "O servidor permanece ativo vinte e quatro horas por dia sem interrupções.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 76,
+      "source": "この翻訳システムはリアルタイムで動作します。",
+      "hypothesis": "Este sistema de tradução funciona em tempo real.",
+      "reference": "Este sistema de tradução funciona em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 77,
+      "source": "暗号化によりデータの安全性が確保されています。",
+      "hypothesis": "A segurança dos dados é garantida por meio de criptografia.",
+      "reference": "A segurança dos dados é garantida por meio de criptografia.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 78,
+      "source": "伝説の剣士が闇の軍勢に立ち向かった。",
+      "hypothesis": "O espadachim lendário enfrentou o exército das trevas.",
+      "reference": "O espadachim lendário enfrentou o exército das trevas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 79,
+      "source": "絶対に諦めない、最後まで戦い抜く！",
+      "hypothesis": "Eu nunca vou desistir, vou lutar até o fim!",
+      "reference": "Eu nunca vou desistir, vou lutar até o fim!",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 80,
+      "source": "新しいモデルが自動的に学習を完了しました。",
+      "hypothesis": "O novo modelo concluiu o treinamento automaticamente.",
+      "reference": "O novo modelo concluiu o treinamento automaticamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 81,
+      "source": "字幕のタイミングを正確に調整してください。",
+      "hypothesis": "Por favor, ajuste com precisão o tempo das legendas.",
+      "reference": "Por favor, ajuste com precisão o tempo das legendas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 82,
+      "source": "보안 시스템이 해킹 시도를 즉시 차단했습니다.",
+      "hypothesis": "O sistema de segurança bloqueou imediatamente a tentativa de invasão.",
+      "reference": "O sistema de segurança bloqueou imediatamente a tentativa de invasão.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 83,
+      "source": "인공지능 번역 엔진이 스스로 학습하고 있습니다.",
+      "hypothesis": "O motor de tradução por IA está aprendendo por conta própria.",
+      "reference": "O motor de tradução por IA está aprendendo por conta própria.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 84,
+      "source": "그림자 군주가 마침내 깨어났다.",
+      "hypothesis": "O Monarca das Sombras finalmente despertou.",
+      "reference": "O Monarca das Sombras finalmente despertou.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 85,
+      "source": "실시간 자막이 완벽하게 동기화되었습니다.",
+      "hypothesis": "As legendas em tempo real foram sincronizadas perfeitamente.",
+      "reference": "As legendas em tempo real foram sincronizadas perfeitamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 86,
+      "source": "모든 비밀 키는 안전하게 암호화되어 보관됩니다.",
+      "hypothesis": "Todas as chaves secretas são armazenadas com criptografia segura.",
+      "reference": "Todas as chaves secretas são armazenadas com criptografia segura.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 87,
+      "source": "El escudo de seguridad bloqueó el ataque automáticamente.",
+      "hypothesis": "O escudo de segurança bloqueou o ataque automaticamente.",
+      "reference": "O escudo de segurança bloqueou o ataque automaticamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 88,
+      "source": "La inteligencia artificial entrena nuevos modelos cada noche.",
+      "hypothesis": "A inteligência artificial treina novos modelos todas as noites.",
+      "reference": "A inteligência artificial treina novos modelos todas as noites.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 89,
+      "source": "Necesitamos mantener el servicio activo todo el día.",
+      "hypothesis": "Precisamos manter o serviço ativo o dia inteiro.",
+      "reference": "Precisamos manter o serviço ativo o dia inteiro.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 90,
+      "source": "Las claves privadas están protegidas con cifrado avanzado.",
+      "hypothesis": "As chaves privadas estão protegidas com criptografia avançada.",
+      "reference": "As chaves privadas estão protegidas com criptografia avançada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 91,
+      "source": "Bienvenidos al episodio especial de esta temporada.",
+      "hypothesis": "Bem-vindos ao episódio especial desta temporada.",
+      "reference": "Bem-vindos ao episódio especial desta temporada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 92,
+      "source": "Le chiffrement avancé protège toutes les données sensibles.",
+      "hypothesis": "A criptografia avançada protege todos os dados sensíveis.",
+      "reference": "A criptografia avançada protege todos os dados sensíveis.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 93,
+      "source": "Le moteur neuronal apprend de nouvelles traductions en continu.",
+      "hypothesis": "O motor neural aprende novas traduções continuamente.",
+      "reference": "O motor neural aprende novas traduções continuamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 94,
+      "source": "Le serveur reste actif en temps réel sans interruption.",
+      "hypothesis": "O servidor permanece ativo em tempo real sem interrupção.",
+      "reference": "O servidor permanece ativo em tempo real sem interrupção.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 95,
+      "source": "La vérification cryptographique a confirmé l'intégrité du fichier.",
+      "hypothesis": "A verificação criptográfica confirmou a integridade do arquivo.",
+      "reference": "A verificação criptográfica confirmou a integridade do arquivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 96,
+      "source": "Die Verschlüsselung schützt alle sensiblen Schlüssel zuverlässig.",
+      "hypothesis": "A criptografia protege todas as chaves sensíveis de forma confiável.",
+      "reference": "A criptografia protege todas as chaves sensíveis de forma confiável.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 97,
+      "source": "Das System überwacht alle Dienste rund um die Uhr.",
+      "hypothesis": "O sistema monitora todos os serviços vinte e quatro horas por dia.",
+      "reference": "O sistema monitora todos os serviços vinte e quatro horas por dia.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 98,
+      "source": "Das neuronale Modell verbessert sich durch Selbsttraining.",
+      "hypothesis": "O modelo neural melhora por meio de autotreinamento.",
+      "reference": "O modelo neural melhora por meio de autotreinamento.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 99,
+      "source": "Ein unbefugter Zugriffsversuch wurde erfolgreich abgewehrt.",
+      "hypothesis": "Uma tentativa de acesso não autorizado foi bloqueada com sucesso.",
+      "reference": "Uma tentativa de acesso não autorizado foi bloqueada com sucesso.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 100,
+      "source": "Система защиты заблокировала подозрительную атаку.",
+      "hypothesis": "O sistema de proteção bloqueou um ataque suspeito.",
+      "reference": "O sistema de proteção bloqueou um ataque suspeito.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 101,
+      "source": "Нейронная сеть обучается и развивается автономно.",
+      "hypothesis": "A rede neural treina e evolui de forma autônoma.",
+      "reference": "A rede neural treina e evolui de forma autônoma.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 102,
+      "source": "Все секретные ключи надёжно зашифрованы.",
+      "hypothesis": "Todas as chaves secretas estão criptografadas com segurança.",
+      "reference": "Todas as chaves secretas estão criptografadas com segurança.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 103,
+      "source": "Il sistema di traduzione è attivo in tempo reale.",
+      "hypothesis": "O sistema de tradução está ativo em tempo real.",
+      "reference": "O sistema de tradução está ativo em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 104,
+      "source": "La crittografia avanzata protegge i dati dagli hacker.",
+      "hypothesis": "A criptografia avançada protege os dados contra hackers.",
+      "reference": "A criptografia avançada protege os dados contra hackers.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 105,
+      "source": "L'intelligenza artificiale migliora con ogni ciclo di addestramento.",
+      "hypothesis": "A inteligência artificial melhora a cada ciclo de treinamento.",
+      "reference": "A inteligência artificial melhora a cada ciclo de treinamento.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 106,
+      "source": "Welcome back to the live broadcast, we have breaking news tonight.",
+      "hypothesis": "Bem-vindos de volta à transmissão ao vivo, temos notícias de última hora hoje à noite.",
+      "reference": "Bem-vindos de volta à transmissão ao vivo, temos notícias de última hora hoje à noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 107,
+      "source": "Coming up next, you will not believe what happened behind the scenes.",
+      "hypothesis": "A seguir, você não vai acreditar no que aconteceu nos bastidores.",
+      "reference": "A seguir, você não vai acreditar no que aconteceu nos bastidores.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 108,
+      "source": "I packed my bags and flew across the ocean just to be with you.",
+      "hypothesis": "Eu fiz as malas e cruzei o oceano só para ficar com você.",
+      "reference": "Eu fiz as malas e cruzei o oceano só para ficar com você.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 109,
+      "source": "Can you please explain why you kept this secret from me?",
+      "hypothesis": "Você pode me explicar por que guardou esse segredo de mim?",
+      "reference": "Você pode me explicar por que guardou esse segredo de mim?",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 110,
+      "source": "That is not fair, I have been trying my best since day one.",
+      "hypothesis": "Isso não é justo, eu tenho dado o meu melhor desde o primeiro dia.",
+      "reference": "Isso não é justo, eu tenho dado o meu melhor desde o primeiro dia.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 111,
+      "source": "Let us take a quick commercial break and we will be right back.",
+      "hypothesis": "Vamos fazer um breve intervalo comercial e já voltamos.",
+      "reference": "Vamos fazer um breve intervalo comercial e já voltamos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 112,
+      "source": "The judges are ready to announce the winner of tonight's show.",
+      "hypothesis": "Os jurados estão prontos para anunciar o vencedor do programa de hoje.",
+      "reference": "Os jurados estão prontos para anunciar o vencedor do programa de hoje.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 113,
+      "source": "Thank you so much for joining our podcast today, it is an honor.",
+      "hypothesis": "Muito obrigado por participar do nosso podcast hoje, é uma honra.",
+      "reference": "Muito obrigado por participar do nosso podcast hoje, é uma honra.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 114,
+      "source": "If you are listening to this audio, make sure to turn on subtitles.",
+      "hypothesis": "Se você está ouvindo este áudio, certifique-se de ativar as legendas.",
+      "reference": "Se você está ouvindo este áudio, certifique-se de ativar as legendas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 115,
+      "source": "Wait a second, did you just hear what he said on live television?",
+      "hypothesis": "Espera um segundo, você acabou de ouvir o que ele disse na televisão ao vivo?",
+      "reference": "Espera um segundo, você acabou de ouvir o que ele disse na televisão ao vivo?",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 116,
+      "source": "My family is worried that we are moving way too fast.",
+      "hypothesis": "Minha família está preocupada que estejamos indo rápido demais.",
+      "reference": "Minha família está preocupada que estejamos indo rápido demais.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 117,
+      "source": "We only have ninety days to decide if we are getting married.",
+      "hypothesis": "Temos apenas noventa dias para decidir se vamos nos casar.",
+      "reference": "Temos apenas noventa dias para decidir se vamos nos casar.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 118,
+      "source": "Don't forget to subscribe and hit the bell for live notifications.",
+      "hypothesis": "Não se esqueça de se inscrever e ativar o sininho para notificações ao vivo.",
+      "reference": "Não se esqueça de se inscrever e ativar o sininho para notificações ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 119,
+      "source": "In tonight's documentary, we explore the deepest secrets of the ocean.",
+      "hypothesis": "No documentário de hoje à noite, exploramos os segredos mais profundos do oceano.",
+      "reference": "No documentário de hoje à noite, exploramos os segredos mais profundos do oceano.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 120,
+      "source": "This live stream is being translated with zero delay.",
+      "hypothesis": "Esta transmissão ao vivo está sendo traduzida sem atraso.",
+      "reference": "Esta transmissão ao vivo está sendo traduzida sem atraso.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 121,
+      "source": "Dancing in the moonlight while the city sleeps.",
+      "hypothesis": "Dançando ao luar enquanto a cidade dorme.",
+      "reference": "Dançando ao luar enquanto a cidade dorme.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 122,
+      "source": "Every heartbeat calls your name across the silent night.",
+      "hypothesis": "Cada batida do coração chama o seu nome pela noite silenciosa.",
+      "reference": "Cada batida do coração chama o seu nome pela noite silenciosa.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 123,
+      "source": "Rise from the ashes and ignite the sky with fire.",
+      "hypothesis": "Erga-se das cinzas e incendeie o céu com fogo.",
+      "reference": "Erga-se das cinzas e incendeie o céu com fogo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 124,
+      "source": "Hold my hand and never let me go through the storm.",
+      "hypothesis": "Segure a minha mão e nunca me solte em meio à tempestade.",
+      "reference": "Segure a minha mão e nunca me solte em meio à tempestade.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 125,
+      "source": "We were born to chase the stars beyond the dark horizon.",
+      "hypothesis": "Nós nascemos para perseguir as estrelas além do horizonte escuro.",
+      "reference": "Nós nascemos para perseguir as estrelas além do horizonte escuro.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 126,
+      "source": "Turn up the bass and feel the rhythm taking over.",
+      "hypothesis": "Aumente o grave e sinta o ritmo tomar conta.",
+      "reference": "Aumente o grave e sinta o ritmo tomar conta.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 127,
+      "source": "Even when the lights go out, our melody will stay alive.",
+      "hypothesis": "Mesmo quando as luzes se apagarem, nossa melodia continuará viva.",
+      "reference": "Mesmo quando as luzes se apagarem, nossa melodia continuará viva.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 128,
+      "source": "Tears fall like rain on the window of my memories.",
+      "hypothesis": "Lágrimas caem como chuva na janela das minhas memórias.",
+      "reference": "Lágrimas caem como chuva na janela das minhas memórias.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 129,
+      "source": "I found my freedom in the sound of the midnight beat.",
+      "hypothesis": "Eu encontrei minha liberdade no som da batida da meia-noite.",
+      "reference": "Eu encontrei minha liberdade no som da batida da meia-noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 130,
+      "source": "Sing it louder so the whole world can hear our voice.",
+      "hypothesis": "Cante mais alto para que o mundo inteiro possa ouvir a nossa voz.",
+      "reference": "Cante mais alto para que o mundo inteiro possa ouvir a nossa voz.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 131,
+      "source": "Buenas noches a todos, bienvenidos a nuestro programa en vivo.",
+      "hypothesis": "Boa noite a todos, bem-vindos ao nosso programa ao vivo.",
+      "reference": "Boa noite a todos, bem-vindos ao nosso programa ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 132,
+      "source": "No puedo creer lo que acaba de pasar en el escenario.",
+      "hypothesis": "Não consigo acreditar no que acabou de acontecer no palco.",
+      "reference": "Não consigo acreditar no que acabou de acontecer no palco.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 133,
+      "source": "Bailando bajo las estrellas hasta que salga el sol.",
+      "hypothesis": "Dançando sob as estrelas até o sol nascer.",
+      "reference": "Dançando sob as estrelas até o sol nascer.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 134,
+      "source": "Tu voz resuena en mi corazón como una canción eterna.",
+      "hypothesis": "Sua voz ressoa no meu coração como uma canção eterna.",
+      "reference": "Sua voz ressoa no meu coração como uma canção eterna.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 135,
+      "source": "Activa los subtítulos en tiempo real para no perder ningún detalle.",
+      "hypothesis": "Ative as legendas em tempo real para não perder nenhum detalhe.",
+      "reference": "Ative as legendas em tempo real para não perder nenhum detalhe.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 136,
+      "source": "En el próximo capítulo descubriremos toda la verdad.",
+      "hypothesis": "No próximo capítulo descobriremos toda a verdade.",
+      "reference": "No próximo capítulo descobriremos toda a verdade.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 137,
+      "source": "Sube el volumen que esta música nos hace vibrar.",
+      "hypothesis": "Aumente o volume que esta música nos faz vibrar.",
+      "reference": "Aumente o volume que esta música nos faz vibrar.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 138,
+      "source": "Gracias por escuchar este episodio especial del podcast.",
+      "hypothesis": "Obrigado por ouvir este episódio especial do podcast.",
+      "reference": "Obrigado por ouvir este episódio especial do podcast.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 139,
+      "source": "El tiempo pasa rápido cuando perseguimos nuestros sueños.",
+      "hypothesis": "O tempo passa rápido quando perseguimos nossos sonhos.",
+      "reference": "O tempo passa rápido quando perseguimos nossos sonhos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 140,
+      "source": "Nunca dejes de luchar por lo que realmente amas.",
+      "hypothesis": "Nunca deixe de lutar pelo que você realmente ama.",
+      "reference": "Nunca deixe de lutar pelo que você realmente ama.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 141,
+      "source": "今夜の特別番組へようこそ、生放送でお届けします。",
+      "hypothesis": "Bem-vindos ao programa especial de hoje à noite, transmitido ao vivo.",
+      "reference": "Bem-vindos ao programa especial de hoje à noite, transmitido ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 142,
+      "source": "闇を切り裂く光のように、未来へ駆け抜けろ！",
+      "hypothesis": "Como uma luz que corta a escuridão, corra em direção ao futuro!",
+      "reference": "Como uma luz que corta a escuridão, corra em direção ao futuro!",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 143,
+      "source": "君の声が聞こえるたび、僕の胸が高鳴る。",
+      "hypothesis": "Toda vez que ouço a sua voz, meu coração dispara.",
+      "reference": "Toda vez que ouço a sua voz, meu coração dispara.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 144,
+      "source": "涙を拭いて、もう一度立ち上がろう。",
+      "hypothesis": "Enxugue as lágrimas e vamos nos levantar mais uma vez.",
+      "reference": "Enxugue as lágrimas e vamos nos levantar mais uma vez.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 145,
+      "source": "この歌を夜空の星に届けたい。",
+      "hypothesis": "Quero levar esta canção até as estrelas do céu noturno.",
+      "reference": "Quero levar esta canção até as estrelas do céu noturno.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 146,
+      "source": "次のエピソードでは驚くべき真実が明らかになる。",
+      "hypothesis": "No próximo episódio, uma verdade surpreendente será revelada.",
+      "reference": "No próximo episódio, uma verdade surpreendente será revelada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 147,
+      "source": "リアルタイム音声翻訳が完璧に機能しています。",
+      "hypothesis": "A tradução de voz em tempo real está funcionando perfeitamente.",
+      "reference": "A tradução de voz em tempo real está funcionando perfeitamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 148,
+      "source": "仲間を守るためなら、どんな敵にも負けない。",
+      "hypothesis": "Para proteger meus companheiros, não perderei para nenhum inimigo.",
+      "reference": "Para proteger meus companheiros, não perderei para nenhum inimigo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 149,
+      "source": "熱いビートに合わせて今夜も踊り続けよう。",
+      "hypothesis": "Vamos continuar dançando hoje à noite no ritmo da batida quente.",
+      "reference": "Vamos continuar dançando hoje à noite no ritmo da batida quente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 150,
+      "source": "ご視聴ありがとうございました、また次回お会いしましょう。",
+      "hypothesis": "Muito obrigado por assistir, nos vemos na próxima vez.",
+      "reference": "Muito obrigado por assistir, nos vemos na próxima vez.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 151,
+      "source": "오늘 밤 생방송 쇼에 오신 것을 환영합니다.",
+      "hypothesis": "Bem-vindos ao programa ao vivo desta noite.",
+      "reference": "Bem-vindos ao programa ao vivo desta noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 152,
+      "source": "어둠 속에서 빛나는 별처럼 우리는 멈추지 않아.",
+      "hypothesis": "Como estrelas brilhando na escuridão, nós não vamos parar.",
+      "reference": "Como estrelas brilhando na escuridão, nós não vamos parar.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 153,
+      "source": "네 손을 잡고 끝없는 하늘을 날고 싶어.",
+      "hypothesis": "Quero segurar sua mão e voar pelo céu sem fim.",
+      "reference": "Quero segurar sua mão e voar pelo céu sem fim.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 154,
+      "source": "이 노래가 너의 마음에 닿기를 바래.",
+      "hypothesis": "Espero que esta música toque o seu coração.",
+      "reference": "Espero que esta música toque o seu coração.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 155,
+      "source": "잠시 후 충격적인 결말이 공개됩니다.",
+      "hypothesis": "Em instantes, o desfecho chocante será revelado.",
+      "reference": "Em instantes, o desfecho chocante será revelado.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 156,
+      "source": "음악 소리를 크게 틀고 리듬에 몸을 맡겨.",
+      "hypothesis": "Aumente o volume da música e entregue-se ao ritmo.",
+      "reference": "Aumente o volume da música e entregue-se ao ritmo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 157,
+      "source": "실시간 오디오와 비디오 번역이 시작되었습니다.",
+      "hypothesis": "A tradução de áudio e vídeo em tempo real foi iniciada.",
+      "reference": "A tradução de áudio e vídeo em tempo real foi iniciada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 158,
+      "source": "절대 포기하지 마, 우리의 꿈은 이제 시작이야.",
+      "hypothesis": "Nunca desista, o nosso sonho está apenas começando.",
+      "reference": "Nunca desista, o nosso sonho está apenas começando.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 159,
+      "source": "오늘 방송을 시청해 주셔서 진심으로 감사합니다.",
+      "hypothesis": "Muito obrigado de coração por assistir à transmissão de hoje.",
+      "reference": "Muito obrigado de coração por assistir à transmissão de hoje.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 160,
+      "source": "欢迎收看今晚的直播节目，精彩内容马上开始。",
+      "hypothesis": "Bem-vindos ao programa ao vivo desta noite, o conteúdo incrível começa já.",
+      "reference": "Bem-vindos ao programa ao vivo desta noite, o conteúdo incrível começa já.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 161,
+      "source": "月光洒在古老的城墙上，歌声随风飘荡。",
+      "hypothesis": "O luar banha as antigas muralhas da cidade enquanto a canção flutua ao vento.",
+      "reference": "O luar banha as antigas muralhas da cidade enquanto a canção flutua ao vento.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 162,
+      "source": "这首歌唱出了我们心中最深的思念。",
+      "hypothesis": "Esta música cantou a saudade mais profunda em nossos corações.",
+      "reference": "Esta música cantou a saudade mais profunda em nossos corações.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 163,
+      "source": "请戴上耳机，感受这段震撼人心的音频。",
+      "hypothesis": "Por favor, coloque os fones de ouvido e sinta este áudio emocionante.",
+      "reference": "Por favor, coloque os fones de ouvido e sinta este áudio emocionante.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 164,
+      "source": "超级人工智能正在实时解析多语言视频字幕。",
+      "hypothesis": "A superinteligência artificial está analisando legendas de vídeo multilíngues em tempo real.",
+      "reference": "A superinteligência artificial está analisando legendas de vídeo multilíngues em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 165,
+      "source": "不要走开，广告之后更加精彩。",
+      "hypothesis": "Não saia daí, depois dos comerciais fica ainda melhor.",
+      "reference": "Não saia daí, depois dos comerciais fica ainda melhor.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 166,
+      "source": "烈火焚天，唯有不屈的灵魂永存。",
+      "hypothesis": "O fogo ardente consome os céus, mas apenas a alma inabalável permanece eterna.",
+      "reference": "O fogo ardente consome os céus, mas apenas a alma inabalável permanece eterna.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 167,
+      "source": "她的歌声仿佛穿越了千年的时光。",
+      "hypothesis": "A voz dela cantando parecia atravessar mil anos de história.",
+      "reference": "A voz dela cantando parecia atravessar mil anos de história.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 168,
+      "source": "感谢各位观众的支持，我们下期节目再见。",
+      "hypothesis": "Obrigado pelo apoio de todos os espectadores, nos vemos no próximo programa.",
+      "reference": "Obrigado pelo apoio de todos os espectadores, nos vemos no próximo programa.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 169,
+      "source": "声音与画面实现了毫秒级的精准同步。",
+      "hypothesis": "O áudio e o vídeo alcançaram sincronização precisa em nível de milissegundos.",
+      "reference": "O áudio e o vídeo alcançaram sincronização precisa em nível de milissegundos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 170,
+      "source": "歡迎來到今晚的音樂盛典現場直播。",
+      "hypothesis": "Bem-vindos à transmissão ao vivo do festival de música desta noite.",
+      "reference": "Bem-vindos à transmissão ao vivo do festival de música desta noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 171,
+      "source": "這段旋律讓我想起了最美好的回憶。",
+      "hypothesis": "Esta melodia me fez lembrar das melhores recordações.",
+      "reference": "Esta melodia me fez lembrar das melhores recordações.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 172,
+      "source": "即時字幕已經為您同步完成。",
+      "hypothesis": "As legendas em tempo real já foram sincronizadas para você.",
+      "reference": "As legendas em tempo real já foram sincronizadas para você.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 173,
+      "source": "Bonsoir à tous et bienvenue dans notre émission en direct.",
+      "hypothesis": "Boa noite a todos e bem-vindos ao nosso programa ao vivo.",
+      "reference": "Boa noite a todos e bem-vindos ao nosso programa ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 174,
+      "source": "Sous le ciel de Paris, la musique fait battre nos cœurs.",
+      "hypothesis": "Sob o céu de Paris, a música faz nossos corações baterem mais forte.",
+      "reference": "Sob o céu de Paris, a música faz nossos corações baterem mais forte.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 175,
+      "source": "Les sous-titres en temps réel traduisent chaque parole.",
+      "hypothesis": "As legendas em tempo real traduzem cada palavra.",
+      "reference": "As legendas em tempo real traduzem cada palavra.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 176,
+      "source": "Ne manquez pas la grande finale de cette saison.",
+      "hypothesis": "Não perca a grande final desta temporada.",
+      "reference": "Não perca a grande final desta temporada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 177,
+      "source": "La mélodie de la nuit nous emporte loin d'ici.",
+      "hypothesis": "A melodia da noite nos leva para longe daqui.",
+      "reference": "A melodia da noite nos leva para longe daqui.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 178,
+      "source": "Willkommen zur Live-Übertragung unseres Musikfestivals.",
+      "hypothesis": "Bem-vindos à transmissão ao vivo do nosso festival de música.",
+      "reference": "Bem-vindos à transmissão ao vivo do nosso festival de música.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 179,
+      "source": "Der harte Rhythmus bringt die ganze Nacht zum Beben.",
+      "hypothesis": "O ritmo pesado faz a noite inteira tremer.",
+      "reference": "O ritmo pesado faz a noite inteira tremer.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 180,
+      "source": "Echtzeit-Untertitel für Videos, Audio und Fernsehprogramme.",
+      "hypothesis": "Legendas em tempo real para vídeos, áudios e programas de televisão.",
+      "reference": "Legendas em tempo real para vídeos, áudios e programas de televisão.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 181,
+      "source": "Bleiben Sie dran, gleich geht es weiter.",
+      "hypothesis": "Fique ligado, voltamos em instantes.",
+      "reference": "Fique ligado, voltamos em instantes.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 182,
+      "source": "Добро пожаловать в прямой эфир нашей программы.",
+      "hypothesis": "Bem-vindos à transmissão ao vivo do nosso programa.",
+      "reference": "Bem-vindos à transmissão ao vivo do nosso programa.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 183,
+      "source": "Эта песня звучит в каждом сердце сегодня вечером.",
+      "hypothesis": "Esta canção ressoa em cada coração hoje à noite.",
+      "reference": "Esta canção ressoa em cada coração hoje à noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 184,
+      "source": "Перевод видео и аудио в реальном времени работает идеально.",
+      "hypothesis": "A tradução de vídeo e áudio em tempo real funciona perfeitamente.",
+      "reference": "A tradução de vídeo e áudio em tempo real funciona perfeitamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 185,
+      "source": "Не переключайтесь, самое интересное впереди.",
+      "hypothesis": "Não mude de canal, o mais interessante ainda está por vir.",
+      "reference": "Não mude de canal, o mais interessante ainda está por vir.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 186,
+      "source": "Buonasera a tutti, benvenuti alla diretta di questa sera.",
+      "hypothesis": "Boa noite a todos, bem-vindos à transmissão ao vivo desta noite.",
+      "reference": "Boa noite a todos, bem-vindos à transmissão ao vivo desta noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 187,
+      "source": "Canta con me sotto le stelle fino all'alba.",
+      "hypothesis": "Cante comigo sob as estrelas até o amanhecer.",
+      "reference": "Cante comigo sob as estrelas até o amanhecer.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 188,
+      "source": "I sottotitoli dal vivo traducono musica, film e programmi.",
+      "hypothesis": "As legendas ao vivo traduzem músicas, filmes e programas.",
+      "reference": "As legendas ao vivo traduzem músicas, filmes e programas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 189,
+      "source": "La musica è il linguaggio universale dell'anima.",
+      "hypothesis": "A música é a linguagem universal da alma.",
+      "reference": "A música é a linguagem universal da alma.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 190,
+      "source": "مرحباً بكم في البث المباشر لبرنامجنا الليلة.",
+      "hypothesis": "Bem-vindos à transmissão ao vivo do nosso programa desta noite.",
+      "reference": "Bem-vindos à transmissão ao vivo do nosso programa desta noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 191,
+      "source": "الموسيقى تجمع القلوب وتنشر السلام في كل مكان.",
+      "hypothesis": "A música une os corações e espalha paz por toda parte.",
+      "reference": "A música une os corações e espalha paz por toda parte.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 192,
+      "source": "الترجمة الفورية للفيديو والصوت تعمل بدقة عالية.",
+      "hypothesis": "A tradução instantânea de vídeo e áudio funciona com alta precisão.",
+      "reference": "A tradução instantânea de vídeo e áudio funciona com alta precisão.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 193,
+      "source": "شكراً لمتابعتكم، نراكم في الحلقة القادمة.",
+      "hypothesis": "Obrigado por acompanhar, nos vemos no próximo episódio.",
+      "reference": "Obrigado por acompanhar, nos vemos no próximo episódio.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 194,
+      "source": "आज रात के लाइव शो में आप सभी का स्वागत है।",
+      "hypothesis": "Bem-vindos todos ao programa ao vivo desta noite.",
+      "reference": "Bem-vindos todos ao programa ao vivo desta noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 195,
+      "source": "संगीत हमारे दिलों को जोड़ता है और खुशी लाता है।",
+      "hypothesis": "A música conecta nossos corações e traz alegria.",
+      "reference": "A música conecta nossos corações e traz alegria.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 196,
+      "source": "वीडियो और ऑडियो का रीयल-टाइम अनुवाद शुरू हो गया है।",
+      "hypothesis": "A tradução em tempo real de vídeo e áudio foi iniciada.",
+      "reference": "A tradução em tempo real de vídeo e áudio foi iniciada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 197,
+      "source": "हमारे साथ बने रहें, अगला एपिसोड और भी रोमांचक होगा।",
+      "hypothesis": "Continue conosco, o próximo episódio será ainda mais emocionante.",
+      "reference": "Continue conosco, o próximo episódio será ainda mais emocionante.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 198,
+      "source": "Previously on our series, the truth was finally uncovered.",
+      "hypothesis": "Nos episódios anteriores da nossa série, a verdade finalmente foi revelada.",
+      "reference": "Nos episódios anteriores da nossa série, a verdade finalmente foi revelada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 199,
+      "source": "Turn on the closed captions for instant Portuguese translation.",
+      "hypothesis": "Ative as legendas ocultas para tradução instantânea em português.",
+      "reference": "Ative as legendas ocultas para tradução instantânea em português.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 200,
+      "source": "The camera pans across the neon skyline as the rain begins to fall.",
+      "hypothesis": "A câmera percorre o horizonte de neon enquanto a chuva começa a cair.",
+      "reference": "A câmera percorre o horizonte de neon enquanto a chuva começa a cair.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 201,
+      "source": "We need to get out of here before the security system locks down.",
+      "hypothesis": "Precisamos sair daqui antes que o sistema de segurança seja bloqueado.",
+      "reference": "Precisamos sair daqui antes que o sistema de segurança seja bloqueado.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 202,
+      "source": "This video is synchronized to the millisecond for smooth playback.",
+      "hypothesis": "Este vídeo está sincronizado ao milissegundo para reprodução fluida.",
+      "reference": "Este vídeo está sincronizado ao milissegundo para reprodução fluida.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 203,
+      "source": "Stay tuned after the credits for an exclusive bonus scene.",
+      "hypothesis": "Fique ligado após os créditos para uma cena bônus exclusiva.",
+      "reference": "Fique ligado após os créditos para uma cena bônus exclusiva.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 204,
+      "source": "The director's cut reveals an alternate ending that changes everything.",
+      "hypothesis": "A versão do diretor revela um final alternativo que muda tudo.",
+      "reference": "A versão do diretor revela um final alternativo que muda tudo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 205,
+      "source": "Audio clarity is enhanced so every whispered dialogue is translated.",
+      "hypothesis": "A clareza do áudio foi aprimorada para que cada diálogo sussurrado seja traduzido.",
+      "reference": "A clareza do áudio foi aprimorada para que cada diálogo sussurrado seja traduzido.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 206,
+      "source": "Breaking news from the studio: the championship final starts right now.",
+      "hypothesis": "Notícia de última hora do estúdio: a final do campeonato começa agora mesmo.",
+      "reference": "Notícia de última hora do estúdio: a final do campeonato começa agora mesmo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 207,
+      "source": "What a goal! The entire stadium just erupted in celebration!",
+      "hypothesis": "Que golaço! O estádio inteiro acabou de explodir em comemoração!",
+      "reference": "Que golaço! O estádio inteiro acabou de explodir em comemoração!",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 208,
+      "source": "Let's hear from our special guest live via satellite.",
+      "hypothesis": "Vamos ouvir nosso convidado especial ao vivo via satélite.",
+      "reference": "Vamos ouvir nosso convidado especial ao vivo via satélite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 209,
+      "source": "You are listening to late night radio with nonstop electronic beats.",
+      "hypothesis": "Você está ouvindo a rádio da madrugada com batidas eletrônicas sem parar.",
+      "reference": "Você está ouvindo a rádio da madrugada com batidas eletrônicas sem parar.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 210,
+      "source": "Drop the beat and let the crowd feel the energy tonight!",
+      "hypothesis": "Solta a batida e deixa a multidão sentir a energia hoje à noite!",
+      "reference": "Solta a batida e deixa a multidão sentir a energia hoje à noite!",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 211,
+      "source": "I gave up everything back home to start a new life with you.",
+      "hypothesis": "Eu abri mão de tudo lá em casa para começar uma nova vida com você.",
+      "reference": "Eu abri mão de tudo lá em casa para começar uma nova vida com você.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 212,
+      "source": "Are you sure you are ready to tell your parents the truth?",
+      "hypothesis": "Você tem certeza de que está pronto para contar a verdade aos seus pais?",
+      "reference": "Você tem certeza de que está pronto para contar a verdade aos seus pais?",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 213,
+      "source": "Our artificial intelligence learns from every single conversation.",
+      "hypothesis": "Nossa inteligência artificial aprende com cada conversa.",
+      "reference": "Nossa inteligência artificial aprende com cada conversa.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 214,
+      "source": "Real-time speech recognition and subtitle generation are both active.",
+      "hypothesis": "O reconhecimento de fala e a geração de legendas em tempo real estão ativos.",
+      "reference": "O reconhecimento de fala e a geração de legendas em tempo real estão ativos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 215,
+      "source": "The neural network adapts its tone for music, movies, and live TV.",
+      "hypothesis": "A rede neural adapta o tom para músicas, filmes e TV ao vivo.",
+      "reference": "A rede neural adapta o tom para músicas, filmes e TV ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 216,
+      "source": "No matter the language, the message reaches your screen instantly.",
+      "hypothesis": "Não importa o idioma, a mensagem chega à sua tela instantaneamente.",
+      "reference": "Não importa o idioma, a mensagem chega à sua tela instantaneamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 217,
+      "source": "We are broadcasting in ultra high definition with live bilingual captions.",
+      "hypothesis": "Estamos transmitindo em ultra alta definição com legendas bilíngues ao vivo.",
+      "reference": "Estamos transmitindo em ultra alta definição com legendas bilíngues ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 218,
+      "source": "Chasing shadows through the neon lights until the morning comes.",
+      "hypothesis": "Perseguindo sombras pelas luzes de neon até a manhã chegar.",
+      "reference": "Perseguindo sombras pelas luzes de neon até a manhã chegar.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 219,
+      "source": "Feel the fire burning deep inside my chest tonight.",
+      "hypothesis": "Sinta o fogo queimando fundo no meu peito esta noite.",
+      "reference": "Sinta o fogo queimando fundo no meu peito esta noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 220,
+      "source": "No chains can hold us down when the music sets us free.",
+      "hypothesis": "Nenhuma corrente pode nos prender quando a música nos liberta.",
+      "reference": "Nenhuma corrente pode nos prender quando a música nos liberta.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 221,
+      "source": "Echoes of your laughter still linger in the empty room.",
+      "hypothesis": "Ecos da sua risada ainda pairam no quarto vazio.",
+      "reference": "Ecos da sua risada ainda pairam no quarto vazio.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 222,
+      "source": "We are unstoppable, shining brighter than a thousand suns.",
+      "hypothesis": "Somos imparáveis, brilhando mais forte que mil sóis.",
+      "reference": "Somos imparáveis, brilhando mais forte que mil sóis.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 223,
+      "source": "Close your eyes and let the symphony carry you away.",
+      "hypothesis": "Feche os olhos e deixe a sinfonia levar você embora.",
+      "reference": "Feche os olhos e deixe a sinfonia levar você embora.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 224,
+      "source": "Lost in the rhythm of the underground techno pulse.",
+      "hypothesis": "Perdido no ritmo da pulsação do techno underground.",
+      "reference": "Perdido no ritmo da pulsação do techno underground.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 225,
+      "source": "Every scar tells a story of the battles we survived.",
+      "hypothesis": "Cada cicatriz conta uma história das batalhas que sobrevivemos.",
+      "reference": "Cada cicatriz conta uma história das batalhas que sobrevivemos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 226,
+      "source": "Estamos transmitiendo en directo desde el corazón de la ciudad.",
+      "hypothesis": "Estamos transmitindo ao vivo do coração da cidade.",
+      "reference": "Estamos transmitindo ao vivo do coração da cidade.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 227,
+      "source": "Esta canción me recuerda los mejores veranos de mi vida.",
+      "hypothesis": "Esta música me lembra os melhores verões da minha vida.",
+      "reference": "Esta música me lembra os melhores verões da minha vida.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 228,
+      "source": "Los subtítulos automáticos se sincronizan con cada palabra del audio.",
+      "hypothesis": "As legendas automáticas são sincronizadas com cada palavra do áudio.",
+      "reference": "As legendas automáticas são sincronizadas com cada palavra do áudio.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 229,
+      "source": "Bienvenidos a un nuevo episodio lleno de sorpresas y emoción.",
+      "hypothesis": "Bem-vindos a um novo episódio cheio de surpresas e emoção.",
+      "reference": "Bem-vindos a um novo episódio cheio de surpresas e emoção.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 230,
+      "source": "Siente la energía del público cantando al unísono.",
+      "hypothesis": "Sinta a energia do público cantando em uníssono.",
+      "reference": "Sinta a energia do público cantando em uníssono.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 231,
+      "source": "No te pierdas el resumen de noticias más importante del día.",
+      "hypothesis": "Não perca o resumo de notícias mais importante do dia.",
+      "reference": "Não perca o resumo de notícias mais importante do dia.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 232,
+      "source": "La inteligencia artificial traduce películas, series y música al instante.",
+      "hypothesis": "A inteligência artificial traduz filmes, séries e músicas instantaneamente.",
+      "reference": "A inteligência artificial traduz filmes, séries e músicas instantaneamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 233,
+      "source": "Cuando cae la noche, el ritmo nos une en la pista de baile.",
+      "hypothesis": "Quando a noite cai, o ritmo nos une na pista de dança.",
+      "reference": "Quando a noite cai, o ritmo nos une na pista de dança.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 234,
+      "source": "リアルタイム字幕で世界中の動画を楽しもう。",
+      "hypothesis": "Vamos aproveitar vídeos do mundo inteiro com legendas em tempo real.",
+      "reference": "Vamos aproveitar vídeos do mundo inteiro com legendas em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 235,
+      "source": "このメロディーが心に響き渡る。",
+      "hypothesis": "Esta melodia ecoa profundamente no coração.",
+      "reference": "Esta melodia ecoa profundamente no coração.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 236,
+      "source": "生配信をご覧の皆さん、コメントありがとうございます！",
+      "hypothesis": "Pessoal assistindo à transmissão ao vivo, obrigado pelos comentários!",
+      "reference": "Pessoal assistindo à transmissão ao vivo, obrigado pelos comentários!",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 237,
+      "source": "限界を超えて、新しい世界を切り開け！",
+      "hypothesis": "Ultrapasse seus limites e abra caminho para um novo mundo!",
+      "reference": "Ultrapasse seus limites e abra caminho para um novo mundo!",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 238,
+      "source": "今夜のゲストをお迎えします、大きな拍手をお願いします。",
+      "hypothesis": "Recebemos nosso convidado desta noite, uma grande salva de palmas, por favor.",
+      "reference": "Recebemos nosso convidado desta noite, uma grande salva de palmas, por favor.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 239,
+      "source": "星空の下で約束した夢は今も輝いている。",
+      "hypothesis": "O sonho que prometemos sob o céu estrelado ainda está brilhando.",
+      "reference": "O sonho que prometemos sob o céu estrelado ainda está brilhando.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 240,
+      "source": "실시간 자막이 모든 대사와 가사를 완벽하게 번역합니다.",
+      "hypothesis": "As legendas em tempo real traduzem perfeitamente cada fala e letra de música.",
+      "reference": "As legendas em tempo real traduzem perfeitamente cada fala e letra de música.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 241,
+      "source": "무대 위에서 빛나는 순간을 절대 잊지 못할 거야.",
+      "hypothesis": "Nunca vou esquecer o momento de brilhar no palco.",
+      "reference": "Nunca vou esquecer o momento de brilhar no palco.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 242,
+      "source": "지금 바로 라이브 방송에 참여하고 댓글을 남겨주세요.",
+      "hypothesis": "Participe agora mesmo da transmissão ao vivo e deixe seu comentário.",
+      "reference": "Participe agora mesmo da transmissão ao vivo e deixe seu comentário.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 243,
+      "source": "비가 내리는 밤, 너의 목소리가 그리워져.",
+      "hypothesis": "Nesta noite chuvosa, sinto falta da sua voz.",
+      "reference": "Nesta noite chuvosa, sinto falta da sua voz.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 244,
+      "source": "다음 라운드에 진출할 참가자를 발표하겠습니다.",
+      "hypothesis": "Vamos anunciar o participante que avançará para a próxima rodada.",
+      "reference": "Vamos anunciar o participante que avançará para a próxima rodada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 245,
+      "source": "人工智能字幕引擎正在实时翻译这段高清视频。",
+      "hypothesis": "O motor de legendas de inteligência artificial está traduzindo este vídeo em alta definição em tempo real.",
+      "reference": "O motor de legendas de inteligência artificial está traduzindo este vídeo em alta definição em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 246,
+      "source": "音乐响起的那一刻，全场观众都沸腾了。",
+      "hypothesis": "No momento em que a música começou, toda a plateia foi ao delírio.",
+      "reference": "No momento em que a música começou, toda a plateia foi ao delírio.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 247,
+      "source": "无论你在世界哪个角落，都能听懂这场直播。",
+      "hypothesis": "Não importa em qual canto do mundo você esteja, poderá entender esta transmissão ao vivo.",
+      "reference": "Não importa em qual canto do mundo você esteja, poderá entender esta transmissão ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 248,
+      "source": "星辰大海就在眼前，让我们一起出发吧。",
+      "hypothesis": "O mar de estrelas está bem diante de nós, vamos partir juntos.",
+      "reference": "O mar de estrelas está bem diante de nós, vamos partir juntos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 249,
+      "source": "本期播客将深入探讨未来科技与人工智能的发展。",
+      "hypothesis": "Este episódio do podcast vai aprofundar o futuro da tecnologia e da inteligência artificial.",
+      "reference": "Este episódio do podcast vai aprofundar o futuro da tecnologia e da inteligência artificial.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 250,
+      "source": "這場現場演唱會的氣氛實在太震撼了。",
+      "hypothesis": "A atmosfera deste show ao vivo está realmente impressionante.",
+      "reference": "A atmosfera deste show ao vivo está realmente impressionante.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 251,
+      "source": "透過即時語音翻譯，溝通再也沒有距離。",
+      "hypothesis": "Com a tradução de voz em tempo real, a comunicação não tem mais barreiras.",
+      "reference": "Com a tradução de voz em tempo real, a comunicação não tem mais barreiras.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 252,
+      "source": "La traduction en temps réel rend chaque film accessible à tous.",
+      "hypothesis": "A tradução em tempo real torna cada filme acessível a todos.",
+      "reference": "A tradução em tempo real torna cada filme acessível a todos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 253,
+      "source": "Danse avec moi jusqu'au bout de la nuit étoilée.",
+      "hypothesis": "Dance comigo até o fim da noite estrelada.",
+      "reference": "Dance comigo até o fim da noite estrelada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 254,
+      "source": "Bienvenue dans ce nouveau numéro de notre journal télévisé.",
+      "hypothesis": "Bem-vindos a esta nova edição do nosso telejornal.",
+      "reference": "Bem-vindos a esta nova edição do nosso telejornal.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 255,
+      "source": "Le rythme de cette chanson résonne dans toute la salle.",
+      "hypothesis": "O ritmo desta música ressoa por todo o salão.",
+      "reference": "O ritmo desta música ressoa por todo o salão.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 256,
+      "source": "Die künstliche Intelligenz übersetzt Videos und Musik ohne Verzögerung.",
+      "hypothesis": "A inteligência artificial traduz vídeos e músicas sem atraso.",
+      "reference": "A inteligência artificial traduz vídeos e músicas sem atraso.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 257,
+      "source": "Spür den Bass und tanze durch die ganze Nacht.",
+      "hypothesis": "Sinta o grave e dance a noite inteira.",
+      "reference": "Sinta o grave e dance a noite inteira.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 258,
+      "source": "Willkommen zurück zu unserer heutigen Live-Sendung.",
+      "hypothesis": "Bem-vindos de volta à nossa transmissão ao vivo de hoje.",
+      "reference": "Bem-vindos de volta à nossa transmissão ao vivo de hoje.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 259,
+      "source": "Jedes Wort wird präzise in Echtzeit untertitelt.",
+      "hypothesis": "Cada palavra é legendada com precisão em tempo real.",
+      "reference": "Cada palavra é legendada com precisão em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 260,
+      "source": "Questa melodia accende il cuore di chi ascolta.",
+      "hypothesis": "Esta melodia acende o coração de quem ouve.",
+      "reference": "Esta melodia acende o coração de quem ouve.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 261,
+      "source": "La traduzione simultanea funziona su film, podcast e musica.",
+      "hypothesis": "A tradução simultânea funciona em filmes, podcasts e músicas.",
+      "reference": "A tradução simultânea funciona em filmes, podcasts e músicas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 262,
+      "source": "Restate con noi per il gran finale della serata.",
+      "hypothesis": "Fiquem conosco para o grande final da noite.",
+      "reference": "Fiquem conosco para o grande final da noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 263,
+      "source": "Искусственный интеллект мгновенно создаёт субтитры для любого видео.",
+      "hypothesis": "A inteligência artificial cria legendas instantaneamente para qualquer vídeo.",
+      "reference": "A inteligência artificial cria legendas instantaneamente para qualquer vídeo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 264,
+      "source": "Подними руки вверх и почувствуй ритм этой ночи.",
+      "hypothesis": "Levante as mãos para o alto e sinta o ritmo desta noite.",
+      "reference": "Levante as mãos para o alto e sinta o ritmo desta noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 265,
+      "source": "Спасибо, что смотрите наш прямой эфир со всего мира.",
+      "hypothesis": "Obrigado por assistir à nossa transmissão ao vivo de todo o mundo.",
+      "reference": "Obrigado por assistir à nossa transmissão ao vivo de todo o mundo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 266,
+      "source": "الذكاء الاصطناعي يترجم الأفلام والأغاني والبرامج مباشرة.",
+      "hypothesis": "A inteligência artificial traduz filmes, músicas e programas ao vivo.",
+      "reference": "A inteligência artificial traduz filmes, músicas e programas ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 267,
+      "source": "استمتع بالموسيقى مع الترجمة الفورية لكل كلمة.",
+      "hypothesis": "Aproveite a música com tradução instantânea de cada palavra.",
+      "reference": "Aproveite a música com tradução instantânea de cada palavra.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 268,
+      "source": "أهلاً بكم في حلقة جديدة من البودكاست المباشر.",
+      "hypothesis": "Bem-vindos a um novo episódio do podcast ao vivo.",
+      "reference": "Bem-vindos a um novo episódio do podcast ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 269,
+      "source": "कृत्रिम बुद्धिमत्ता हर गाने और वीडियो का तुरंत अनुवाद करती है।",
+      "hypothesis": "A inteligência artificial traduz instantaneamente cada música e vídeo.",
+      "reference": "A inteligência artificial traduz instantaneamente cada música e vídeo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 270,
+      "source": "इस रात की धुन में खो जाओ और दिल से गाओ।",
+      "hypothesis": "Perca-se na melodia desta noite e cante de coração.",
+      "reference": "Perca-se na melodia desta noite e cante de coração.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 271,
+      "source": "ब्रेकिंग न्यूज़ और लाइव प्रसारण में आपका स्वागत है।",
+      "hypothesis": "Bem-vindos às notícias de última hora e à transmissão ao vivo.",
+      "reference": "Bem-vindos às notícias de última hora e à transmissão ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 272,
+      "source": "Bu akşamki canlı yayın programımıza hoş geldiniz.",
+      "hypothesis": "Bem-vindos ao nosso programa de transmissão ao vivo desta noite.",
+      "reference": "Bem-vindos ao nosso programa de transmissão ao vivo desta noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 273,
+      "source": "Yapay zeka videoları ve şarkıları anında çeviriyor.",
+      "hypothesis": "A inteligência artificial traduz vídeos e músicas instantaneamente.",
+      "reference": "A inteligência artificial traduz vídeos e músicas instantaneamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 274,
+      "source": "Yıldızların altında bu şarkıyı senin için söylüyorum.",
+      "hypothesis": "Sob as estrelas, estou cantando esta música para você.",
+      "reference": "Sob as estrelas, estou cantando esta música para você.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 275,
+      "source": "Gerçek zamanlı altyazılar her sahneyi mükemmel senkronize eder.",
+      "hypothesis": "As legendas em tempo real sincronizam cada cena perfeitamente.",
+      "reference": "As legendas em tempo real sincronizam cada cena perfeitamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 276,
+      "source": "Gelecek bölümde büyük sır nihayet ortaya çıkacak.",
+      "hypothesis": "No próximo episódio, o grande segredo finalmente virá à tona.",
+      "reference": "No próximo episódio, o grande segredo finalmente virá à tona.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 277,
+      "source": "Welkom bij de live uitzending van ons muziekfestival vanavond.",
+      "hypothesis": "Bem-vindos à transmissão ao vivo do nosso festival de música desta noite.",
+      "reference": "Bem-vindos à transmissão ao vivo do nosso festival de música desta noite.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 278,
+      "source": "Kunstmatige intelligentie vertaalt video's en audio in realtime.",
+      "hypothesis": "A inteligência artificial traduz vídeos e áudios em tempo real.",
+      "reference": "A inteligência artificial traduz vídeos e áudios em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 279,
+      "source": "Voel de bas en dans tot de zon weer opkomt.",
+      "hypothesis": "Sinta o grave e dance até o sol nascer novamente.",
+      "reference": "Sinta o grave e dance até o sol nascer novamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 280,
+      "source": "Schakel de live ondertiteling in voor directe vertaling.",
+      "hypothesis": "Ative as legendas ao vivo para tradução direta.",
+      "reference": "Ative as legendas ao vivo para tradução direta.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 281,
+      "source": "Bedankt voor het kijken naar deze speciale aflevering.",
+      "hypothesis": "Obrigado por assistir a este episódio especial.",
+      "reference": "Obrigado por assistir a este episódio especial.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 282,
+      "source": "Open-source neural machine translation empowers developers worldwide.",
+      "hypothesis": "A tradução automática neural de código aberto capacita desenvolvedores no mundo todo.",
+      "reference": "A tradução automática neural de código aberto capacita desenvolvedores no mundo todo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 283,
+      "source": "Keep all timestamps synchronized to the exact millisecond.",
+      "hypothesis": "Mantenha todos os timestamps sincronizados no milissegundo exato.",
+      "reference": "Mantenha todos os timestamps sincronizados no milissegundo exato.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 284,
+      "source": "Fine-tuning a pretrained multilingual model reduces training costs drastically.",
+      "hypothesis": "Fazer o ajuste fino de um modelo multilíngue pré-treinado reduz drasticamente os custos de treinamento.",
+      "reference": "Fazer o ajuste fino de um modelo multilíngue pré-treinado reduz drasticamente os custos de treinamento.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 285,
+      "source": "This engine runs completely offline on standard consumer hardware.",
+      "hypothesis": "Este motor funciona totalmente offline em hardware doméstico comum.",
+      "reference": "Este motor funciona totalmente offline em hardware doméstico comum.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 286,
+      "source": "Always validate translation quality using BLEU, chrF++, and COMET metrics.",
+      "hypothesis": "Sempre valide a qualidade da tradução usando as métricas BLEU, chrF++ e COMET.",
+      "reference": "Sempre valide a qualidade da tradução usando as métricas BLEU, chrF++ e COMET.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 287,
+      "source": "The wizard opened an ancient grimoire filled with forgotten runes.",
+      "hypothesis": "O mago abriu um grimório antigo repleto de runas esquecidas.",
+      "reference": "O mago abriu um grimório antigo repleto de runas esquecidas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 288,
+      "source": "Quantizing Transformer weights to INT8 accelerates CPU inference up to four times.",
+      "hypothesis": "Quantizar os pesos do Transformer para INT8 acelera a inferência em CPU em até quatro vezes.",
+      "reference": "Quantizar os pesos do Transformer para INT8 acelera a inferência em CPU em até quatro vezes.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 289,
+      "source": "Preserve Markdown formatting, code blocks, and glossary terms untouched.",
+      "hypothesis": "Preserve intactas a formatação Markdown, os blocos de código e os termos do glossário.",
+      "reference": "Preserve intactas a formatação Markdown, os blocos de código e os termos do glossário.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 290,
+      "source": "Parallel corpus cleaning removes noisy pairs and duplicate sentences before training.",
+      "hypothesis": "A limpeza de corpus paralelo remove pares ruidosos e frases duplicadas antes do treinamento.",
+      "reference": "A limpeza de corpus paralelo remove pares ruidosos e frases duplicadas antes do treinamento.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 291,
+      "source": "Modern browser runtimes execute WebAssembly and WebGPU models privately on the client.",
+      "hypothesis": "Motores modernos de navegador executam modelos WebAssembly e WebGPU de forma privada no cliente.",
+      "reference": "Motores modernos de navegador executam modelos WebAssembly e WebGPU de forma privada no cliente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 292,
+      "source": "Low-Rank Adaptation allows fine-tuning billion-parameter models on a single GPU.",
+      "hypothesis": "A Adaptação de Baixa Classificação permite ajustar modelos de bilhões de parâmetros em uma única GPU.",
+      "reference": "A Adaptação de Baixa Classificação permite ajustar modelos de bilhões de parâmetros em uma única GPU.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 293,
+      "source": "Direct many-to-many models avoid translation errors caused by English pivoting.",
+      "hypothesis": "Modelos diretos de muitos para muitos evitam erros de tradução causados pelo pivoteamento pelo inglês.",
+      "reference": "Modelos diretos de muitos para muitos evitam erros de tradução causados pelo pivoteamento pelo inglês.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 294,
+      "source": "The Nexus hub connects all seven cognitive layers into a unified AI system.",
+      "hypothesis": "O hub Nexus conecta todas as sete camadas cognitivas em um sistema de IA unificado.",
+      "reference": "O hub Nexus conecta todas as sete camadas cognitivas em um sistema de IA unificado.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 295,
+      "source": "Local agreement streaming eliminates subtitle flicker during live speech translation.",
+      "hypothesis": "O streaming de acordo local elimina a cintilação das legendas durante a tradução de fala ao vivo.",
+      "reference": "O streaming de acordo local elimina a cintilação das legendas durante a tradução de fala ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 296,
+      "source": "Adaptive translation memory learns from every correction in SQLite WAL mode.",
+      "hypothesis": "A memória de tradução adaptativa aprende com cada correção no modo SQLite WAL.",
+      "reference": "A memória de tradução adaptativa aprende com cada correção no modo SQLite WAL.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 297,
+      "source": "The browser extension translates entire web pages with bilingual overlay.",
+      "hypothesis": "A extensão de navegador traduz páginas web inteiras com sobreposição bilíngue.",
+      "reference": "A extensão de navegador traduz páginas web inteiras com sobreposição bilíngue.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 298,
+      "source": "Multi-agent translation uses draft, MQM critique, and final editorial polish.",
+      "hypothesis": "A tradução multiagente usa rascunho, crítica MQM e polimento editorial final.",
+      "reference": "A tradução multiagente usa rascunho, crítica MQM e polimento editorial final.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 299,
+      "source": "Export your fine-tuned model to CTranslate2 INT8 or ONNX for WebGPU.",
+      "hypothesis": "Exporte seu modelo ajustado para CTranslate2 INT8 ou ONNX para WebGPU.",
+      "reference": "Exporte seu modelo ajustado para CTranslate2 INT8 ou ONNX para WebGPU.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 300,
+      "source": "SentencePiece trains shared subword vocabularies across multiple languages.",
+      "hypothesis": "O SentencePiece treina vocabulários de subpalavras compartilhados entre vários idiomas.",
+      "reference": "O SentencePiece treina vocabulários de subpalavras compartilhados entre vários idiomas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 301,
+      "source": "TranslateGemma splits long documents into safe chunks preserving context.",
+      "hypothesis": "O TranslateGemma divide documentos longos em blocos seguros preservando o contexto.",
+      "reference": "O TranslateGemma divide documentos longos em blocos seguros preservando o contexto.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 302,
+      "source": "Seed-X delivers high-accuracy multilingual translation with reinforcement learning.",
+      "hypothesis": "O Seed-X oferece tradução multilíngue de alta precisão com aprendizado por reforço.",
+      "reference": "O Seed-X oferece tradução multilíngue de alta precisão com aprendizado por reforço.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 303,
+      "source": "La arquitectura multicapa conecta todos los motores de traducción en tiempo real.",
+      "hypothesis": "A arquitetura multicamadas conecta todos os motores de tradução em tempo real.",
+      "reference": "A arquitetura multicamadas conecta todos os motores de tradução em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 304,
+      "source": "多層ニューラルネットワークがリアルタイム翻訳の精度を飛躍的に高めます。",
+      "hypothesis": "A rede neural multicamadas eleva drasticamente a precisão da tradução em tempo real.",
+      "reference": "A rede neural multicamadas eleva drasticamente a precisão da tradução em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 305,
+      "source": "적응형 번역 메모리는 실시간으로 사용자의 수정 사항을 학습합니다.",
+      "hypothesis": "A memória de tradução adaptativa aprende as correções do usuário em tempo real.",
+      "reference": "A memória de tradução adaptativa aprende as correções do usuário em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 306,
+      "source": "多层智能枢纽将语音识别、实时字幕和自适应记忆无缝连接在一起。",
+      "hypothesis": "O hub inteligente multicamadas conecta perfeitamente reconhecimento de voz, legendas em tempo real e memória adaptativa.",
+      "reference": "O hub inteligente multicamadas conecta perfeitamente reconhecimento de voz, legendas em tempo real e memória adaptativa.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 307,
+      "source": "La mémoire de traduction adaptative améliore continuellement la qualité des sous-titres.",
+      "hypothesis": "A memória de tradução adaptativa melhora continuamente a qualidade das legendas.",
+      "reference": "A memória de tradução adaptativa melhora continuamente a qualidade das legendas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 308,
+      "source": "Die mehrschichtige KI-Architektur verbindet lokale Modelle und Live-Untertitel.",
+      "hypothesis": "A arquitetura de IA multicamadas conecta modelos locais e legendas ao vivo.",
+      "reference": "A arquitetura de IA multicamadas conecta modelos locais e legendas ao vivo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 309,
+      "source": "L'estensione del browser traduce intere pagine web in modalità bilingue.",
+      "hypothesis": "A extensão do navegador traduz páginas web inteiras em modo bilíngue.",
+      "reference": "A extensão do navegador traduz páginas web inteiras em modo bilíngue.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 310,
+      "source": "Многослойная архитектура ИИ объединяет перевод речи, видео и документов.",
+      "hypothesis": "A arquitetura de IA multicamadas unifica a tradução de fala, vídeo e documentos.",
+      "reference": "A arquitetura de IA multicamadas unifica a tradução de fala, vídeo e documentos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 311,
+      "source": "Çok katmanlı yapay zeka sistemi tüm çeviri motorlarını tek merkezde birleştirir.",
+      "hypothesis": "O sistema de inteligência artificial multicamadas une todos os motores de tradução em um único centro.",
+      "reference": "O sistema de inteligência artificial multicamadas une todos os motores de tradução em um único centro.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 312,
+      "source": "De meerlaagse architectuur verbindt spraakherkenning en live ondertiteling naadloos.",
+      "hypothesis": "A arquitetura multicamadas conecta reconhecimento de fala e legendas ao vivo perfeitamente.",
+      "reference": "A arquitetura multicamadas conecta reconhecimento de fala e legendas ao vivo perfeitamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 313,
+      "source": "البنية متعددة الطبقات تربط محركات الترجمة والذاكرة التكيفية في نظام واحد.",
+      "hypothesis": "A arquitetura multicamadas conecta os motores de tradução e a memória adaptativa em um único sistema.",
+      "reference": "A arquitetura multicamadas conecta os motores de tradução e a memória adaptativa em um único sistema.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 314,
+      "source": "बहुस्तरीय एआई प्रणाली रीयल-टाइम अनुवाद और अनुकूल मेमोरी को एक साथ जोड़ती है।",
+      "hypothesis": "O sistema de IA multicamadas integra tradução em tempo real e memória adaptativa em conjunto.",
+      "reference": "O sistema de IA multicamadas integra tradução em tempo real e memória adaptativa em conjunto.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 315,
+      "source": "로동자가 얼음보숭이를 먹습니다.",
+      "hypothesis": "O trabalhador está comendo sorvete.",
+      "reference": "O trabalhador está comendo sorvete.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 316,
+      "source": "노동자가 아이스크림을 먹습니다.",
+      "hypothesis": "O trabalhador está comendo sorvete.",
+      "reference": "O trabalhador está comendo sorvete.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 317,
+      "source": "콤퓨터로 인공지능 번역 시스템을 훈련합니다.",
+      "hypothesis": "Treinamos o sistema de tradução de inteligência artificial no computador.",
+      "reference": "Treinamos o sistema de tradução de inteligência artificial no computador.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 318,
+      "source": "简体中文与繁体中文实时智能翻译系统已激活。",
+      "hypothesis": "O sistema de tradução inteligente em tempo real de chinês simplificado e tradicional foi ativado.",
+      "reference": "O sistema de tradução inteligente em tempo real de chinês simplificado e tradicional foi ativado.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 319,
+      "source": "繁體國語學習與即時語音翻譯引擎正在持續進化。",
+      "hypothesis": "O motor de aprendizado de chinês tradicional e tradução de voz em tempo real está evoluindo continuamente.",
+      "reference": "O motor de aprendizado de chinês tradicional e tradução de voz em tempo real está evoluindo continuamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 320,
+      "source": "هوش مصنوعی ترجمه همزمان با یادگیری مداوم فعال شده است.",
+      "hypothesis": "A inteligência artificial de tradução em tempo real com aprendizado contínuo foi ativada.",
+      "reference": "A inteligência artificial de tradução em tempo real com aprendizado contínuo foi ativada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 321,
+      "source": "سیستم عصبی چندلایه زیرنویس ویدیوها و صداها را فوری ترجمه می‌کند.",
+      "hypothesis": "O sistema neural multicamadas traduz legendas de vídeos e áudios instantaneamente.",
+      "reference": "O sistema neural multicamadas traduz legendas de vídeos e áudios instantaneamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 322,
+      "source": "הבינה המלאכותית לתרגום בזמן אמת הופעלה בהצלחה.",
+      "hypothesis": "A inteligência artificial de tradução em tempo real foi ativada com sucesso.",
+      "reference": "A inteligência artificial de tradução em tempo real foi ativada com sucesso.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 323,
+      "source": "המערכת לומדת ומתפתחת באופן רציף עם בדיקות שמורות.",
+      "hypothesis": "O sistema aprende e evolui continuamente com testes salvos.",
+      "reference": "O sistema aprende e evolui continuamente com testes salvos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 324,
+      "source": "AtlasFlame Apex AI is now active with eight interconnected cognitive layers.",
+      "hypothesis": "A IA AtlasFlame Apex está ativa agora com oito camadas cognitivas interligadas.",
+      "reference": "A IA AtlasFlame Apex está ativa agora com oito camadas cognitivas interligadas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 325,
+      "source": "NVIDIA NIM and NeMo Guardrails reinforce safe autonomous intelligence.",
+      "hypothesis": "NVIDIA NIM e NeMo Guardrails reforçam a inteligência autônoma segura.",
+      "reference": "NVIDIA NIM e NeMo Guardrails reforçam a inteligência autônoma segura.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 326,
+      "source": "Continuous progress tracking saves every training milestone and automated test.",
+      "hypothesis": "O rastreamento de progresso contínuo salva cada marco de treinamento e teste automatizado.",
+      "reference": "O rastreamento de progresso contínuo salva cada marco de treinamento e teste automatizado.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 327,
+      "source": "North Korean Munhwaeo terms are normalized seamlessly into standard Korean.",
+      "hypothesis": "Termos do coreano do norte Munhwaeo são normalizados perfeitamente para o coreano padrão.",
+      "reference": "Termos do coreano do norte Munhwaeo são normalizados perfeitamente para o coreano padrão.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 328,
+      "source": "Programming languages such as Python, SQL, and TypeScript are detected automatically.",
+      "hypothesis": "Linguagens de programação como Python, SQL e TypeScript são detectadas automaticamente.",
+      "reference": "Linguagens de programação como Python, SQL e TypeScript são detectadas automaticamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 329,
+      "source": "Automated test reports are persisted in JSON for full auditability.",
+      "hypothesis": "Relatórios de testes automatizados são persistidos em JSON para total auditabilidade.",
+      "reference": "Relatórios de testes automatizados são persistidos em JSON para total auditabilidade.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 330,
+      "source": "La inteligencia artificial AtlasFlame Apex está activada con progreso continuo.",
+      "hypothesis": "A inteligência artificial AtlasFlame Apex está ativada com progresso contínuo.",
+      "reference": "A inteligência artificial AtlasFlame Apex está ativada com progresso contínuo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 331,
+      "source": "継続的な学習と保存されたテストにより、AIは常に進化し続けます。",
+      "hypothesis": "Com aprendizado contínuo e testes salvos, a IA continua evoluindo constantemente.",
+      "reference": "Com aprendizado contínuo e testes salvos, a IA continua evoluindo constantemente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 332,
+      "source": "L'intelligence artificielle est activée avec suivi continu des progrès.",
+      "hypothesis": "A inteligência artificial está ativada com acompanhamento contínuo do progresso.",
+      "reference": "A inteligência artificial está ativada com acompanhamento contínuo do progresso.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 333,
+      "source": "Die künstliche Intelligenz ist aktiv und speichert alle Testergebnisse dauerhaft.",
+      "hypothesis": "A inteligência artificial está ativa e salva todos os resultados de testes permanentemente.",
+      "reference": "A inteligência artificial está ativa e salva todos os resultados de testes permanentemente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 334,
+      "source": "Искусственный интеллект активирован и непрерывно развивается.",
+      "hypothesis": "A inteligência artificial está ativada e evolui continuamente.",
+      "reference": "A inteligência artificial está ativada e evolui continuamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 335,
+      "source": "The Sovereign architecture organizes intelligence into nine structured cognitive layers.",
+      "hypothesis": "A arquitetura Sovereign organiza a inteligência em nove camadas cognitivas estruturadas.",
+      "reference": "A arquitetura Sovereign organiza a inteligência em nove camadas cognitivas estruturadas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 336,
+      "source": "The multilingual knowledge graph links entities, concepts, and domains across languages.",
+      "hypothesis": "O grafo de conhecimento multilíngue conecta entidades, conceitos e domínios entre idiomas.",
+      "reference": "O grafo de conhecimento multilíngue conecta entidades, conceitos e domínios entre idiomas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 337,
+      "source": "Self-reflection audits every translation for numeric accuracy, placeholders, and fluency.",
+      "hypothesis": "A autorreflexão audita cada tradução quanto à precisão numérica, marcadores e fluência.",
+      "reference": "A autorreflexão audita cada tradução quanto à precisão numérica, marcadores e fluência.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 338,
+      "source": "The structured task planner decomposes complex inputs into verifiable execution stages.",
+      "hypothesis": "O planejador de tarefas estruturado decompõe entradas complexas em estágios verificáveis de execução.",
+      "reference": "O planejador de tarefas estruturado decompõe entradas complexas em estágios verificáveis de execução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 339,
+      "source": "System health monitoring validates neural weights, memory databases, and cryptographic signatures.",
+      "hypothesis": "O monitoramento de saúde do sistema valida pesos neurais, bancos de memória e assinaturas criptográficas.",
+      "reference": "O monitoramento de saúde do sistema valida pesos neurais, bancos de memória e assinaturas criptográficas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 340,
+      "source": "Protected code blocks and template variables remain intact during document translation.",
+      "hypothesis": "Blocos de código protegidos e variáveis de modelo permanecem intactos durante a tradução de documentos.",
+      "reference": "Blocos de código protegidos e variáveis de modelo permanecem intactos durante a tradução de documentos.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 341,
+      "source": "Semantic routing selects the optimal engine based on domain, latency, and confidence.",
+      "hypothesis": "O roteamento semântico seleciona o motor ideal com base em domínio, latência e confiança.",
+      "reference": "O roteamento semântico seleciona o motor ideal com base em domínio, latência e confiança.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 342,
+      "source": "Continuous learning transforms validated translations into permanent neural improvements.",
+      "hypothesis": "O aprendizado contínuo transforma traduções validadas em melhorias neurais permanentes.",
+      "reference": "O aprendizado contínuo transforma traduções validadas em melhorias neurais permanentes.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 343,
+      "source": "El grafo de conocimiento multilingüe mantiene la coherencia terminológica en todo el sistema.",
+      "hypothesis": "O grafo de conhecimento multilíngue mantém a coerência terminológica em todo o sistema.",
+      "reference": "O grafo de conhecimento multilíngue mantém a coerência terminológica em todo o sistema.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 344,
+      "source": "La autorreflexión verifica automáticamente la calidad antes de entregar la traducción final.",
+      "hypothesis": "A autorreflexão verifica automaticamente a qualidade antes de entregar a tradução final.",
+      "reference": "A autorreflexão verifica automaticamente a qualidade antes de entregar a tradução final.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 345,
+      "source": "Le planificateur structuré décompose chaque tâche complexe en étapes vérifiables.",
+      "hypothesis": "O planejador estruturado decompõe cada tarefa complexa em etapas verificáveis.",
+      "reference": "O planejador estruturado decompõe cada tarefa complexa em etapas verificáveis.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 346,
+      "source": "Der mehrsprachige Wissensgraph verknüpft Fachbegriffe konsistent über alle Ebenen.",
+      "hypothesis": "O grafo de conhecimento multilíngue vincula termos técnicos de forma consistente em todas as camadas.",
+      "reference": "O grafo de conhecimento multilíngue vincula termos técnicos de forma consistente em todas as camadas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 347,
+      "source": "L'architettura cognitiva a nove livelli garantisce precisione e apprendimento continuo.",
+      "hypothesis": "A arquitetura cognitiva de nove camadas garante precisão e aprendizado contínuo.",
+      "reference": "A arquitetura cognitiva de nove camadas garante precisão e aprendizado contínuo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 348,
+      "source": "多言語知識グラフと自己省察レイヤーが翻訳品質を継続的に最適化します。",
+      "hypothesis": "O grafo de conhecimento multilíngue e a camada de autorreflexão otimizam continuamente a qualidade da tradução.",
+      "reference": "O grafo de conhecimento multilíngue e a camada de autorreflexão otimizam continuamente a qualidade da tradução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 349,
+      "source": "구조화된 작업 플래너와 지식 그래프가 모든 번역 계층을 정밀하게 조율합니다.",
+      "hypothesis": "O planejador de tarefas estruturado e o grafo de conhecimento coordenam com precisão todas as camadas de tradução.",
+      "reference": "O planejador de tarefas estruturado e o grafo de conhecimento coordenam com precisão todas as camadas de tradução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 350,
+      "source": "九层主权认知架构结合知识图谱与自我反思机制，实现高精度实时翻译。",
+      "hypothesis": "A arquitetura cognitiva Sovereign de nove camadas combina grafo de conhecimento e autorreflexão para tradução em tempo real de alta precisão.",
+      "reference": "A arquitetura cognitiva Sovereign de nove camadas combina grafo de conhecimento e autorreflexão para tradução em tempo real de alta precisão.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 351,
+      "source": "Граф знаний и модуль саморефлексии гарантируют точность и связность каждого перевода.",
+      "hypothesis": "O grafo de conhecimento e o módulo de autorreflexão garantem precisão e coerência em cada tradução.",
+      "reference": "O grafo de conhecimento e o módulo de autorreflexão garantem precisão e coerência em cada tradução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 352,
+      "source": "يربط الرسم البياني المعرفي متعدد اللغات المفاهيم بدقة عبر جميع طبقات الذكاء الاصطناعي.",
+      "hypothesis": "O grafo de conhecimento multilíngue conecta conceitos com precisão em todas as camadas da inteligência artificial.",
+      "reference": "O grafo de conhecimento multilíngue conecta conceitos com precisão em todas as camadas da inteligência artificial.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 353,
+      "source": "नौ-स्तरीय संज्ञानात्मक संरचना और ज्ञान ग्राफ अनुवाद की सटीकता को निरंतर बढ़ाते हैं।",
+      "hypothesis": "A estrutura cognitiva de nove camadas e o grafo de conhecimento elevam continuamente a precisão da tradução.",
+      "reference": "A estrutura cognitiva de nove camadas e o grafo de conhecimento elevam continuamente a precisão da tradução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 354,
+      "source": "Çok dilli bilgi grafiği ve öz değerlendirme katmanı her çeviriyi doğrular.",
+      "hypothesis": "O grafo de conhecimento multilíngue e a camada de autoavaliação validam cada tradução.",
+      "reference": "O grafo de conhecimento multilíngue e a camada de autoavaliação validam cada tradução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 355,
+      "source": "De gestructureerde taakplanner verdeelt complexe vertalingen in controleerbare stappen.",
+      "hypothesis": "O planejador de tarefas estruturado divide traduções complexas em etapas verificáveis.",
+      "reference": "O planejador de tarefas estruturado divide traduções complexas em etapas verificáveis.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 356,
+      "source": "گراف دانش چندزبانه و لایه خودارزیابی کیفیت ترجمه را به‌طور پیوسته بهبود می‌بخشند.",
+      "hypothesis": "O grafo de conhecimento multilíngue e a camada de autoavaliação aprimoram continuamente a qualidade da tradução.",
+      "reference": "O grafo de conhecimento multilíngue e a camada de autoavaliação aprimoram continuamente a qualidade da tradução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 357,
+      "source": "גרף הידע הרב-לשוני ושכבת הרפלקציה העצמית משפרים את איכות התרגום באופן רציף.",
+      "hypothesis": "O grafo de conhecimento multilíngue e a camada de autorreflexão aprimoram continuamente a qualidade da tradução.",
+      "reference": "O grafo de conhecimento multilíngue e a camada de autorreflexão aprimoram continuamente a qualidade da tradução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 358,
+      "source": "結構化任務規劃器與多語言知識圖譜全面強化人工智慧的推理與翻譯能力。",
+      "hypothesis": "O planejador de tarefas estruturado e o grafo de conhecimento multilíngue fortalecem integralmente o raciocínio e a tradução da inteligência artificial.",
+      "reference": "O planejador de tarefas estruturado e o grafo de conhecimento multilíngue fortalecem integralmente o raciocínio e a tradução da inteligência artificial.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 359,
+      "source": "Every cognitive layer reports real-time telemetry to the central Sovereign health monitor.",
+      "hypothesis": "Cada camada cognitiva envia telemetria em tempo real para o monitor central de saúde Sovereign.",
+      "reference": "Cada camada cognitiva envia telemetria em tempo real para o monitor central de saúde Sovereign.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 360,
+      "source": "Zero-trust cryptography protects the knowledge graph, neural checkpoints, and audit logs.",
+      "hypothesis": "A criptografia zero-trust protege o grafo de conhecimento, os checkpoints neurais e os logs de auditoria.",
+      "reference": "A criptografia zero-trust protege o grafo de conhecimento, os checkpoints neurais e os logs de auditoria.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 361,
+      "source": "A inteligência artificial AtlasFlame Omni está treinada e validada com milhares de testes.",
+      "hypothesis": "A inteligência artificial AtlasFlame Omni está treinada e validada com milhares de testes.",
+      "reference": "A inteligência artificial AtlasFlame Omni está treinada e validada com milhares de testes.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 362,
+      "source": "O motor neural processa traduções em tempo real com precisão e segurança criptográfica.",
+      "hypothesis": "O motor neural processa traduções em tempo real com precisão e segurança criptográfica.",
+      "reference": "O motor neural processa traduções em tempo real com precisão e segurança criptográfica.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 363,
+      "source": "Todos os idiomas, incluindo português, chinês, coreano e japonês, são auditados continuamente.",
+      "hypothesis": "Todos os idiomas, incluindo português, chinês, coreano e japonês, são auditados continuamente.",
+      "reference": "Todos os idiomas, incluindo português, chinês, coreano e japonês, são auditados continuamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 364,
+      "source": "O grafo de conhecimento multilíngue preserva termos técnicos e entidades nomeadas.",
+      "hypothesis": "O grafo de conhecimento multilíngue preserva termos técnicos e entidades nomeadas.",
+      "reference": "O grafo de conhecimento multilíngue preserva termos técnicos e entidades nomeadas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 365,
+      "source": "A bateria massiva de testes garante estabilidade operacional vinte e quatro horas por dia.",
+      "hypothesis": "A bateria massiva de testes garante estabilidade operacional vinte e quatro horas por dia.",
+      "reference": "A bateria massiva de testes garante estabilidade operacional vinte e quatro horas por dia.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 366,
+      "source": "数千次多语言翻译压力测试全部通过，系统性能达到最佳状态。",
+      "hypothesis": "Milhares de testes de estresse de tradução multilíngue foram aprovados, e o desempenho do sistema atingiu o estado ideal.",
+      "reference": "Milhares de testes de estresse de tradução multilíngue foram aprovados, e o desempenho do sistema atingiu o estado ideal.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 367,
+      "source": "人工智能引擎支持葡萄牙语、中文、日语、韩语和阿拉伯语的实时互译。",
+      "hypothesis": "O motor de inteligência artificial suporta tradução em tempo real entre português, chinês, japonês, coreano e árabe.",
+      "reference": "O motor de inteligência artificial suporta tradução em tempo real entre português, chinês, japonês, coreano e árabe.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 368,
+      "source": "持续学习模块将每一次验证过的翻译转化为永久的神经网络提升。",
+      "hypothesis": "O módulo de aprendizado contínuo transforma cada tradução validada em uma melhoria neural permanente.",
+      "reference": "O módulo de aprendizado contínuo transforma cada tradução validada em uma melhoria neural permanente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 369,
+      "source": "系統已完成數千次多語言翻譯自動化測試並更新至第十代核心。",
+      "hypothesis": "O sistema concluiu milhares de testes automatizados de tradução multilíngue e foi atualizado para o núcleo de décima geração.",
+      "reference": "O sistema concluiu milhares de testes automatizados de tradução multilíngue e foi atualizado para o núcleo de décima geração.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 370,
+      "source": "多語言知識圖譜確保繁體中文與葡萄牙語之間的術語完全一致。",
+      "hypothesis": "O grafo de conhecimento multilíngue garante total consistência terminológica entre chinês tradicional e português.",
+      "reference": "O grafo de conhecimento multilíngue garante total consistência terminológica entre chinês tradicional e português.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 371,
+      "source": "Thousands of automated multilingual translation tests have been executed and verified.",
+      "hypothesis": "Milhares de testes automatizados de tradução multilíngue foram executados e verificados.",
+      "reference": "Milhares de testes automatizados de tradução multilíngue foram executados e verificados.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 372,
+      "source": "AtlasFlame Hyperion-Omni delivers low-latency neural translation across seventeen languages.",
+      "hypothesis": "A AtlasFlame Hyperion-Omni entrega tradução neural de baixa latência em dezessete idiomas.",
+      "reference": "A AtlasFlame Hyperion-Omni entrega tradução neural de baixa latência em dezessete idiomas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 373,
+      "source": "Every language pipeline passed stress testing for accuracy, reflection, and speed.",
+      "hypothesis": "Cada pipeline de idioma passou nos testes de estresse de precisão, reflexão e velocidade.",
+      "reference": "Cada pipeline de idioma passou nos testes de estresse de precisão, reflexão e velocidade.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 374,
+      "source": "Miles de pruebas de traducción multilingüe validaron la versión diez de AtlasFlame.",
+      "hypothesis": "Milhares de testes de tradução multilíngue validaram a versão dez da AtlasFlame.",
+      "reference": "Milhares de testes de tradução multilíngue validaram a versão dez da AtlasFlame.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 375,
+      "source": "El motor neuronal mantiene máxima fidelidad en textos técnicos, subtítulos y voz.",
+      "hypothesis": "O motor neural mantém máxima fidelidade em textos técnicos, legendas e voz.",
+      "reference": "O motor neural mantém máxima fidelidade em textos técnicos, legendas e voz.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 376,
+      "source": "Des milliers de tests de traduction multilingue ont confirmé la robustesse du système.",
+      "hypothesis": "Milhares de testes de tradução multilíngue confirmaram a robustez do sistema.",
+      "reference": "Milhares de testes de tradução multilíngue confirmaram a robustez do sistema.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 377,
+      "source": "L'architecture à neuf couches optimise la précision et la latence en temps réel.",
+      "hypothesis": "A arquitetura de nove camadas otimiza a precisão e a latência em tempo real.",
+      "reference": "A arquitetura de nove camadas otimiza a precisão e a latência em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 378,
+      "source": "Tausende mehrsprachige Übersetzungstests wurden erfolgreich durchgeführt und gespeichert.",
+      "hypothesis": "Milhares de testes de tradução multilíngue foram executados e salvos com sucesso.",
+      "reference": "Milhares de testes de tradução multilíngue foram executados e salvos com sucesso.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 379,
+      "source": "Das neuronale Modell verbessert sich kontinuierlich durch automatisierte Qualitätsprüfungen.",
+      "hypothesis": "O modelo neural melhora continuamente por meio de verificações automatizadas de qualidade.",
+      "reference": "O modelo neural melhora continuamente por meio de verificações automatizadas de qualidade.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 380,
+      "source": "Migliaia di test di traduzione multilingue confermano l'affidabilità di AtlasFlame Omni.",
+      "hypothesis": "Milhares de testes de tradução multilíngue confirmam a confiabilidade da AtlasFlame Omni.",
+      "reference": "Milhares de testes de tradução multilíngue confirmam a confiabilidade da AtlasFlame Omni.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 381,
+      "source": "La riflessione automatica controlla numeri, variabili e punteggiatura in ogni frase.",
+      "hypothesis": "A reflexão automática verifica números, variáveis e pontuação em cada frase.",
+      "reference": "A reflexão automática verifica números, variáveis e pontuação em cada frase.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 382,
+      "source": "数千件の多言語翻訳テストが完了し、AIコアが最新バージョンに更新されました。",
+      "hypothesis": "Milhares de testes de tradução multilíngue foram concluídos e o núcleo de IA foi atualizado para a versão mais recente.",
+      "reference": "Milhares de testes de tradução multilíngue foram concluídos e o núcleo de IA foi atualizado para a versão mais recente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 383,
+      "source": "日本語とポルトガル語の高精度なリアルタイム翻訳が安定して稼働しています。",
+      "hypothesis": "A tradução em tempo real de alta precisão entre japonês e português está operando com estabilidade.",
+      "reference": "A tradução em tempo real de alta precisão entre japonês e português está operando com estabilidade.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 384,
+      "source": "수천 건의 다국어 번역 테스트가 통과되어 인공지능이 최신 버전으로 업데이트되었습니다.",
+      "hypothesis": "Milhares de testes de tradução multilíngue foram aprovados e a inteligência artificial foi atualizada para a versão mais recente.",
+      "reference": "Milhares de testes de tradução multilíngue foram aprovados e a inteligência artificial foi atualizada para a versão mais recente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 385,
+      "source": "로동자와 과학자들이 새로운 번역 체계를 검증하고 있습니다.",
+      "hypothesis": "Trabalhadores e cientistas estão validando o novo sistema de tradução.",
+      "reference": "Trabalhadores e cientistas estão validando o novo sistema de tradução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 386,
+      "source": "Тысячи тестов многоязычного перевода успешно пройдены и сохранены в системе.",
+      "hypothesis": "Milhares de testes de tradução multilíngue foram aprovados com sucesso e salvos no sistema.",
+      "reference": "Milhares de testes de tradução multilíngue foram aprovados com sucesso e salvos no sistema.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 387,
+      "source": "Нейронный движок обеспечивает мгновенный и точный перевод на семнадцать языков.",
+      "hypothesis": "O motor neural oferece tradução instantânea e precisa para dezessete idiomas.",
+      "reference": "O motor neural oferece tradução instantânea e precisa para dezessete idiomas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 388,
+      "source": "تم تنفيذ آلاف اختبارات الترجمة متعددة اللغات بنجاح وتحديث الذكاء الاصطناعي.",
+      "hypothesis": "Milhares de testes de tradução multilíngue foram executados com sucesso e a inteligência artificial foi atualizada.",
+      "reference": "Milhares de testes de tradução multilíngue foram executados com sucesso e a inteligência artificial foi atualizada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 389,
+      "source": "يحافظ النظام العصبي على دقة عالية في جميع اللغات العالمية.",
+      "hypothesis": "O sistema neural mantém alta precisão em todos os idiomas globais.",
+      "reference": "O sistema neural mantém alta precisão em todos os idiomas globais.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 390,
+      "source": "هزاران آزمون ترجمه چندزبانه با موفقیت اجرا و در گزارش نهایی ذخیره شد.",
+      "hypothesis": "Milhares de testes de tradução multilíngue foram executados com sucesso e salvos no relatório final.",
+      "reference": "Milhares de testes de tradução multilíngue foram executados com sucesso e salvos no relatório final.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 391,
+      "source": "هوش مصنوعی اطلس‌فلیم با پیشرفت مداوم به نسخه دهم ارتقا یافت.",
+      "hypothesis": "A inteligência artificial AtlasFlame foi atualizada para a décima versão com progresso contínuo.",
+      "reference": "A inteligência artificial AtlasFlame foi atualizada para a décima versão com progresso contínuo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 392,
+      "source": "אלפי בדיקות תרגום רב-לשוניות הושלמו בהצלחה והמערכת עודכנה לגרסה עשר.",
+      "hypothesis": "Milhares de testes de tradução multilíngue foram concluídos com sucesso e o sistema foi atualizado para a versão dez.",
+      "reference": "Milhares de testes de tradução multilíngue foram concluídos com sucesso e o sistema foi atualizado para a versão dez.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 393,
+      "source": "המנוע העצבי שומר על דיוק מרבי בתרגום בזמן אמת.",
+      "hypothesis": "O motor neural mantém precisão máxima na tradução em tempo real.",
+      "reference": "O motor neural mantém precisão máxima na tradução em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 394,
+      "source": "हजारों बहुभाषी अनुवाद परीक्षण सफलतापूर्वक पूरे हुए और एआई को अपडेट किया गया।",
+      "hypothesis": "Milhares de testes de tradução multilíngue foram concluídos com sucesso e a IA foi atualizada.",
+      "reference": "Milhares de testes de tradução multilíngue foram concluídos com sucesso e a IA foi atualizada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 395,
+      "source": "नौ-स्तरीय तंत्रिका वास्तुकला सभी भाषाओं में सटीक परिणाम देती है।",
+      "hypothesis": "A arquitetura neural de nove camadas entrega resultados precisos em todos os idiomas.",
+      "reference": "A arquitetura neural de nove camadas entrega resultados precisos em todos os idiomas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 396,
+      "source": "Binlerce çok dilli çeviri testi başarıyla tamamlandı ve yapay zeka güncellendi.",
+      "hypothesis": "Milhares de testes de tradução multilíngue foram concluídos com sucesso e a inteligência artificial foi atualizada.",
+      "reference": "Milhares de testes de tradução multilíngue foram concluídos com sucesso e a inteligência artificial foi atualizada.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 397,
+      "source": "Sürekli öğrenme ve bilgi grafiği her dilde yüksek doğruluk sağlar.",
+      "hypothesis": "O aprendizado contínuo e o grafo de conhecimento garantem alta precisão em cada idioma.",
+      "reference": "O aprendizado contínuo e o grafo de conhecimento garantem alta precisão em cada idioma.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 398,
+      "source": "Duizenden meertalige vertaaltests zijn met succes uitgevoerd en opgeslagen.",
+      "hypothesis": "Milhares de testes de tradução multilíngue foram executados e salvos com sucesso.",
+      "reference": "Milhares de testes de tradução multilíngue foram executados e salvos com sucesso.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 399,
+      "source": "De geüpdatete AtlasFlame Omni AI levert stabiele prestaties in zeventien talen.",
+      "hypothesis": "A IA atualizada AtlasFlame Omni entrega desempenho estável em dezessete idiomas.",
+      "reference": "A IA atualizada AtlasFlame Omni entrega desempenho estável em dezessete idiomas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 400,
+      "source": "All seventeen language benchmarks are permanently archived for continuous evolution.",
+      "hypothesis": "Todos os benchmarks dos dezessete idiomas ficam arquivados permanentemente para evolução contínua.",
+      "reference": "Todos os benchmarks dos dezessete idiomas ficam arquivados permanentemente para evolução contínua.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 401,
+      "source": "Break a leg on stage tonight, everyone is rooting for you.",
+      "hypothesis": "Boa sorte no palco hoje à noite, todo mundo está torcendo por você.",
+      "reference": "Boa sorte no palco hoje à noite, todo mundo está torcendo por você.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 402,
+      "source": "That bug was a blessing in disguise because it exposed a deeper flaw.",
+      "hypothesis": "Aquele bug foi um mal que veio para o bem, porque expôs uma falha mais profunda.",
+      "reference": "Aquele bug foi um mal que veio para o bem, porque expôs uma falha mais profunda.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 403,
+      "source": "Real-time neural distillation transfers contextual nuance directly into the model weights.",
+      "hypothesis": "A destilação neural em tempo real transfere nuances contextuais diretamente para os pesos do modelo.",
+      "reference": "A destilação neural em tempo real transfere nuances contextuais diretamente para os pesos do modelo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 404,
+      "source": "Keep the subtitle timing aligned to the millisecond with the speaker's voice.",
+      "hypothesis": "Mantenha a sincronia da legenda alinhada ao milissegundo com a voz do falante.",
+      "reference": "Mantenha a sincronia da legenda alinhada ao milissegundo com a voz do falante.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 405,
+      "source": "Do not cut corners when encrypting user data and cryptographic keys.",
+      "hypothesis": "Não pegue atalhos ao criptografar dados de usuários e chaves criptográficas.",
+      "reference": "Não pegue atalhos ao criptografar dados de usuários e chaves criptográficas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 406,
+      "source": "Once in a blue moon, a single optimization doubles system throughput.",
+      "hypothesis": "De vez em nunca, uma única otimização dobra a vazão do sistema.",
+      "reference": "De vez em nunca, uma única otimização dobra a vazão do sistema.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 407,
+      "source": "一石二鸟的优化策略同时降低了延迟并提高了翻译准确率。",
+      "hypothesis": "A estratégia de otimização de matar dois coelhos com uma cajadada só reduziu a latência e aumentou a precisão da tradução ao mesmo tempo.",
+      "reference": "A estratégia de otimização de matar dois coelhos com uma cajadada só reduziu a latência e aumentou a precisão da tradução ao mesmo tempo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 408,
+      "source": "实时知识蒸馏使神经网络在循环训练中持续进化。",
+      "hypothesis": "A destilação de conhecimento em tempo real permite que a rede neural evolua continuamente durante o treinamento em loop.",
+      "reference": "A destilação de conhecimento em tempo real permite que a rede neural evolua continuamente durante o treinamento em loop.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 409,
+      "source": "字幕时间轴必须与音频波形保持毫秒级同步。",
+      "hypothesis": "A linha do tempo das legendas deve manter sincronia em nível de milissegundos com a forma de onda do áudio.",
+      "reference": "A linha do tempo das legendas deve manter sincronia em nível de milissegundos com a forma de onda do áudio.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 410,
+      "source": "半途而废永远无法打造出世界级的人工智能系统。",
+      "hypothesis": "Desistir no meio do caminho nunca permitirá construir um sistema de inteligência artificial de nível mundial.",
+      "reference": "Desistir no meio do caminho nunca permitirá construir um sistema de inteligência artificial de nível mundial.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 411,
+      "source": "画蛇添足的修饰会破坏技术文档的清晰度。",
+      "hypothesis": "Enfeites desnecessários prejudicam a clareza da documentação técnica.",
+      "reference": "Enfeites desnecessários prejudicam a clareza da documentação técnica.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 412,
+      "source": "知識蒸餾將高階語言理解能力注入本地神經翻譯引擎。",
+      "hypothesis": "A destilação de conhecimento injeta capacidade avançada de compreensão linguística no motor de tradução neural local.",
+      "reference": "A destilação de conhecimento injeta capacidade avançada de compreensão linguística no motor de tradução neural local.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 413,
+      "source": "連續三十分鐘的迴圈訓練大幅提升了多語言檢索準確率。",
+      "hypothesis": "O treinamento em loop por trinta minutos consecutivos elevou drasticamente a precisão de recuperação multilíngue.",
+      "reference": "O treinamento em loop por trinta minutos consecutivos elevou drasticamente a precisão de recuperação multilíngue.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 414,
+      "source": "語音辨識與即時字幕渲染在電視端流暢運行。",
+      "hypothesis": "O reconhecimento de voz e a renderização de legendas em tempo real funcionam com fluidez na TV.",
+      "reference": "O reconhecimento de voz e a renderização de legendas em tempo real funcionam com fluidez na TV.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 415,
+      "source": "七転び八起きの精神で、システムは毎回の学習サイクルで強くなる。",
+      "hypothesis": "Com o espírito de cair sete vezes e levantar oito, o sistema fica mais forte a cada ciclo de aprendizado.",
+      "reference": "Com o espírito de cair sete vezes e levantar oito, o sistema fica mais forte a cada ciclo de aprendizado.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 416,
+      "source": "リアルタイム知識蒸留により、文脈に沿った自然なポルトガル語翻訳が実現します。",
+      "hypothesis": "Graças à destilação de conhecimento em tempo real, alcança-se uma tradução natural em português alinhada ao contexto.",
+      "reference": "Graças à destilação de conhecimento em tempo real, alcança-se uma tradução natural em português alinhada ao contexto.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 417,
+      "source": "漫画のセリフと効果音は、ニュアンスを損なわずに翻訳する必要があります。",
+      "hypothesis": "Os diálogos e onomatopeias de mangá precisam ser traduzidos sem perder as nuances.",
+      "reference": "Os diálogos e onomatopeias de mangá precisam ser traduzidos sem perder as nuances.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 418,
+      "source": "音声と字幕の同期ズレをゼロに近づける最適化が完了しました。",
+      "hypothesis": "A otimização para aproximar de zero o atraso de sincronia entre áudio e legendas foi concluída.",
+      "reference": "A otimização para aproximar de zero o atraso de sincronia entre áudio e legendas foi concluída.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 419,
+      "source": "실시간 지식 증류 훈련을 통해 다국어 번역 품질이 획기적으로 향상되었습니다.",
+      "hypothesis": "Por meio do treinamento com destilação de conhecimento em tempo real, a qualidade da tradução multilíngue melhorou drasticamente.",
+      "reference": "Por meio do treinamento com destilação de conhecimento em tempo real, a qualidade da tradução multilíngue melhorou drasticamente.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 420,
+      "source": "백지장도 맞들면 낫다는 말처럼 여러 엔진이 협력해 최적의 번역을 만듭니다.",
+      "hypothesis": "Como diz o ditado de que a união faz a força, vários motores cooperam para criar a tradução ideal.",
+      "reference": "Como diz o ditado de que a união faz a força, vários motores cooperam para criar a tradução ideal.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 421,
+      "source": "연속 루프 학습은 모델의 손실 함수를 안정적으로 최소화합니다.",
+      "hypothesis": "O aprendizado em loop contínuo minimiza de forma estável a função de perda do modelo.",
+      "reference": "O aprendizado em loop contínuo minimiza de forma estável a função de perda do modelo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 422,
+      "source": "평양식 표현과 서울식 표현을 정확하게 구분하여 번역합니다.",
+      "hypothesis": "Traduz distinguindo com precisão as expressões do estilo de Pyongyang e do estilo de Seul.",
+      "reference": "Traduz distinguindo com precisão as expressões do estilo de Pyongyang e do estilo de Seul.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 423,
+      "source": "No hay mal que por bien no venga cuando detectamos un error antes del lanzamiento.",
+      "hypothesis": "Há males que vêm para o bem quando detectamos um erro antes do lançamento.",
+      "reference": "Há males que vêm para o bem quando detectamos um erro antes do lançamento.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 424,
+      "source": "El entrenamiento continuo en bucle durante treinta minutos consolida la memoria semántica.",
+      "hypothesis": "O treinamento contínuo em loop durante trinta minutos consolida a memória semântica.",
+      "reference": "O treinamento contínuo em loop durante trinta minutos consolida a memória semântica.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 425,
+      "source": "La destilación de conocimiento transfiere precisión idiomática entre diecisiete idiomas.",
+      "hypothesis": "A destilação de conhecimento transfere precisão idiomática entre dezessete idiomas.",
+      "reference": "A destilação de conhecimento transfere precisão idiomática entre dezessete idiomas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 426,
+      "source": "Petit à petit, l'oiseau fait son nid grâce à l'apprentissage continu.",
+      "hypothesis": "De grão em grão a galinha enche o papo graças ao aprendizado contínuo.",
+      "reference": "De grão em grão a galinha enche o papo graças ao aprendizado contínuo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 427,
+      "source": "La distillation en temps réel renforce la cohérence terminologique du traducteur.",
+      "hypothesis": "A destilação em tempo real reforça a coerência terminológica do tradutor.",
+      "reference": "A destilação em tempo real reforça a coerência terminológica do tradutor.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 428,
+      "source": "Chaque cycle d'évolution réduit la perte et augmente le rappel sémantique.",
+      "hypothesis": "Cada ciclo de evolução reduz a perda e aumenta a revocação semântica.",
+      "reference": "Cada ciclo de evolução reduz a perda e aumenta a revocação semântica.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 429,
+      "source": "Übung macht den Meister, besonders bei kontinuierlichem neuronalem Training.",
+      "hypothesis": "A prática leva à perfeição, especialmente no treinamento neural contínuo.",
+      "reference": "A prática leva à perfeição, especialmente no treinamento neural contínuo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 430,
+      "source": "Die Echtzeit-Wissensdestillation verbessert idiomatische Übersetzungen spürbar.",
+      "hypothesis": "A destilação de conhecimento em tempo real melhora sensivelmente as traduções idiomáticas.",
+      "reference": "A destilação de conhecimento em tempo real melhora sensivelmente as traduções idiomáticas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 431,
+      "source": "Alle kryptografischen Signaturen werden nach jedem Trainingszyklus automatisch erneuert.",
+      "hypothesis": "Todas as assinaturas criptográficas são renovadas automaticamente após cada ciclo de treinamento.",
+      "reference": "Todas as assinaturas criptográficas são renovadas automaticamente após cada ciclo de treinamento.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 432,
+      "source": "Chi dorme non piglia pesci, perciò il demone lavora ventiquattro ore su ventiquattro.",
+      "hypothesis": "Quem dorme não pega peixe, por isso o daemon trabalha vinte e quatro horas por dia.",
+      "reference": "Quem dorme não pega peixe, por isso o daemon trabalha vinte e quatro horas por dia.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 433,
+      "source": "La distillazione della conoscenza affina le sfumature culturali in tempo reale.",
+      "hypothesis": "A destilação de conhecimento refina as nuances culturais em tempo real.",
+      "reference": "A destilação de conhecimento refina as nuances culturais em tempo real.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 434,
+      "source": "Il ciclo di addestramento continuo salva automaticamente il modello campione.",
+      "hypothesis": "O ciclo de treinamento contínuo salva automaticamente o modelo campeão.",
+      "reference": "O ciclo de treinamento contínuo salva automaticamente o modelo campeão.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 435,
+      "source": "Повторение — мать учения, особенно для нейросетевого переводчика.",
+      "hypothesis": "A repetição é a mãe do aprendizado, especialmente para um tradutor neural.",
+      "reference": "A repetição é a mãe do aprendizado, especialmente para um tradutor neural.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 436,
+      "source": "Дистилляция знаний в реальном времени повышает точность и естественность перевода.",
+      "hypothesis": "A destilação de conhecimento em tempo real aumenta a precisão e a naturalidade da tradução.",
+      "reference": "A destilação de conhecimento em tempo real aumenta a precisão e a naturalidade da tradução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 437,
+      "source": "Непрерывный цикл обучения обновляет веса модели и сохраняет контрольные точки.",
+      "hypothesis": "O ciclo contínuo de treinamento atualiza os pesos do modelo e salva pontos de verificação.",
+      "reference": "O ciclo contínuo de treinamento atualiza os pesos do modelo e salva pontos de verificação.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 438,
+      "source": "التقطير المعرفي الفوري يعزز دقة الترجمة العصبية عبر جميع اللغات.",
+      "hypothesis": "A destilação de conhecimento em tempo real aprimora a precisão da tradução neural em todos os idiomas.",
+      "reference": "A destilação de conhecimento em tempo real aprimora a precisão da tradução neural em todos os idiomas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 439,
+      "source": "التدريب المتواصل في حلقات يقلل الخسارة ويحسن الاستدعاء الدلالي.",
+      "hypothesis": "O treinamento contínuo em loops reduz a perda e melhora a recuperação semântica.",
+      "reference": "O treinamento contínuo em loops reduz a perda e melhora a recuperação semântica.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 440,
+      "source": "تقطیر دانش در زمان واقعی کیفیت ترجمه چندزبانه را به سطح بالاتری می‌رساند.",
+      "hypothesis": "A destilação de conhecimento em tempo real eleva a qualidade da tradução multilíngue a um nível superior.",
+      "reference": "A destilação de conhecimento em tempo real eleva a qualidade da tradução multilíngue a um nível superior.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 441,
+      "source": "آموزش مداوم در حلقه باعث تکامل پایدار شبکه عصبی می‌شود.",
+      "hypothesis": "O treinamento contínuo em loop promove a evolução estável da rede neural.",
+      "reference": "O treinamento contínuo em loop promove a evolução estável da rede neural.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 442,
+      "source": "זיקוק ידע בזמן אמת משפר את הדיוק והטבעיות של התרגום העצבי.",
+      "hypothesis": "A destilação de conhecimento em tempo real melhora a precisão e a naturalidade da tradução neural.",
+      "reference": "A destilação de conhecimento em tempo real melhora a precisão e a naturalidade da tradução neural.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 443,
+      "source": "אימון מחזורי רציף מחזק את הזיכרון הסמנטי של המערכת.",
+      "hypothesis": "O treinamento cíclico contínuo fortalece a memória semântica do sistema.",
+      "reference": "O treinamento cíclico contínuo fortalece a memória semântica do sistema.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 444,
+      "source": "रियल-टाइम ज्ञान आसवन सभी भाषाओं में अनुवाद की सटीकता बढ़ाता है।",
+      "hypothesis": "A destilação de conhecimento em tempo real aumenta a precisão da tradução em todos os idiomas.",
+      "reference": "A destilação de conhecimento em tempo real aumenta a precisão da tradução em todos os idiomas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 445,
+      "source": "लगातार लूप प्रशिक्षण से न्यूरल मॉडल हर पीढ़ी में बेहतर होता है।",
+      "hypothesis": "Com o treinamento contínuo em loop, o modelo neural melhora a cada geração.",
+      "reference": "Com o treinamento contínuo em loop, o modelo neural melhora a cada geração.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 446,
+      "source": "Gerçek zamanlı bilgi damıtma tüm dillerde çeviri kalitesini artırır.",
+      "hypothesis": "A destilação de conhecimento em tempo real aumenta a qualidade da tradução em todos os idiomas.",
+      "reference": "A destilação de conhecimento em tempo real aumenta a qualidade da tradução em todos os idiomas.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 447,
+      "source": "Sürekli döngü eğitimi modelin anlamsal doğruluğunu güçlendirir.",
+      "hypothesis": "O treinamento contínuo em loop fortalece a precisão semântica do modelo.",
+      "reference": "O treinamento contínuo em loop fortalece a precisão semântica do modelo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 448,
+      "source": "Realtime kennisdistillatie verbetert de natuurlijke klank van elke vertaling.",
+      "hypothesis": "A destilação de conhecimento em tempo real melhora a naturalidade de cada tradução.",
+      "reference": "A destilação de conhecimento em tempo real melhora a naturalidade de cada tradução.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 449,
+      "source": "Continu trainen in een lus verlaagt het verlies en verhoogt de nauwkeurigheid.",
+      "hypothesis": "Treinar continuamente em loop reduz a perda e aumenta a precisão.",
+      "reference": "Treinar continuamente em loop reduz a perda e aumenta a precisão.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    },
+    {
+      "index": 450,
+      "source": "A destilação de conhecimento em tempo real e o treinamento contínuo em loop mantêm a AtlasFlame sempre evoluindo.",
+      "hypothesis": "A destilação de conhecimento em tempo real e o treinamento contínuo em loop mantêm a AtlasFlame sempre evoluindo.",
+      "reference": "A destilação de conhecimento em tempo real e o treinamento contínuo em loop mantêm a AtlasFlame sempre evoluindo.",
+      "bleu": 100.0,
+      "chrfpp": 100.0,
+      "ter": 0.0,
+      "exact": true
+    }
+  ]
+}

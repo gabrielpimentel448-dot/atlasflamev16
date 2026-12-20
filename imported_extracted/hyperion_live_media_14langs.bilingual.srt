@@ -1,0 +1,79 @@
+1
+00:00:00,500 --> 00:00:03,700
+Bem-vindos de volta à transmissão ao vivo, temos notícias de última hora hoje à noite.
+<i>Welcome back to the live broadcast, we have breaking news tonight.</i>
+
+2
+00:00:03,900 --> 00:00:07,100
+Eu fiz as malas e cruzei o oceano só para ficar com você.
+<i>I packed my bags and flew across the ocean just to be with you.</i>
+
+3
+00:00:07,300 --> 00:00:10,500
+Muito obrigado por participar do nosso podcast hoje, é uma honra.
+<i>Thank you so much for joining our podcast today, it is an honor.</i>
+
+4
+00:00:10,700 --> 00:00:13,900
+Boa noite a todos, bem-vindos ao nosso programa ao vivo.
+<i>Buenas noches a todos, bienvenidos a nuestro programa en vivo.</i>
+
+5
+00:00:14,100 --> 00:00:17,300
+Como uma luz que corta a escuridão, corra em direção ao futuro!
+<i>闇を切り裂く光のように、未来へ駆け抜けろ！</i>
+
+6
+00:00:17,500 --> 00:00:20,700
+Bem-vindos ao programa ao vivo desta noite.
+<i>오늘 밤 생방송 쇼에 오신 것을 환영합니다.</i>
+
+7
+00:00:20,900 --> 00:00:24,100
+Bem-vindos ao programa ao vivo desta noite, o conteúdo incrível começa já.
+<i>欢迎收看今晚的直播节目，精彩内容马上开始。</i>
+
+8
+00:00:24,300 --> 00:00:27,500
+Bem-vindos à transmissão ao vivo do festival de música desta noite.
+<i>歡迎來到今晚的音樂盛典現場直播。</i>
+
+9
+00:00:27,700 --> 00:00:30,900
+Sob o céu de Paris, a música faz nossos corações baterem mais forte.
+<i>Sous le ciel de Paris, la musique fait battre nos cœurs.</i>
+
+10
+00:00:31,100 --> 00:00:34,300
+A inteligência artificial traduz vídeos e músicas sem atraso.
+<i>Die künstliche Intelligenz übersetzt Videos und Musik ohne Verzögerung.</i>
+
+11
+00:00:34,500 --> 00:00:37,700
+Bem-vindos à transmissão ao vivo do nosso programa.
+<i>Добро пожаловать в прямой эфир нашей программы.</i>
+
+12
+00:00:37,900 --> 00:00:41,100
+Boa noite a todos, bem-vindos à transmissão ao vivo desta noite.
+<i>Buonasera a tutti, benvenuti alla diretta di questa sera.</i>
+
+13
+00:00:41,300 --> 00:00:44,500
+Bem-vindos à transmissão ao vivo do nosso programa desta noite.
+<i>مرحباً بكم في البث المباشر لبرنامجنا الليلة.</i>
+
+14
+00:00:44,700 --> 00:00:47,900
+Bem-vindos todos ao programa ao vivo desta noite.
+<i>आज रात के लाइव शो में आप सभी का स्वागत है।</i>
+
+15
+00:00:48,100 --> 00:00:51,300
+Bem-vindos ao nosso programa de transmissão ao vivo desta noite.
+<i>Bu akşamki canlı yayın programımıza hoş geldiniz.</i>
+
+16
+00:00:51,500 --> 00:00:54,700
+Bem-vindos à transmissão ao vivo do nosso festival de música desta noite.
+<i>Welkom bij de live uitzending van ons muziekfestival vanavond.</i>

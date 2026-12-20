@@ -1,0 +1,12 @@
+*.pem
+*.key
+*.token
+*.afvault
+*.sqlite3-wal
+*.sqlite3-shm
+*.sqlite-wal
+*.sqlite-shm
+*.tar.gz
+__pycache__/
+*.pyc
+.DS_Store

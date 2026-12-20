@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>AtlasFlame IA • Moto G60 (PT-BR)</title>
+  <style>
+    body { margin: 0; font-family: system-ui, sans-serif; background: #0b1120; color: #f8fafc; padding: 16px; }
+    .card { background: #1e293b; border-radius: 16px; padding: 16px; margin-bottom: 14px; border: 1px solid #334155; }
+    h1 { font-size: 20px; margin: 0 0 8px 0; color: #38bdf8; }
+    input, button { width: 100%; box-sizing: border-box; padding: 12px; border-radius: 10px; border: none; font-size: 16px; margin-top: 8px; }
+    input { background: #0f172a; color: #fff; border: 1px solid #475569; }
+    button { background: #0284c7; color: #fff; font-weight: 700; cursor: pointer; }
+    button.stop { background: #dc2626; }
+    #subBox { min-height: 90px; background: rgba(0,0,0,0.85); border-radius: 12px; padding: 14px; font-size: 20px; line-height: 1.35; text-align: center; }
+    .status { font-size: 13px; color: #94a3b8; margin-top: 6px; }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <h1>AtlasFlame v11 • Moto G60 (Android 11)</h1>
+    <div class="status" id="st">Pronto para conectar ao servidor AtlasFlame no Wi-Fi.</div>
+    <input id="wsUrl" value="ws://192.168.1.100:8765/tv" placeholder="ws://IP-DO-PC:8765/tv" />
+    <button onclick="connectWs()">Conectar IA em Tempo Real (PT-BR)</button>
+    <button class="stop" onclick="disconnectWs()">Desconectar</button>
+  </div>
+  <div class="card">
+    <div id="subBox">Legendas traduzidas em Português BR aparecerão aqui...</div>
+  </div>
+  <script>
+    let ws = null;
+    function connectWs() {
+      const url = document.getElementById('wsUrl').value.trim();
+      const st = document.getElementById('st');
+      ws = new WebSocket(url);
+      ws.onopen = () => { st.textContent = 'Conectado à IA AtlasFlame v11 (PT-BR ativo)'; };
+      ws.onmessage = (ev) => {
+        try {
+          const data = JSON.parse(ev.data);
+          document.getElementById('subBox').textContent = data.translated || data.translated_text || ev.data;
+        } catch {
+          document.getElementById('subBox').textContent = ev.data;
+        }
+      };
+      ws.onclose = () => { st.textContent = 'Desconectado. Reconecte ou verifique o IP do servidor.'; };
+      ws.onerror = () => { st.textContent = 'Erro de conexão. Confira se o servidor IA está ligado no mesmo Wi-Fi.'; };
+    }
+    function disconnectWs() { if (ws) ws.close(); }
+  </script>
+</body>
+</html>

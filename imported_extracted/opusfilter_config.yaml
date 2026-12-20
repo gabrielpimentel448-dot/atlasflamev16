@@ -1,0 +1,50 @@
+# Pipeline de Filtragem de Corpus Paralelo com Helsinki-NLP OpusFilter
+common:
+  output_directory: ./opus_filtered_en_pt
+
+steps:
+  - type: preprocess
+    parameters:
+      inputs:
+        - ./prepared_corpus/train.src
+        - ./prepared_corpus/train.tgt
+      outputs:
+        - clean.en.gz
+        - clean.pt.gz
+      preprocessors:
+        - WhitespaceNormalizer: {}
+
+  - type: filter
+    parameters:
+      inputs:
+        - clean.en.gz
+        - clean.pt.gz
+      outputs:
+        - filtered.en.gz
+        - filtered.pt.gz
+      filters:
+        - LengthFilter:
+            unit: word
+            min_length: 2
+            max_length: 120
+        - LengthRatioFilter:
+            unit: char
+            threshold: 2.5
+        - CharacterScoreFilter:
+            scripts: [Latin, Latin]
+            thresholds: [0.9, 0.9]
+        - TerminalPunctuationFilter:
+            threshold: -2
+        - LanguageIDFilter:
+            languages: [en, pt]
+            id_method: langid
+            thresholds: [0.5, 0.5]
+
+  - type: remove_duplicates
+    parameters:
+      inputs:
+        - filtered.en.gz
+        - filtered.pt.gz
+      outputs:
+        - final_dedup.en.gz
+        - final_dedup.pt.gz

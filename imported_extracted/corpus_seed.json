@@ -1,0 +1,2252 @@
+[
+  {
+    "src_lang": "zh",
+    "src": "人工智能正在改变世界。",
+    "tgt": "A inteligência artificial está mudando o mundo."
+  },
+  {
+    "src_lang": "zh",
+    "src": "这位剑修突破了元婴期，震惊了整个宗门。",
+    "tgt": "Este Cultivador da Espada alcançou o Estágio da Alma Nascente, chocando toda a Seita."
+  },
+  {
+    "src_lang": "zh",
+    "src": "他的灵气已经达到了巅峰。",
+    "tgt": "A Energia Espiritual dele já atingiu o ápice."
+  },
+  {
+    "src_lang": "zh",
+    "src": "欢迎来到实时人工智能字幕翻译系统。",
+    "tgt": "Bem-vindo ao sistema de tradução de legendas por inteligência artificial em tempo real."
+  },
+  {
+    "src_lang": "zh",
+    "src": "画蛇添足这个成语用来形容做了多余的事。",
+    "tgt": "A expressão 'desenhar patas numa cobra' descreve fazer algo desnecessário que estraga o resultado."
+  },
+  {
+    "src_lang": "zh",
+    "src": "这个项目的代码完全开源。",
+    "tgt": "O código deste projeto é totalmente de código aberto."
+  },
+  {
+    "src_lang": "zh",
+    "src": "一石二鸟的策略非常聪明。",
+    "tgt": "A estratégia de matar dois coelhos com uma cajadada só é muito inteligente."
+  },
+  {
+    "src_lang": "zh",
+    "src": "无论发生什么，我们都不能半途而废。",
+    "tgt": "Aconteça o que acontecer, não podemos desistir no meio do caminho."
+  },
+  {
+    "src_lang": "zh",
+    "src": "真相终究会水落石出。",
+    "tgt": "A verdade acabará vindo à tona."
+  },
+  {
+    "src_lang": "zh",
+    "src": "这个宗门真是卧虎藏龙。",
+    "tgt": "Esta Seita realmente esconde talentos extraordinários."
+  },
+  {
+    "src_lang": "zh",
+    "src": "你好，很高兴认识你。",
+    "tgt": "Olá, muito prazer em conhecer você."
+  },
+  {
+    "src_lang": "zh",
+    "src": "谢谢你的帮助，我们明天见。",
+    "tgt": "Obrigado pela sua ajuda, nos vemos amanhã."
+  },
+  {
+    "src_lang": "zh",
+    "src": "请开启实时字幕翻译模式。",
+    "tgt": "Por favor, ative o modo de tradução de legendas em tempo real."
+  },
+  {
+    "src_lang": "zh",
+    "src": "大语言模型可以理解复杂的语境。",
+    "tgt": "Grandes Modelos de Linguagem conseguem compreender contextos complexos."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "人工智慧正在改變世界。",
+    "tgt": "A inteligência artificial está mudando o mundo."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "歡迎使用即時字幕翻譯系統。",
+    "tgt": "Bem-vindo ao sistema de tradução de legendas em tempo real."
+  },
+  {
+    "src_lang": "en",
+    "src": "Hello everyone, welcome back to the show!",
+    "tgt": "Olá pessoal, bem-vindos de volta ao programa!"
+  },
+  {
+    "src_lang": "en",
+    "src": "I cannot believe what just happened.",
+    "tgt": "Eu não consigo acreditar no que acabou de acontecer."
+  },
+  {
+    "src_lang": "en",
+    "src": "We need to talk about our future right now.",
+    "tgt": "Precisamos conversar sobre o nosso futuro agora mesmo."
+  },
+  {
+    "src_lang": "en",
+    "src": "The artificial intelligence subtitle system is live.",
+    "tgt": "O sistema de legendas por inteligência artificial está ao vivo."
+  },
+  {
+    "src_lang": "en",
+    "src": "Good evening and thank you for watching.",
+    "tgt": "Boa noite e obrigado por assistir."
+  },
+  {
+    "src_lang": "en",
+    "src": "Please synchronize the subtitles right now.",
+    "tgt": "Por favor, sincronize as legendas agora mesmo."
+  },
+  {
+    "src_lang": "en",
+    "src": "She applied for the K-1 visa to move to the United States.",
+    "tgt": "Ela solicitou o visto K-1 para se mudar para os Estados Unidos."
+  },
+  {
+    "src_lang": "en",
+    "src": "Everything will be revealed in the Tell All episode.",
+    "tgt": "Tudo será revelado no episódio Especial de Reencontro."
+  },
+  {
+    "src_lang": "en",
+    "src": "AtlasFlame translates multiple languages in real time.",
+    "tgt": "O AtlasFlame traduz vários idiomas em tempo real."
+  },
+  {
+    "src_lang": "en",
+    "src": "Initialize the neural network and load the glossary.",
+    "tgt": "Inicialize a rede neural e carregue o glossário."
+  },
+  {
+    "src_lang": "en",
+    "src": "Export the synchronized subtitles as SRT and VTT.",
+    "tgt": "Exporte as legendas sincronizadas em SRT e VTT."
+  },
+  {
+    "src_lang": "en",
+    "src": "This open source project runs locally on CPU or GPU.",
+    "tgt": "Este projeto de código aberto roda localmente em CPU ou GPU."
+  },
+  {
+    "src_lang": "ja",
+    "src": "おはようございます、みんなさん！",
+    "tgt": "Bom dia a todos!"
+  },
+  {
+    "src_lang": "ja",
+    "src": "これはリアルタイム字幕翻訳システムです。",
+    "tgt": "Este é um sistema de tradução de legendas em tempo real."
+  },
+  {
+    "src_lang": "ja",
+    "src": "先輩、本当にありがとうございます。",
+    "tgt": "Senpai, muito obrigado mesmo."
+  },
+  {
+    "src_lang": "ja",
+    "src": "魔力がどんどん高まっている！",
+    "tgt": "A energia mágica está aumentando cada vez mais!"
+  },
+  {
+    "src_lang": "ko",
+    "src": "안녕하세요 여러분, 실시간 번역 테스트입니다.",
+    "tgt": "Olá a todos, este é um teste de tradução em tempo real."
+  },
+  {
+    "src_lang": "ko",
+    "src": "인공지능 번역 시스템이 시작되었습니다.",
+    "tgt": "O sistema de tradução por inteligência artificial foi iniciado."
+  },
+  {
+    "src_lang": "es",
+    "src": "Hola amigos, esto es una prueba en vivo.",
+    "tgt": "Olá amigos, isto é um teste ao vivo."
+  },
+  {
+    "src_lang": "es",
+    "src": "El sistema de traducción funciona en tiempo real.",
+    "tgt": "O sistema de tradução funciona em tempo real."
+  },
+  {
+    "src_lang": "es",
+    "src": "Necesitamos hablar sobre el futuro ahora mismo.",
+    "tgt": "Precisamos falar sobre o futuro agora mesmo."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Bonjour à tous, bienvenue dans le programme.",
+    "tgt": "Olá a todos, bem-vindos ao programa."
+  },
+  {
+    "src_lang": "fr",
+    "src": "L'intelligence artificielle transforme notre monde.",
+    "tgt": "A inteligência artificial está transformando o nosso mundo."
+  },
+  {
+    "src_lang": "de",
+    "src": "Willkommen im Echtzeit-Übersetzungssystem.",
+    "tgt": "Bem-vindo ao sistema de tradução em tempo real."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Добро пожаловать в систему перевода в реальном времени.",
+    "tgt": "Bem-vindo ao sistema de tradução em tempo real."
+  },
+  {
+    "src_lang": "zh",
+    "src": "天地灵气汇聚于丹田之中。",
+    "tgt": "O Qi Espiritual do Céu e da Terra convergiu para o interior do Dantian."
+  },
+  {
+    "src_lang": "zh",
+    "src": "他一剑斩断了苍穹的雷劫。",
+    "tgt": "Com um único golpe de espada, ele partiu a Tribulação Celestial dos céus."
+  },
+  {
+    "src_lang": "zh",
+    "src": "这位炼丹师炼制出了极品灵丹。",
+    "tgt": "Este Alquimista refinou uma pílula espiritual de grau supremo."
+  },
+  {
+    "src_lang": "zh",
+    "src": "魔尊苏醒，整个修真界陷入恐慌。",
+    "tgt": "O Soberano Demônio despertou, mergulhando todo o mundo do cultivo em pânico."
+  },
+  {
+    "src_lang": "zh",
+    "src": "师尊，弟子已经领悟了剑意。",
+    "tgt": "Mestre, este discípulo já compreendeu a Intenção da Espada."
+  },
+  {
+    "src_lang": "zh",
+    "src": "古老的阵法正在逐渐崩塌。",
+    "tgt": "A antiga formação arcana está desmoronando gradualmente."
+  },
+  {
+    "src_lang": "zh",
+    "src": "神兽发出一声震动山河的怒吼。",
+    "tgt": "A fera divina soltou um rugido que fez tremer montanhas e rios."
+  },
+  {
+    "src_lang": "zh",
+    "src": "只有强者才能在残酷的秘境中生存。",
+    "tgt": "Apenas os fortes conseguem sobreviver no reino secreto implacável."
+  },
+  {
+    "src_lang": "zh",
+    "src": "他毫不犹豫地祭出了本命法宝。",
+    "tgt": "Ele invocou seu tesouro mágico vital sem hesitar."
+  },
+  {
+    "src_lang": "zh",
+    "src": "逆天改命需要无比坚定的道心。",
+    "tgt": "Desafiar os céus e mudar o destino exige um Coração do Dao inabalável."
+  },
+  {
+    "src_lang": "zh",
+    "src": "端到端加密保护用户隐私和数据安全。",
+    "tgt": "A criptografia de ponta a ponta protege a privacidade dos usuários e a segurança dos dados."
+  },
+  {
+    "src_lang": "zh",
+    "src": "系统检测到异常网络攻击并自动封禁。",
+    "tgt": "O sistema detectou um ataque de rede anômalo e aplicou bloqueio automático."
+  },
+  {
+    "src_lang": "zh",
+    "src": "神经网络通过自主训练不断进化。",
+    "tgt": "A rede neural evolui continuamente por meio do autotreinamento."
+  },
+  {
+    "src_lang": "zh",
+    "src": "实时字幕引擎延迟低于一百毫秒。",
+    "tgt": "O motor de legendas em tempo real opera com latência inferior a cem milissegundos."
+  },
+  {
+    "src_lang": "zh",
+    "src": "零信任架构防止未经授权的访问。",
+    "tgt": "A arquitetura Zero Trust impede qualquer acesso não autorizado."
+  },
+  {
+    "src_lang": "zh",
+    "src": "数字签名验证了模型权重的完整性。",
+    "tgt": "A assinatura digital verificou a integridade dos pesos do modelo."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "這套翻譯系統支援即時語音辨識與加密保護。",
+    "tgt": "Este sistema de tradução oferece suporte a reconhecimento de voz em tempo real e proteção criptográfica."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "請確保所有檔案都已備份並完成驗證。",
+    "tgt": "Certifique-se de que todos os arquivos tenham sido salvos em backup e verificados."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "傳說中的神劍封印在古老遺跡裡。",
+    "tgt": "A espada divina lendária está selada nas ruínas antigas."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "我們必須在天黑之前離開這座城市。",
+    "tgt": "Precisamos sair desta cidade antes de anoitecer."
+  },
+  {
+    "src_lang": "en",
+    "src": "The security shield blocked an unauthorized intrusion attempt.",
+    "tgt": "O escudo de segurança bloqueou uma tentativa de intrusão não autorizada."
+  },
+  {
+    "src_lang": "en",
+    "src": "All API keys are encrypted at rest with AES-256-GCM.",
+    "tgt": "Todas as chaves de API são criptografadas em repouso com AES-256-GCM."
+  },
+  {
+    "src_lang": "en",
+    "src": "Self-training improves cross-lingual alignment every generation.",
+    "tgt": "O autotreinamento melhora o alinhamento multilíngue a cada geração."
+  },
+  {
+    "src_lang": "en",
+    "src": "The watchdog restarted the background worker automatically.",
+    "tgt": "O watchdog reiniciou automaticamente o worker em segundo plano."
+  },
+  {
+    "src_lang": "en",
+    "src": "I gave up everything to move here and be with you.",
+    "tgt": "Eu abri mão de tudo para me mudar para cá e ficar com você."
+  },
+  {
+    "src_lang": "en",
+    "src": "We need to talk honestly about our future together.",
+    "tgt": "Precisamos conversar com sinceridade sobre o nosso futuro juntos."
+  },
+  {
+    "src_lang": "en",
+    "src": "She did not expect her family to react like that.",
+    "tgt": "Ela não esperava que a família reagisse daquele jeito."
+  },
+  {
+    "src_lang": "en",
+    "src": "The seeds of the gods awaken beneath the forgotten mountain.",
+    "tgt": "As sementes dos deuses despertam sob a montanha esquecida."
+  },
+  {
+    "src_lang": "en",
+    "src": "Custom AI chatbots automate customer support around the clock.",
+    "tgt": "Chatbots de IA personalizados automatizam o atendimento ao cliente 24 horas por dia."
+  },
+  {
+    "src_lang": "en",
+    "src": "Please check the subtitle timing and broadcast quality report.",
+    "tgt": "Por favor, verifique a sincronização das legendas e o relatório de qualidade broadcast."
+  },
+  {
+    "src_lang": "en",
+    "src": "Tamper-evident logs detect any modification immediately.",
+    "tgt": "Logs à prova de adulteração detectam qualquer modificação imediatamente."
+  },
+  {
+    "src_lang": "en",
+    "src": "The model checkpoint passed every integrity verification test.",
+    "tgt": "O checkpoint do modelo passou em todos os testes de verificação de integridade."
+  },
+  {
+    "src_lang": "en",
+    "src": "Stay calm and trust the process, we are almost there.",
+    "tgt": "Mantenha a calma e confie no processo, estamos quase lá."
+  },
+  {
+    "src_lang": "en",
+    "src": "The server remains active twenty-four hours a day with zero downtime.",
+    "tgt": "O servidor permanece ativo vinte e quatro horas por dia sem interrupções."
+  },
+  {
+    "src_lang": "ja",
+    "src": "この翻訳システムはリアルタイムで動作します。",
+    "tgt": "Este sistema de tradução funciona em tempo real."
+  },
+  {
+    "src_lang": "ja",
+    "src": "暗号化によりデータの安全性が確保されています。",
+    "tgt": "A segurança dos dados é garantida por meio de criptografia."
+  },
+  {
+    "src_lang": "ja",
+    "src": "伝説の剣士が闇の軍勢に立ち向かった。",
+    "tgt": "O espadachim lendário enfrentou o exército das trevas."
+  },
+  {
+    "src_lang": "ja",
+    "src": "絶対に諦めない、最後まで戦い抜く！",
+    "tgt": "Eu nunca vou desistir, vou lutar até o fim!"
+  },
+  {
+    "src_lang": "ja",
+    "src": "新しいモデルが自動的に学習を完了しました。",
+    "tgt": "O novo modelo concluiu o treinamento automaticamente."
+  },
+  {
+    "src_lang": "ja",
+    "src": "字幕のタイミングを正確に調整してください。",
+    "tgt": "Por favor, ajuste com precisão o tempo das legendas."
+  },
+  {
+    "src_lang": "ko",
+    "src": "보안 시스템이 해킹 시도를 즉시 차단했습니다.",
+    "tgt": "O sistema de segurança bloqueou imediatamente a tentativa de invasão."
+  },
+  {
+    "src_lang": "ko",
+    "src": "인공지능 번역 엔진이 스스로 학습하고 있습니다.",
+    "tgt": "O motor de tradução por IA está aprendendo por conta própria."
+  },
+  {
+    "src_lang": "ko",
+    "src": "그림자 군주가 마침내 깨어났다.",
+    "tgt": "O Monarca das Sombras finalmente despertou."
+  },
+  {
+    "src_lang": "ko",
+    "src": "실시간 자막이 완벽하게 동기화되었습니다.",
+    "tgt": "As legendas em tempo real foram sincronizadas perfeitamente."
+  },
+  {
+    "src_lang": "ko",
+    "src": "모든 비밀 키는 안전하게 암호화되어 보관됩니다.",
+    "tgt": "Todas as chaves secretas são armazenadas com criptografia segura."
+  },
+  {
+    "src_lang": "es",
+    "src": "El escudo de seguridad bloqueó el ataque automáticamente.",
+    "tgt": "O escudo de segurança bloqueou o ataque automaticamente."
+  },
+  {
+    "src_lang": "es",
+    "src": "La inteligencia artificial entrena nuevos modelos cada noche.",
+    "tgt": "A inteligência artificial treina novos modelos todas as noites."
+  },
+  {
+    "src_lang": "es",
+    "src": "Necesitamos mantener el servicio activo todo el día.",
+    "tgt": "Precisamos manter o serviço ativo o dia inteiro."
+  },
+  {
+    "src_lang": "es",
+    "src": "Las claves privadas están protegidas con cifrado avanzado.",
+    "tgt": "As chaves privadas estão protegidas com criptografia avançada."
+  },
+  {
+    "src_lang": "es",
+    "src": "Bienvenidos al episodio especial de esta temporada.",
+    "tgt": "Bem-vindos ao episódio especial desta temporada."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Le chiffrement avancé protège toutes les données sensibles.",
+    "tgt": "A criptografia avançada protege todos os dados sensíveis."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Le moteur neuronal apprend de nouvelles traductions en continu.",
+    "tgt": "O motor neural aprende novas traduções continuamente."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Le serveur reste actif en temps réel sans interruption.",
+    "tgt": "O servidor permanece ativo em tempo real sem interrupção."
+  },
+  {
+    "src_lang": "fr",
+    "src": "La vérification cryptographique a confirmé l'intégrité du fichier.",
+    "tgt": "A verificação criptográfica confirmou a integridade do arquivo."
+  },
+  {
+    "src_lang": "de",
+    "src": "Die Verschlüsselung schützt alle sensiblen Schlüssel zuverlässig.",
+    "tgt": "A criptografia protege todas as chaves sensíveis de forma confiável."
+  },
+  {
+    "src_lang": "de",
+    "src": "Das System überwacht alle Dienste rund um die Uhr.",
+    "tgt": "O sistema monitora todos os serviços vinte e quatro horas por dia."
+  },
+  {
+    "src_lang": "de",
+    "src": "Das neuronale Modell verbessert sich durch Selbsttraining.",
+    "tgt": "O modelo neural melhora por meio de autotreinamento."
+  },
+  {
+    "src_lang": "de",
+    "src": "Ein unbefugter Zugriffsversuch wurde erfolgreich abgewehrt.",
+    "tgt": "Uma tentativa de acesso não autorizado foi bloqueada com sucesso."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Система защиты заблокировала подозрительную атаку.",
+    "tgt": "O sistema de proteção bloqueou um ataque suspeito."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Нейронная сеть обучается и развивается автономно.",
+    "tgt": "A rede neural treina e evolui de forma autônoma."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Все секретные ключи надёжно зашифрованы.",
+    "tgt": "Todas as chaves secretas estão criptografadas com segurança."
+  },
+  {
+    "src_lang": "it",
+    "src": "Il sistema di traduzione è attivo in tempo reale.",
+    "tgt": "O sistema de tradução está ativo em tempo real."
+  },
+  {
+    "src_lang": "it",
+    "src": "La crittografia avanzata protegge i dati dagli hacker.",
+    "tgt": "A criptografia avançada protege os dados contra hackers."
+  },
+  {
+    "src_lang": "it",
+    "src": "L'intelligenza artificiale migliora con ogni ciclo di addestramento.",
+    "tgt": "A inteligência artificial melhora a cada ciclo de treinamento."
+  },
+  {
+    "src_lang": "en",
+    "src": "Welcome back to the live broadcast, we have breaking news tonight.",
+    "tgt": "Bem-vindos de volta à transmissão ao vivo, temos notícias de última hora hoje à noite."
+  },
+  {
+    "src_lang": "en",
+    "src": "Coming up next, you will not believe what happened behind the scenes.",
+    "tgt": "A seguir, você não vai acreditar no que aconteceu nos bastidores."
+  },
+  {
+    "src_lang": "en",
+    "src": "I packed my bags and flew across the ocean just to be with you.",
+    "tgt": "Eu fiz as malas e cruzei o oceano só para ficar com você."
+  },
+  {
+    "src_lang": "en",
+    "src": "Can you please explain why you kept this secret from me?",
+    "tgt": "Você pode me explicar por que guardou esse segredo de mim?"
+  },
+  {
+    "src_lang": "en",
+    "src": "That is not fair, I have been trying my best since day one.",
+    "tgt": "Isso não é justo, eu tenho dado o meu melhor desde o primeiro dia."
+  },
+  {
+    "src_lang": "en",
+    "src": "Let us take a quick commercial break and we will be right back.",
+    "tgt": "Vamos fazer um breve intervalo comercial e já voltamos."
+  },
+  {
+    "src_lang": "en",
+    "src": "The judges are ready to announce the winner of tonight's show.",
+    "tgt": "Os jurados estão prontos para anunciar o vencedor do programa de hoje."
+  },
+  {
+    "src_lang": "en",
+    "src": "Thank you so much for joining our podcast today, it is an honor.",
+    "tgt": "Muito obrigado por participar do nosso podcast hoje, é uma honra."
+  },
+  {
+    "src_lang": "en",
+    "src": "If you are listening to this audio, make sure to turn on subtitles.",
+    "tgt": "Se você está ouvindo este áudio, certifique-se de ativar as legendas."
+  },
+  {
+    "src_lang": "en",
+    "src": "Wait a second, did you just hear what he said on live television?",
+    "tgt": "Espera um segundo, você acabou de ouvir o que ele disse na televisão ao vivo?"
+  },
+  {
+    "src_lang": "en",
+    "src": "My family is worried that we are moving way too fast.",
+    "tgt": "Minha família está preocupada que estejamos indo rápido demais."
+  },
+  {
+    "src_lang": "en",
+    "src": "We only have ninety days to decide if we are getting married.",
+    "tgt": "Temos apenas noventa dias para decidir se vamos nos casar."
+  },
+  {
+    "src_lang": "en",
+    "src": "Don't forget to subscribe and hit the bell for live notifications.",
+    "tgt": "Não se esqueça de se inscrever e ativar o sininho para notificações ao vivo."
+  },
+  {
+    "src_lang": "en",
+    "src": "In tonight's documentary, we explore the deepest secrets of the ocean.",
+    "tgt": "No documentário de hoje à noite, exploramos os segredos mais profundos do oceano."
+  },
+  {
+    "src_lang": "en",
+    "src": "This live stream is being translated with zero delay.",
+    "tgt": "Esta transmissão ao vivo está sendo traduzida sem atraso."
+  },
+  {
+    "src_lang": "en",
+    "src": "Dancing in the moonlight while the city sleeps.",
+    "tgt": "Dançando ao luar enquanto a cidade dorme."
+  },
+  {
+    "src_lang": "en",
+    "src": "Every heartbeat calls your name across the silent night.",
+    "tgt": "Cada batida do coração chama o seu nome pela noite silenciosa."
+  },
+  {
+    "src_lang": "en",
+    "src": "Rise from the ashes and ignite the sky with fire.",
+    "tgt": "Erga-se das cinzas e incendeie o céu com fogo."
+  },
+  {
+    "src_lang": "en",
+    "src": "Hold my hand and never let me go through the storm.",
+    "tgt": "Segure a minha mão e nunca me solte em meio à tempestade."
+  },
+  {
+    "src_lang": "en",
+    "src": "We were born to chase the stars beyond the dark horizon.",
+    "tgt": "Nós nascemos para perseguir as estrelas além do horizonte escuro."
+  },
+  {
+    "src_lang": "en",
+    "src": "Turn up the bass and feel the rhythm taking over.",
+    "tgt": "Aumente o grave e sinta o ritmo tomar conta."
+  },
+  {
+    "src_lang": "en",
+    "src": "Even when the lights go out, our melody will stay alive.",
+    "tgt": "Mesmo quando as luzes se apagarem, nossa melodia continuará viva."
+  },
+  {
+    "src_lang": "en",
+    "src": "Tears fall like rain on the window of my memories.",
+    "tgt": "Lágrimas caem como chuva na janela das minhas memórias."
+  },
+  {
+    "src_lang": "en",
+    "src": "I found my freedom in the sound of the midnight beat.",
+    "tgt": "Eu encontrei minha liberdade no som da batida da meia-noite."
+  },
+  {
+    "src_lang": "en",
+    "src": "Sing it louder so the whole world can hear our voice.",
+    "tgt": "Cante mais alto para que o mundo inteiro possa ouvir a nossa voz."
+  },
+  {
+    "src_lang": "es",
+    "src": "Buenas noches a todos, bienvenidos a nuestro programa en vivo.",
+    "tgt": "Boa noite a todos, bem-vindos ao nosso programa ao vivo."
+  },
+  {
+    "src_lang": "es",
+    "src": "No puedo creer lo que acaba de pasar en el escenario.",
+    "tgt": "Não consigo acreditar no que acabou de acontecer no palco."
+  },
+  {
+    "src_lang": "es",
+    "src": "Bailando bajo las estrellas hasta que salga el sol.",
+    "tgt": "Dançando sob as estrelas até o sol nascer."
+  },
+  {
+    "src_lang": "es",
+    "src": "Tu voz resuena en mi corazón como una canción eterna.",
+    "tgt": "Sua voz ressoa no meu coração como uma canção eterna."
+  },
+  {
+    "src_lang": "es",
+    "src": "Activa los subtítulos en tiempo real para no perder ningún detalle.",
+    "tgt": "Ative as legendas em tempo real para não perder nenhum detalhe."
+  },
+  {
+    "src_lang": "es",
+    "src": "En el próximo capítulo descubriremos toda la verdad.",
+    "tgt": "No próximo capítulo descobriremos toda a verdade."
+  },
+  {
+    "src_lang": "es",
+    "src": "Sube el volumen que esta música nos hace vibrar.",
+    "tgt": "Aumente o volume que esta música nos faz vibrar."
+  },
+  {
+    "src_lang": "es",
+    "src": "Gracias por escuchar este episodio especial del podcast.",
+    "tgt": "Obrigado por ouvir este episódio especial do podcast."
+  },
+  {
+    "src_lang": "es",
+    "src": "El tiempo pasa rápido cuando perseguimos nuestros sueños.",
+    "tgt": "O tempo passa rápido quando perseguimos nossos sonhos."
+  },
+  {
+    "src_lang": "es",
+    "src": "Nunca dejes de luchar por lo que realmente amas.",
+    "tgt": "Nunca deixe de lutar pelo que você realmente ama."
+  },
+  {
+    "src_lang": "ja",
+    "src": "今夜の特別番組へようこそ、生放送でお届けします。",
+    "tgt": "Bem-vindos ao programa especial de hoje à noite, transmitido ao vivo."
+  },
+  {
+    "src_lang": "ja",
+    "src": "闇を切り裂く光のように、未来へ駆け抜けろ！",
+    "tgt": "Como uma luz que corta a escuridão, corra em direção ao futuro!"
+  },
+  {
+    "src_lang": "ja",
+    "src": "君の声が聞こえるたび、僕の胸が高鳴る。",
+    "tgt": "Toda vez que ouço a sua voz, meu coração dispara."
+  },
+  {
+    "src_lang": "ja",
+    "src": "涙を拭いて、もう一度立ち上がろう。",
+    "tgt": "Enxugue as lágrimas e vamos nos levantar mais uma vez."
+  },
+  {
+    "src_lang": "ja",
+    "src": "この歌を夜空の星に届けたい。",
+    "tgt": "Quero levar esta canção até as estrelas do céu noturno."
+  },
+  {
+    "src_lang": "ja",
+    "src": "次のエピソードでは驚くべき真実が明らかになる。",
+    "tgt": "No próximo episódio, uma verdade surpreendente será revelada."
+  },
+  {
+    "src_lang": "ja",
+    "src": "リアルタイム音声翻訳が完璧に機能しています。",
+    "tgt": "A tradução de voz em tempo real está funcionando perfeitamente."
+  },
+  {
+    "src_lang": "ja",
+    "src": "仲間を守るためなら、どんな敵にも負けない。",
+    "tgt": "Para proteger meus companheiros, não perderei para nenhum inimigo."
+  },
+  {
+    "src_lang": "ja",
+    "src": "熱いビートに合わせて今夜も踊り続けよう。",
+    "tgt": "Vamos continuar dançando hoje à noite no ritmo da batida quente."
+  },
+  {
+    "src_lang": "ja",
+    "src": "ご視聴ありがとうございました、また次回お会いしましょう。",
+    "tgt": "Muito obrigado por assistir, nos vemos na próxima vez."
+  },
+  {
+    "src_lang": "ko",
+    "src": "오늘 밤 생방송 쇼에 오신 것을 환영합니다.",
+    "tgt": "Bem-vindos ao programa ao vivo desta noite."
+  },
+  {
+    "src_lang": "ko",
+    "src": "어둠 속에서 빛나는 별처럼 우리는 멈추지 않아.",
+    "tgt": "Como estrelas brilhando na escuridão, nós não vamos parar."
+  },
+  {
+    "src_lang": "ko",
+    "src": "네 손을 잡고 끝없는 하늘을 날고 싶어.",
+    "tgt": "Quero segurar sua mão e voar pelo céu sem fim."
+  },
+  {
+    "src_lang": "ko",
+    "src": "이 노래가 너의 마음에 닿기를 바래.",
+    "tgt": "Espero que esta música toque o seu coração."
+  },
+  {
+    "src_lang": "ko",
+    "src": "잠시 후 충격적인 결말이 공개됩니다.",
+    "tgt": "Em instantes, o desfecho chocante será revelado."
+  },
+  {
+    "src_lang": "ko",
+    "src": "음악 소리를 크게 틀고 리듬에 몸을 맡겨.",
+    "tgt": "Aumente o volume da música e entregue-se ao ritmo."
+  },
+  {
+    "src_lang": "ko",
+    "src": "실시간 오디오와 비디오 번역이 시작되었습니다.",
+    "tgt": "A tradução de áudio e vídeo em tempo real foi iniciada."
+  },
+  {
+    "src_lang": "ko",
+    "src": "절대 포기하지 마, 우리의 꿈은 이제 시작이야.",
+    "tgt": "Nunca desista, o nosso sonho está apenas começando."
+  },
+  {
+    "src_lang": "ko",
+    "src": "오늘 방송을 시청해 주셔서 진심으로 감사합니다.",
+    "tgt": "Muito obrigado de coração por assistir à transmissão de hoje."
+  },
+  {
+    "src_lang": "zh",
+    "src": "欢迎收看今晚的直播节目，精彩内容马上开始。",
+    "tgt": "Bem-vindos ao programa ao vivo desta noite, o conteúdo incrível começa já."
+  },
+  {
+    "src_lang": "zh",
+    "src": "月光洒在古老的城墙上，歌声随风飘荡。",
+    "tgt": "O luar banha as antigas muralhas da cidade enquanto a canção flutua ao vento."
+  },
+  {
+    "src_lang": "zh",
+    "src": "这首歌唱出了我们心中最深的思念。",
+    "tgt": "Esta música cantou a saudade mais profunda em nossos corações."
+  },
+  {
+    "src_lang": "zh",
+    "src": "请戴上耳机，感受这段震撼人心的音频。",
+    "tgt": "Por favor, coloque os fones de ouvido e sinta este áudio emocionante."
+  },
+  {
+    "src_lang": "zh",
+    "src": "超级人工智能正在实时解析多语言视频字幕。",
+    "tgt": "A superinteligência artificial está analisando legendas de vídeo multilíngues em tempo real."
+  },
+  {
+    "src_lang": "zh",
+    "src": "不要走开，广告之后更加精彩。",
+    "tgt": "Não saia daí, depois dos comerciais fica ainda melhor."
+  },
+  {
+    "src_lang": "zh",
+    "src": "烈火焚天，唯有不屈的灵魂永存。",
+    "tgt": "O fogo ardente consome os céus, mas apenas a alma inabalável permanece eterna."
+  },
+  {
+    "src_lang": "zh",
+    "src": "她的歌声仿佛穿越了千年的时光。",
+    "tgt": "A voz dela cantando parecia atravessar mil anos de história."
+  },
+  {
+    "src_lang": "zh",
+    "src": "感谢各位观众的支持，我们下期节目再见。",
+    "tgt": "Obrigado pelo apoio de todos os espectadores, nos vemos no próximo programa."
+  },
+  {
+    "src_lang": "zh",
+    "src": "声音与画面实现了毫秒级的精准同步。",
+    "tgt": "O áudio e o vídeo alcançaram sincronização precisa em nível de milissegundos."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "歡迎來到今晚的音樂盛典現場直播。",
+    "tgt": "Bem-vindos à transmissão ao vivo do festival de música desta noite."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "這段旋律讓我想起了最美好的回憶。",
+    "tgt": "Esta melodia me fez lembrar das melhores recordações."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "即時字幕已經為您同步完成。",
+    "tgt": "As legendas em tempo real já foram sincronizadas para você."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Bonsoir à tous et bienvenue dans notre émission en direct.",
+    "tgt": "Boa noite a todos e bem-vindos ao nosso programa ao vivo."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Sous le ciel de Paris, la musique fait battre nos cœurs.",
+    "tgt": "Sob o céu de Paris, a música faz nossos corações baterem mais forte."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Les sous-titres en temps réel traduisent chaque parole.",
+    "tgt": "As legendas em tempo real traduzem cada palavra."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Ne manquez pas la grande finale de cette saison.",
+    "tgt": "Não perca a grande final desta temporada."
+  },
+  {
+    "src_lang": "fr",
+    "src": "La mélodie de la nuit nous emporte loin d'ici.",
+    "tgt": "A melodia da noite nos leva para longe daqui."
+  },
+  {
+    "src_lang": "de",
+    "src": "Willkommen zur Live-Übertragung unseres Musikfestivals.",
+    "tgt": "Bem-vindos à transmissão ao vivo do nosso festival de música."
+  },
+  {
+    "src_lang": "de",
+    "src": "Der harte Rhythmus bringt die ganze Nacht zum Beben.",
+    "tgt": "O ritmo pesado faz a noite inteira tremer."
+  },
+  {
+    "src_lang": "de",
+    "src": "Echtzeit-Untertitel für Videos, Audio und Fernsehprogramme.",
+    "tgt": "Legendas em tempo real para vídeos, áudios e programas de televisão."
+  },
+  {
+    "src_lang": "de",
+    "src": "Bleiben Sie dran, gleich geht es weiter.",
+    "tgt": "Fique ligado, voltamos em instantes."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Добро пожаловать в прямой эфир нашей программы.",
+    "tgt": "Bem-vindos à transmissão ao vivo do nosso programa."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Эта песня звучит в каждом сердце сегодня вечером.",
+    "tgt": "Esta canção ressoa em cada coração hoje à noite."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Перевод видео и аудио в реальном времени работает идеально.",
+    "tgt": "A tradução de vídeo e áudio em tempo real funciona perfeitamente."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Не переключайтесь, самое интересное впереди.",
+    "tgt": "Não mude de canal, o mais interessante ainda está por vir."
+  },
+  {
+    "src_lang": "it",
+    "src": "Buonasera a tutti, benvenuti alla diretta di questa sera.",
+    "tgt": "Boa noite a todos, bem-vindos à transmissão ao vivo desta noite."
+  },
+  {
+    "src_lang": "it",
+    "src": "Canta con me sotto le stelle fino all'alba.",
+    "tgt": "Cante comigo sob as estrelas até o amanhecer."
+  },
+  {
+    "src_lang": "it",
+    "src": "I sottotitoli dal vivo traducono musica, film e programmi.",
+    "tgt": "As legendas ao vivo traduzem músicas, filmes e programas."
+  },
+  {
+    "src_lang": "it",
+    "src": "La musica è il linguaggio universale dell'anima.",
+    "tgt": "A música é a linguagem universal da alma."
+  },
+  {
+    "src_lang": "ar",
+    "src": "مرحباً بكم في البث المباشر لبرنامجنا الليلة.",
+    "tgt": "Bem-vindos à transmissão ao vivo do nosso programa desta noite."
+  },
+  {
+    "src_lang": "ar",
+    "src": "الموسيقى تجمع القلوب وتنشر السلام في كل مكان.",
+    "tgt": "A música une os corações e espalha paz por toda parte."
+  },
+  {
+    "src_lang": "ar",
+    "src": "الترجمة الفورية للفيديو والصوت تعمل بدقة عالية.",
+    "tgt": "A tradução instantânea de vídeo e áudio funciona com alta precisão."
+  },
+  {
+    "src_lang": "ar",
+    "src": "شكراً لمتابعتكم، نراكم في الحلقة القادمة.",
+    "tgt": "Obrigado por acompanhar, nos vemos no próximo episódio."
+  },
+  {
+    "src_lang": "hi",
+    "src": "आज रात के लाइव शो में आप सभी का स्वागत है।",
+    "tgt": "Bem-vindos todos ao programa ao vivo desta noite."
+  },
+  {
+    "src_lang": "hi",
+    "src": "संगीत हमारे दिलों को जोड़ता है और खुशी लाता है।",
+    "tgt": "A música conecta nossos corações e traz alegria."
+  },
+  {
+    "src_lang": "hi",
+    "src": "वीडियो और ऑडियो का रीयल-टाइम अनुवाद शुरू हो गया है।",
+    "tgt": "A tradução em tempo real de vídeo e áudio foi iniciada."
+  },
+  {
+    "src_lang": "hi",
+    "src": "हमारे साथ बने रहें, अगला एपिसोड और भी रोमांचक होगा।",
+    "tgt": "Continue conosco, o próximo episódio será ainda mais emocionante."
+  },
+  {
+    "src_lang": "en",
+    "src": "Previously on our series, the truth was finally uncovered.",
+    "tgt": "Nos episódios anteriores da nossa série, a verdade finalmente foi revelada."
+  },
+  {
+    "src_lang": "en",
+    "src": "Turn on the closed captions for instant Portuguese translation.",
+    "tgt": "Ative as legendas ocultas para tradução instantânea em português."
+  },
+  {
+    "src_lang": "en",
+    "src": "The camera pans across the neon skyline as the rain begins to fall.",
+    "tgt": "A câmera percorre o horizonte de neon enquanto a chuva começa a cair."
+  },
+  {
+    "src_lang": "en",
+    "src": "We need to get out of here before the security system locks down.",
+    "tgt": "Precisamos sair daqui antes que o sistema de segurança seja bloqueado."
+  },
+  {
+    "src_lang": "en",
+    "src": "This video is synchronized to the millisecond for smooth playback.",
+    "tgt": "Este vídeo está sincronizado ao milissegundo para reprodução fluida."
+  },
+  {
+    "src_lang": "en",
+    "src": "Stay tuned after the credits for an exclusive bonus scene.",
+    "tgt": "Fique ligado após os créditos para uma cena bônus exclusiva."
+  },
+  {
+    "src_lang": "en",
+    "src": "The director's cut reveals an alternate ending that changes everything.",
+    "tgt": "A versão do diretor revela um final alternativo que muda tudo."
+  },
+  {
+    "src_lang": "en",
+    "src": "Audio clarity is enhanced so every whispered dialogue is translated.",
+    "tgt": "A clareza do áudio foi aprimorada para que cada diálogo sussurrado seja traduzido."
+  },
+  {
+    "src_lang": "en",
+    "src": "Breaking news from the studio: the championship final starts right now.",
+    "tgt": "Notícia de última hora do estúdio: a final do campeonato começa agora mesmo."
+  },
+  {
+    "src_lang": "en",
+    "src": "What a goal! The entire stadium just erupted in celebration!",
+    "tgt": "Que golaço! O estádio inteiro acabou de explodir em comemoração!"
+  },
+  {
+    "src_lang": "en",
+    "src": "Let's hear from our special guest live via satellite.",
+    "tgt": "Vamos ouvir nosso convidado especial ao vivo via satélite."
+  },
+  {
+    "src_lang": "en",
+    "src": "You are listening to late night radio with nonstop electronic beats.",
+    "tgt": "Você está ouvindo a rádio da madrugada com batidas eletrônicas sem parar."
+  },
+  {
+    "src_lang": "en",
+    "src": "Drop the beat and let the crowd feel the energy tonight!",
+    "tgt": "Solta a batida e deixa a multidão sentir a energia hoje à noite!"
+  },
+  {
+    "src_lang": "en",
+    "src": "I gave up everything back home to start a new life with you.",
+    "tgt": "Eu abri mão de tudo lá em casa para começar uma nova vida com você."
+  },
+  {
+    "src_lang": "en",
+    "src": "Are you sure you are ready to tell your parents the truth?",
+    "tgt": "Você tem certeza de que está pronto para contar a verdade aos seus pais?"
+  },
+  {
+    "src_lang": "en",
+    "src": "Our artificial intelligence learns from every single conversation.",
+    "tgt": "Nossa inteligência artificial aprende com cada conversa."
+  },
+  {
+    "src_lang": "en",
+    "src": "Real-time speech recognition and subtitle generation are both active.",
+    "tgt": "O reconhecimento de fala e a geração de legendas em tempo real estão ativos."
+  },
+  {
+    "src_lang": "en",
+    "src": "The neural network adapts its tone for music, movies, and live TV.",
+    "tgt": "A rede neural adapta o tom para músicas, filmes e TV ao vivo."
+  },
+  {
+    "src_lang": "en",
+    "src": "No matter the language, the message reaches your screen instantly.",
+    "tgt": "Não importa o idioma, a mensagem chega à sua tela instantaneamente."
+  },
+  {
+    "src_lang": "en",
+    "src": "We are broadcasting in ultra high definition with live bilingual captions.",
+    "tgt": "Estamos transmitindo em ultra alta definição com legendas bilíngues ao vivo."
+  },
+  {
+    "src_lang": "en",
+    "src": "Chasing shadows through the neon lights until the morning comes.",
+    "tgt": "Perseguindo sombras pelas luzes de neon até a manhã chegar."
+  },
+  {
+    "src_lang": "en",
+    "src": "Feel the fire burning deep inside my chest tonight.",
+    "tgt": "Sinta o fogo queimando fundo no meu peito esta noite."
+  },
+  {
+    "src_lang": "en",
+    "src": "No chains can hold us down when the music sets us free.",
+    "tgt": "Nenhuma corrente pode nos prender quando a música nos liberta."
+  },
+  {
+    "src_lang": "en",
+    "src": "Echoes of your laughter still linger in the empty room.",
+    "tgt": "Ecos da sua risada ainda pairam no quarto vazio."
+  },
+  {
+    "src_lang": "en",
+    "src": "We are unstoppable, shining brighter than a thousand suns.",
+    "tgt": "Somos imparáveis, brilhando mais forte que mil sóis."
+  },
+  {
+    "src_lang": "en",
+    "src": "Close your eyes and let the symphony carry you away.",
+    "tgt": "Feche os olhos e deixe a sinfonia levar você embora."
+  },
+  {
+    "src_lang": "en",
+    "src": "Lost in the rhythm of the underground techno pulse.",
+    "tgt": "Perdido no ritmo da pulsação do techno underground."
+  },
+  {
+    "src_lang": "en",
+    "src": "Every scar tells a story of the battles we survived.",
+    "tgt": "Cada cicatriz conta uma história das batalhas que sobrevivemos."
+  },
+  {
+    "src_lang": "es",
+    "src": "Estamos transmitiendo en directo desde el corazón de la ciudad.",
+    "tgt": "Estamos transmitindo ao vivo do coração da cidade."
+  },
+  {
+    "src_lang": "es",
+    "src": "Esta canción me recuerda los mejores veranos de mi vida.",
+    "tgt": "Esta música me lembra os melhores verões da minha vida."
+  },
+  {
+    "src_lang": "es",
+    "src": "Los subtítulos automáticos se sincronizan con cada palabra del audio.",
+    "tgt": "As legendas automáticas são sincronizadas com cada palavra do áudio."
+  },
+  {
+    "src_lang": "es",
+    "src": "Bienvenidos a un nuevo episodio lleno de sorpresas y emoción.",
+    "tgt": "Bem-vindos a um novo episódio cheio de surpresas e emoção."
+  },
+  {
+    "src_lang": "es",
+    "src": "Siente la energía del público cantando al unísono.",
+    "tgt": "Sinta a energia do público cantando em uníssono."
+  },
+  {
+    "src_lang": "es",
+    "src": "No te pierdas el resumen de noticias más importante del día.",
+    "tgt": "Não perca o resumo de notícias mais importante do dia."
+  },
+  {
+    "src_lang": "es",
+    "src": "La inteligencia artificial traduce películas, series y música al instante.",
+    "tgt": "A inteligência artificial traduz filmes, séries e músicas instantaneamente."
+  },
+  {
+    "src_lang": "es",
+    "src": "Cuando cae la noche, el ritmo nos une en la pista de baile.",
+    "tgt": "Quando a noite cai, o ritmo nos une na pista de dança."
+  },
+  {
+    "src_lang": "ja",
+    "src": "リアルタイム字幕で世界中の動画を楽しもう。",
+    "tgt": "Vamos aproveitar vídeos do mundo inteiro com legendas em tempo real."
+  },
+  {
+    "src_lang": "ja",
+    "src": "このメロディーが心に響き渡る。",
+    "tgt": "Esta melodia ecoa profundamente no coração."
+  },
+  {
+    "src_lang": "ja",
+    "src": "生配信をご覧の皆さん、コメントありがとうございます！",
+    "tgt": "Pessoal assistindo à transmissão ao vivo, obrigado pelos comentários!"
+  },
+  {
+    "src_lang": "ja",
+    "src": "限界を超えて、新しい世界を切り開け！",
+    "tgt": "Ultrapasse seus limites e abra caminho para um novo mundo!"
+  },
+  {
+    "src_lang": "ja",
+    "src": "今夜のゲストをお迎えします、大きな拍手をお願いします。",
+    "tgt": "Recebemos nosso convidado desta noite, uma grande salva de palmas, por favor."
+  },
+  {
+    "src_lang": "ja",
+    "src": "星空の下で約束した夢は今も輝いている。",
+    "tgt": "O sonho que prometemos sob o céu estrelado ainda está brilhando."
+  },
+  {
+    "src_lang": "ko",
+    "src": "실시간 자막이 모든 대사와 가사를 완벽하게 번역합니다.",
+    "tgt": "As legendas em tempo real traduzem perfeitamente cada fala e letra de música."
+  },
+  {
+    "src_lang": "ko",
+    "src": "무대 위에서 빛나는 순간을 절대 잊지 못할 거야.",
+    "tgt": "Nunca vou esquecer o momento de brilhar no palco."
+  },
+  {
+    "src_lang": "ko",
+    "src": "지금 바로 라이브 방송에 참여하고 댓글을 남겨주세요.",
+    "tgt": "Participe agora mesmo da transmissão ao vivo e deixe seu comentário."
+  },
+  {
+    "src_lang": "ko",
+    "src": "비가 내리는 밤, 너의 목소리가 그리워져.",
+    "tgt": "Nesta noite chuvosa, sinto falta da sua voz."
+  },
+  {
+    "src_lang": "ko",
+    "src": "다음 라운드에 진출할 참가자를 발표하겠습니다.",
+    "tgt": "Vamos anunciar o participante que avançará para a próxima rodada."
+  },
+  {
+    "src_lang": "zh",
+    "src": "人工智能字幕引擎正在实时翻译这段高清视频。",
+    "tgt": "O motor de legendas de inteligência artificial está traduzindo este vídeo em alta definição em tempo real."
+  },
+  {
+    "src_lang": "zh",
+    "src": "音乐响起的那一刻，全场观众都沸腾了。",
+    "tgt": "No momento em que a música começou, toda a plateia foi ao delírio."
+  },
+  {
+    "src_lang": "zh",
+    "src": "无论你在世界哪个角落，都能听懂这场直播。",
+    "tgt": "Não importa em qual canto do mundo você esteja, poderá entender esta transmissão ao vivo."
+  },
+  {
+    "src_lang": "zh",
+    "src": "星辰大海就在眼前，让我们一起出发吧。",
+    "tgt": "O mar de estrelas está bem diante de nós, vamos partir juntos."
+  },
+  {
+    "src_lang": "zh",
+    "src": "本期播客将深入探讨未来科技与人工智能的发展。",
+    "tgt": "Este episódio do podcast vai aprofundar o futuro da tecnologia e da inteligência artificial."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "這場現場演唱會的氣氛實在太震撼了。",
+    "tgt": "A atmosfera deste show ao vivo está realmente impressionante."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "透過即時語音翻譯，溝通再也沒有距離。",
+    "tgt": "Com a tradução de voz em tempo real, a comunicação não tem mais barreiras."
+  },
+  {
+    "src_lang": "fr",
+    "src": "La traduction en temps réel rend chaque film accessible à tous.",
+    "tgt": "A tradução em tempo real torna cada filme acessível a todos."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Danse avec moi jusqu'au bout de la nuit étoilée.",
+    "tgt": "Dance comigo até o fim da noite estrelada."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Bienvenue dans ce nouveau numéro de notre journal télévisé.",
+    "tgt": "Bem-vindos a esta nova edição do nosso telejornal."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Le rythme de cette chanson résonne dans toute la salle.",
+    "tgt": "O ritmo desta música ressoa por todo o salão."
+  },
+  {
+    "src_lang": "de",
+    "src": "Die künstliche Intelligenz übersetzt Videos und Musik ohne Verzögerung.",
+    "tgt": "A inteligência artificial traduz vídeos e músicas sem atraso."
+  },
+  {
+    "src_lang": "de",
+    "src": "Spür den Bass und tanze durch die ganze Nacht.",
+    "tgt": "Sinta o grave e dance a noite inteira."
+  },
+  {
+    "src_lang": "de",
+    "src": "Willkommen zurück zu unserer heutigen Live-Sendung.",
+    "tgt": "Bem-vindos de volta à nossa transmissão ao vivo de hoje."
+  },
+  {
+    "src_lang": "de",
+    "src": "Jedes Wort wird präzise in Echtzeit untertitelt.",
+    "tgt": "Cada palavra é legendada com precisão em tempo real."
+  },
+  {
+    "src_lang": "it",
+    "src": "Questa melodia accende il cuore di chi ascolta.",
+    "tgt": "Esta melodia acende o coração de quem ouve."
+  },
+  {
+    "src_lang": "it",
+    "src": "La traduzione simultanea funziona su film, podcast e musica.",
+    "tgt": "A tradução simultânea funciona em filmes, podcasts e músicas."
+  },
+  {
+    "src_lang": "it",
+    "src": "Restate con noi per il gran finale della serata.",
+    "tgt": "Fiquem conosco para o grande final da noite."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Искусственный интеллект мгновенно создаёт субтитры для любого видео.",
+    "tgt": "A inteligência artificial cria legendas instantaneamente para qualquer vídeo."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Подними руки вверх и почувствуй ритм этой ночи.",
+    "tgt": "Levante as mãos para o alto e sinta o ritmo desta noite."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Спасибо, что смотрите наш прямой эфир со всего мира.",
+    "tgt": "Obrigado por assistir à nossa transmissão ao vivo de todo o mundo."
+  },
+  {
+    "src_lang": "ar",
+    "src": "الذكاء الاصطناعي يترجم الأفلام والأغاني والبرامج مباشرة.",
+    "tgt": "A inteligência artificial traduz filmes, músicas e programas ao vivo."
+  },
+  {
+    "src_lang": "ar",
+    "src": "استمتع بالموسيقى مع الترجمة الفورية لكل كلمة.",
+    "tgt": "Aproveite a música com tradução instantânea de cada palavra."
+  },
+  {
+    "src_lang": "ar",
+    "src": "أهلاً بكم في حلقة جديدة من البودكاست المباشر.",
+    "tgt": "Bem-vindos a um novo episódio do podcast ao vivo."
+  },
+  {
+    "src_lang": "hi",
+    "src": "कृत्रिम बुद्धिमत्ता हर गाने और वीडियो का तुरंत अनुवाद करती है।",
+    "tgt": "A inteligência artificial traduz instantaneamente cada música e vídeo."
+  },
+  {
+    "src_lang": "hi",
+    "src": "इस रात की धुन में खो जाओ और दिल से गाओ।",
+    "tgt": "Perca-se na melodia desta noite e cante de coração."
+  },
+  {
+    "src_lang": "hi",
+    "src": "ब्रेकिंग न्यूज़ और लाइव प्रसारण में आपका स्वागत है।",
+    "tgt": "Bem-vindos às notícias de última hora e à transmissão ao vivo."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Bu akşamki canlı yayın programımıza hoş geldiniz.",
+    "tgt": "Bem-vindos ao nosso programa de transmissão ao vivo desta noite."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Yapay zeka videoları ve şarkıları anında çeviriyor.",
+    "tgt": "A inteligência artificial traduz vídeos e músicas instantaneamente."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Yıldızların altında bu şarkıyı senin için söylüyorum.",
+    "tgt": "Sob as estrelas, estou cantando esta música para você."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Gerçek zamanlı altyazılar her sahneyi mükemmel senkronize eder.",
+    "tgt": "As legendas em tempo real sincronizam cada cena perfeitamente."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Gelecek bölümde büyük sır nihayet ortaya çıkacak.",
+    "tgt": "No próximo episódio, o grande segredo finalmente virá à tona."
+  },
+  {
+    "src_lang": "nl",
+    "src": "Welkom bij de live uitzending van ons muziekfestival vanavond.",
+    "tgt": "Bem-vindos à transmissão ao vivo do nosso festival de música desta noite."
+  },
+  {
+    "src_lang": "nl",
+    "src": "Kunstmatige intelligentie vertaalt video's en audio in realtime.",
+    "tgt": "A inteligência artificial traduz vídeos e áudios em tempo real."
+  },
+  {
+    "src_lang": "nl",
+    "src": "Voel de bas en dans tot de zon weer opkomt.",
+    "tgt": "Sinta o grave e dance até o sol nascer novamente."
+  },
+  {
+    "src_lang": "nl",
+    "src": "Schakel de live ondertiteling in voor directe vertaling.",
+    "tgt": "Ative as legendas ao vivo para tradução direta."
+  },
+  {
+    "src_lang": "nl",
+    "src": "Bedankt voor het kijken naar deze speciale aflevering.",
+    "tgt": "Obrigado por assistir a este episódio especial."
+  },
+  {
+    "src_lang": "en",
+    "src": "Open-source neural machine translation empowers developers worldwide.",
+    "tgt": "A tradução automática neural de código aberto capacita desenvolvedores no mundo todo."
+  },
+  {
+    "src_lang": "en",
+    "src": "Keep all timestamps synchronized to the exact millisecond.",
+    "tgt": "Mantenha todos os timestamps sincronizados no milissegundo exato."
+  },
+  {
+    "src_lang": "en",
+    "src": "Fine-tuning a pretrained multilingual model reduces training costs drastically.",
+    "tgt": "Fazer o ajuste fino de um modelo multilíngue pré-treinado reduz drasticamente os custos de treinamento."
+  },
+  {
+    "src_lang": "en",
+    "src": "This engine runs completely offline on standard consumer hardware.",
+    "tgt": "Este motor funciona totalmente offline em hardware doméstico comum."
+  },
+  {
+    "src_lang": "en",
+    "src": "Always validate translation quality using BLEU, chrF++, and COMET metrics.",
+    "tgt": "Sempre valide a qualidade da tradução usando as métricas BLEU, chrF++ e COMET."
+  },
+  {
+    "src_lang": "en",
+    "src": "The wizard opened an ancient grimoire filled with forgotten runes.",
+    "tgt": "O mago abriu um grimório antigo repleto de runas esquecidas."
+  },
+  {
+    "src_lang": "en",
+    "src": "Quantizing Transformer weights to INT8 accelerates CPU inference up to four times.",
+    "tgt": "Quantizar os pesos do Transformer para INT8 acelera a inferência em CPU em até quatro vezes."
+  },
+  {
+    "src_lang": "en",
+    "src": "Preserve Markdown formatting, code blocks, and glossary terms untouched.",
+    "tgt": "Preserve intactas a formatação Markdown, os blocos de código e os termos do glossário."
+  },
+  {
+    "src_lang": "en",
+    "src": "Parallel corpus cleaning removes noisy pairs and duplicate sentences before training.",
+    "tgt": "A limpeza de corpus paralelo remove pares ruidosos e frases duplicadas antes do treinamento."
+  },
+  {
+    "src_lang": "en",
+    "src": "Modern browser runtimes execute WebAssembly and WebGPU models privately on the client.",
+    "tgt": "Motores modernos de navegador executam modelos WebAssembly e WebGPU de forma privada no cliente."
+  },
+  {
+    "src_lang": "en",
+    "src": "Low-Rank Adaptation allows fine-tuning billion-parameter models on a single GPU.",
+    "tgt": "A Adaptação de Baixa Classificação permite ajustar modelos de bilhões de parâmetros em uma única GPU."
+  },
+  {
+    "src_lang": "en",
+    "src": "Direct many-to-many models avoid translation errors caused by English pivoting.",
+    "tgt": "Modelos diretos de muitos para muitos evitam erros de tradução causados pelo pivoteamento pelo inglês."
+  },
+  {
+    "src_lang": "en",
+    "src": "The Nexus hub connects all seven cognitive layers into a unified AI system.",
+    "tgt": "O hub Nexus conecta todas as sete camadas cognitivas em um sistema de IA unificado."
+  },
+  {
+    "src_lang": "en",
+    "src": "Local agreement streaming eliminates subtitle flicker during live speech translation.",
+    "tgt": "O streaming de acordo local elimina a cintilação das legendas durante a tradução de fala ao vivo."
+  },
+  {
+    "src_lang": "en",
+    "src": "Adaptive translation memory learns from every correction in SQLite WAL mode.",
+    "tgt": "A memória de tradução adaptativa aprende com cada correção no modo SQLite WAL."
+  },
+  {
+    "src_lang": "en",
+    "src": "The browser extension translates entire web pages with bilingual overlay.",
+    "tgt": "A extensão de navegador traduz páginas web inteiras com sobreposição bilíngue."
+  },
+  {
+    "src_lang": "en",
+    "src": "Multi-agent translation uses draft, MQM critique, and final editorial polish.",
+    "tgt": "A tradução multiagente usa rascunho, crítica MQM e polimento editorial final."
+  },
+  {
+    "src_lang": "en",
+    "src": "Export your fine-tuned model to CTranslate2 INT8 or ONNX for WebGPU.",
+    "tgt": "Exporte seu modelo ajustado para CTranslate2 INT8 ou ONNX para WebGPU."
+  },
+  {
+    "src_lang": "en",
+    "src": "SentencePiece trains shared subword vocabularies across multiple languages.",
+    "tgt": "O SentencePiece treina vocabulários de subpalavras compartilhados entre vários idiomas."
+  },
+  {
+    "src_lang": "en",
+    "src": "TranslateGemma splits long documents into safe chunks preserving context.",
+    "tgt": "O TranslateGemma divide documentos longos em blocos seguros preservando o contexto."
+  },
+  {
+    "src_lang": "en",
+    "src": "Seed-X delivers high-accuracy multilingual translation with reinforcement learning.",
+    "tgt": "O Seed-X oferece tradução multilíngue de alta precisão com aprendizado por reforço."
+  },
+  {
+    "src_lang": "es",
+    "src": "La arquitectura multicapa conecta todos los motores de traducción en tiempo real.",
+    "tgt": "A arquitetura multicamadas conecta todos os motores de tradução em tempo real."
+  },
+  {
+    "src_lang": "ja",
+    "src": "多層ニューラルネットワークがリアルタイム翻訳の精度を飛躍的に高めます。",
+    "tgt": "A rede neural multicamadas eleva drasticamente a precisão da tradução em tempo real."
+  },
+  {
+    "src_lang": "ko",
+    "src": "적응형 번역 메모리는 실시간으로 사용자의 수정 사항을 학습합니다.",
+    "tgt": "A memória de tradução adaptativa aprende as correções do usuário em tempo real."
+  },
+  {
+    "src_lang": "zh",
+    "src": "多层智能枢纽将语音识别、实时字幕和自适应记忆无缝连接在一起。",
+    "tgt": "O hub inteligente multicamadas conecta perfeitamente reconhecimento de voz, legendas em tempo real e memória adaptativa."
+  },
+  {
+    "src_lang": "fr",
+    "src": "La mémoire de traduction adaptative améliore continuellement la qualité des sous-titres.",
+    "tgt": "A memória de tradução adaptativa melhora continuamente a qualidade das legendas."
+  },
+  {
+    "src_lang": "de",
+    "src": "Die mehrschichtige KI-Architektur verbindet lokale Modelle und Live-Untertitel.",
+    "tgt": "A arquitetura de IA multicamadas conecta modelos locais e legendas ao vivo."
+  },
+  {
+    "src_lang": "it",
+    "src": "L'estensione del browser traduce intere pagine web in modalità bilingue.",
+    "tgt": "A extensão do navegador traduz páginas web inteiras em modo bilíngue."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Многослойная архитектура ИИ объединяет перевод речи, видео и документов.",
+    "tgt": "A arquitetura de IA multicamadas unifica a tradução de fala, vídeo e documentos."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Çok katmanlı yapay zeka sistemi tüm çeviri motorlarını tek merkezde birleştirir.",
+    "tgt": "O sistema de inteligência artificial multicamadas une todos os motores de tradução em um único centro."
+  },
+  {
+    "src_lang": "nl",
+    "src": "De meerlaagse architectuur verbindt spraakherkenning en live ondertiteling naadloos.",
+    "tgt": "A arquitetura multicamadas conecta reconhecimento de fala e legendas ao vivo perfeitamente."
+  },
+  {
+    "src_lang": "ar",
+    "src": "البنية متعددة الطبقات تربط محركات الترجمة والذاكرة التكيفية في نظام واحد.",
+    "tgt": "A arquitetura multicamadas conecta os motores de tradução e a memória adaptativa em um único sistema."
+  },
+  {
+    "src_lang": "hi",
+    "src": "बहुस्तरीय एआई प्रणाली रीयल-टाइम अनुवाद और अनुकूल मेमोरी को एक साथ जोड़ती है।",
+    "tgt": "O sistema de IA multicamadas integra tradução em tempo real e memória adaptativa em conjunto."
+  },
+  {
+    "src_lang": "ko",
+    "src": "로동자가 얼음보숭이를 먹습니다.",
+    "tgt": "O trabalhador está comendo sorvete."
+  },
+  {
+    "src_lang": "ko",
+    "src": "노동자가 아이스크림을 먹습니다.",
+    "tgt": "O trabalhador está comendo sorvete."
+  },
+  {
+    "src_lang": "ko",
+    "src": "콤퓨터로 인공지능 번역 시스템을 훈련합니다.",
+    "tgt": "Treinamos o sistema de tradução de inteligência artificial no computador."
+  },
+  {
+    "src_lang": "zh",
+    "src": "简体中文与繁体中文实时智能翻译系统已激活。",
+    "tgt": "O sistema de tradução inteligente em tempo real de chinês simplificado e tradicional foi ativado."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "繁體國語學習與即時語音翻譯引擎正在持續進化。",
+    "tgt": "O motor de aprendizado de chinês tradicional e tradução de voz em tempo real está evoluindo continuamente."
+  },
+  {
+    "src_lang": "fa",
+    "src": "هوش مصنوعی ترجمه همزمان با یادگیری مداوم فعال شده است.",
+    "tgt": "A inteligência artificial de tradução em tempo real com aprendizado contínuo foi ativada."
+  },
+  {
+    "src_lang": "fa",
+    "src": "سیستم عصبی چندلایه زیرنویس ویدیوها و صداها را فوری ترجمه می‌کند.",
+    "tgt": "O sistema neural multicamadas traduz legendas de vídeos e áudios instantaneamente."
+  },
+  {
+    "src_lang": "he",
+    "src": "הבינה המלאכותית לתרגום בזמן אמת הופעלה בהצלחה.",
+    "tgt": "A inteligência artificial de tradução em tempo real foi ativada com sucesso."
+  },
+  {
+    "src_lang": "he",
+    "src": "המערכת לומדת ומתפתחת באופן רציף עם בדיקות שמורות.",
+    "tgt": "O sistema aprende e evolui continuamente com testes salvos."
+  },
+  {
+    "src_lang": "en",
+    "src": "AtlasFlame Apex AI is now active with eight interconnected cognitive layers.",
+    "tgt": "A IA AtlasFlame Apex está ativa agora com oito camadas cognitivas interligadas."
+  },
+  {
+    "src_lang": "en",
+    "src": "NVIDIA NIM and NeMo Guardrails reinforce safe autonomous intelligence.",
+    "tgt": "NVIDIA NIM e NeMo Guardrails reforçam a inteligência autônoma segura."
+  },
+  {
+    "src_lang": "en",
+    "src": "Continuous progress tracking saves every training milestone and automated test.",
+    "tgt": "O rastreamento de progresso contínuo salva cada marco de treinamento e teste automatizado."
+  },
+  {
+    "src_lang": "en",
+    "src": "North Korean Munhwaeo terms are normalized seamlessly into standard Korean.",
+    "tgt": "Termos do coreano do norte Munhwaeo são normalizados perfeitamente para o coreano padrão."
+  },
+  {
+    "src_lang": "en",
+    "src": "Programming languages such as Python, SQL, and TypeScript are detected automatically.",
+    "tgt": "Linguagens de programação como Python, SQL e TypeScript são detectadas automaticamente."
+  },
+  {
+    "src_lang": "en",
+    "src": "Automated test reports are persisted in JSON for full auditability.",
+    "tgt": "Relatórios de testes automatizados são persistidos em JSON para total auditabilidade."
+  },
+  {
+    "src_lang": "es",
+    "src": "La inteligencia artificial AtlasFlame Apex está activada con progreso continuo.",
+    "tgt": "A inteligência artificial AtlasFlame Apex está ativada com progresso contínuo."
+  },
+  {
+    "src_lang": "ja",
+    "src": "継続的な学習と保存されたテストにより、AIは常に進化し続けます。",
+    "tgt": "Com aprendizado contínuo e testes salvos, a IA continua evoluindo constantemente."
+  },
+  {
+    "src_lang": "fr",
+    "src": "L'intelligence artificielle est activée avec suivi continu des progrès.",
+    "tgt": "A inteligência artificial está ativada com acompanhamento contínuo do progresso."
+  },
+  {
+    "src_lang": "de",
+    "src": "Die künstliche Intelligenz ist aktiv und speichert alle Testergebnisse dauerhaft.",
+    "tgt": "A inteligência artificial está ativa e salva todos os resultados de testes permanentemente."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Искусственный интеллект активирован и непрерывно развивается.",
+    "tgt": "A inteligência artificial está ativada e evolui continuamente."
+  },
+  {
+    "src_lang": "en",
+    "src": "The Sovereign architecture organizes intelligence into nine structured cognitive layers.",
+    "tgt": "A arquitetura Sovereign organiza a inteligência em nove camadas cognitivas estruturadas."
+  },
+  {
+    "src_lang": "en",
+    "src": "The multilingual knowledge graph links entities, concepts, and domains across languages.",
+    "tgt": "O grafo de conhecimento multilíngue conecta entidades, conceitos e domínios entre idiomas."
+  },
+  {
+    "src_lang": "en",
+    "src": "Self-reflection audits every translation for numeric accuracy, placeholders, and fluency.",
+    "tgt": "A autorreflexão audita cada tradução quanto à precisão numérica, marcadores e fluência."
+  },
+  {
+    "src_lang": "en",
+    "src": "The structured task planner decomposes complex inputs into verifiable execution stages.",
+    "tgt": "O planejador de tarefas estruturado decompõe entradas complexas em estágios verificáveis de execução."
+  },
+  {
+    "src_lang": "en",
+    "src": "System health monitoring validates neural weights, memory databases, and cryptographic signatures.",
+    "tgt": "O monitoramento de saúde do sistema valida pesos neurais, bancos de memória e assinaturas criptográficas."
+  },
+  {
+    "src_lang": "en",
+    "src": "Protected code blocks and template variables remain intact during document translation.",
+    "tgt": "Blocos de código protegidos e variáveis de modelo permanecem intactos durante a tradução de documentos."
+  },
+  {
+    "src_lang": "en",
+    "src": "Semantic routing selects the optimal engine based on domain, latency, and confidence.",
+    "tgt": "O roteamento semântico seleciona o motor ideal com base em domínio, latência e confiança."
+  },
+  {
+    "src_lang": "en",
+    "src": "Continuous learning transforms validated translations into permanent neural improvements.",
+    "tgt": "O aprendizado contínuo transforma traduções validadas em melhorias neurais permanentes."
+  },
+  {
+    "src_lang": "es",
+    "src": "El grafo de conocimiento multilingüe mantiene la coherencia terminológica en todo el sistema.",
+    "tgt": "O grafo de conhecimento multilíngue mantém a coerência terminológica em todo o sistema."
+  },
+  {
+    "src_lang": "es",
+    "src": "La autorreflexión verifica automáticamente la calidad antes de entregar la traducción final.",
+    "tgt": "A autorreflexão verifica automaticamente a qualidade antes de entregar a tradução final."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Le planificateur structuré décompose chaque tâche complexe en étapes vérifiables.",
+    "tgt": "O planejador estruturado decompõe cada tarefa complexa em etapas verificáveis."
+  },
+  {
+    "src_lang": "de",
+    "src": "Der mehrsprachige Wissensgraph verknüpft Fachbegriffe konsistent über alle Ebenen.",
+    "tgt": "O grafo de conhecimento multilíngue vincula termos técnicos de forma consistente em todas as camadas."
+  },
+  {
+    "src_lang": "it",
+    "src": "L'architettura cognitiva a nove livelli garantisce precisione e apprendimento continuo.",
+    "tgt": "A arquitetura cognitiva de nove camadas garante precisão e aprendizado contínuo."
+  },
+  {
+    "src_lang": "ja",
+    "src": "多言語知識グラフと自己省察レイヤーが翻訳品質を継続的に最適化します。",
+    "tgt": "O grafo de conhecimento multilíngue e a camada de autorreflexão otimizam continuamente a qualidade da tradução."
+  },
+  {
+    "src_lang": "ko",
+    "src": "구조화된 작업 플래너와 지식 그래프가 모든 번역 계층을 정밀하게 조율합니다.",
+    "tgt": "O planejador de tarefas estruturado e o grafo de conhecimento coordenam com precisão todas as camadas de tradução."
+  },
+  {
+    "src_lang": "zh",
+    "src": "九层主权认知架构结合知识图谱与自我反思机制，实现高精度实时翻译。",
+    "tgt": "A arquitetura cognitiva Sovereign de nove camadas combina grafo de conhecimento e autorreflexão para tradução em tempo real de alta precisão."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Граф знаний и модуль саморефлексии гарантируют точность и связность каждого перевода.",
+    "tgt": "O grafo de conhecimento e o módulo de autorreflexão garantem precisão e coerência em cada tradução."
+  },
+  {
+    "src_lang": "ar",
+    "src": "يربط الرسم البياني المعرفي متعدد اللغات المفاهيم بدقة عبر جميع طبقات الذكاء الاصطناعي.",
+    "tgt": "O grafo de conhecimento multilíngue conecta conceitos com precisão em todas as camadas da inteligência artificial."
+  },
+  {
+    "src_lang": "hi",
+    "src": "नौ-स्तरीय संज्ञानात्मक संरचना और ज्ञान ग्राफ अनुवाद की सटीकता को निरंतर बढ़ाते हैं।",
+    "tgt": "A estrutura cognitiva de nove camadas e o grafo de conhecimento elevam continuamente a precisão da tradução."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Çok dilli bilgi grafiği ve öz değerlendirme katmanı her çeviriyi doğrular.",
+    "tgt": "O grafo de conhecimento multilíngue e a camada de autoavaliação validam cada tradução."
+  },
+  {
+    "src_lang": "nl",
+    "src": "De gestructureerde taakplanner verdeelt complexe vertalingen in controleerbare stappen.",
+    "tgt": "O planejador de tarefas estruturado divide traduções complexas em etapas verificáveis."
+  },
+  {
+    "src_lang": "fa",
+    "src": "گراف دانش چندزبانه و لایه خودارزیابی کیفیت ترجمه را به‌طور پیوسته بهبود می‌بخشند.",
+    "tgt": "O grafo de conhecimento multilíngue e a camada de autoavaliação aprimoram continuamente a qualidade da tradução."
+  },
+  {
+    "src_lang": "he",
+    "src": "גרף הידע הרב-לשוני ושכבת הרפלקציה העצמית משפרים את איכות התרגום באופן רציף.",
+    "tgt": "O grafo de conhecimento multilíngue e a camada de autorreflexão aprimoram continuamente a qualidade da tradução."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "結構化任務規劃器與多語言知識圖譜全面強化人工智慧的推理與翻譯能力。",
+    "tgt": "O planejador de tarefas estruturado e o grafo de conhecimento multilíngue fortalecem integralmente o raciocínio e a tradução da inteligência artificial."
+  },
+  {
+    "src_lang": "en",
+    "src": "Every cognitive layer reports real-time telemetry to the central Sovereign health monitor.",
+    "tgt": "Cada camada cognitiva envia telemetria em tempo real para o monitor central de saúde Sovereign."
+  },
+  {
+    "src_lang": "en",
+    "src": "Zero-trust cryptography protects the knowledge graph, neural checkpoints, and audit logs.",
+    "tgt": "A criptografia zero-trust protege o grafo de conhecimento, os checkpoints neurais e os logs de auditoria."
+  },
+  {
+    "src_lang": "pt",
+    "src": "A inteligência artificial AtlasFlame Omni está treinada e validada com milhares de testes.",
+    "tgt": "A inteligência artificial AtlasFlame Omni está treinada e validada com milhares de testes."
+  },
+  {
+    "src_lang": "pt",
+    "src": "O motor neural processa traduções em tempo real com precisão e segurança criptográfica.",
+    "tgt": "O motor neural processa traduções em tempo real com precisão e segurança criptográfica."
+  },
+  {
+    "src_lang": "pt",
+    "src": "Todos os idiomas, incluindo português, chinês, coreano e japonês, são auditados continuamente.",
+    "tgt": "Todos os idiomas, incluindo português, chinês, coreano e japonês, são auditados continuamente."
+  },
+  {
+    "src_lang": "pt",
+    "src": "O grafo de conhecimento multilíngue preserva termos técnicos e entidades nomeadas.",
+    "tgt": "O grafo de conhecimento multilíngue preserva termos técnicos e entidades nomeadas."
+  },
+  {
+    "src_lang": "pt",
+    "src": "A bateria massiva de testes garante estabilidade operacional vinte e quatro horas por dia.",
+    "tgt": "A bateria massiva de testes garante estabilidade operacional vinte e quatro horas por dia."
+  },
+  {
+    "src_lang": "zh",
+    "src": "数千次多语言翻译压力测试全部通过，系统性能达到最佳状态。",
+    "tgt": "Milhares de testes de estresse de tradução multilíngue foram aprovados, e o desempenho do sistema atingiu o estado ideal."
+  },
+  {
+    "src_lang": "zh",
+    "src": "人工智能引擎支持葡萄牙语、中文、日语、韩语和阿拉伯语的实时互译。",
+    "tgt": "O motor de inteligência artificial suporta tradução em tempo real entre português, chinês, japonês, coreano e árabe."
+  },
+  {
+    "src_lang": "zh",
+    "src": "持续学习模块将每一次验证过的翻译转化为永久的神经网络提升。",
+    "tgt": "O módulo de aprendizado contínuo transforma cada tradução validada em uma melhoria neural permanente."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "系統已完成數千次多語言翻譯自動化測試並更新至第十代核心。",
+    "tgt": "O sistema concluiu milhares de testes automatizados de tradução multilíngue e foi atualizado para o núcleo de décima geração."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "多語言知識圖譜確保繁體中文與葡萄牙語之間的術語完全一致。",
+    "tgt": "O grafo de conhecimento multilíngue garante total consistência terminológica entre chinês tradicional e português."
+  },
+  {
+    "src_lang": "en",
+    "src": "Thousands of automated multilingual translation tests have been executed and verified.",
+    "tgt": "Milhares de testes automatizados de tradução multilíngue foram executados e verificados."
+  },
+  {
+    "src_lang": "en",
+    "src": "AtlasFlame Hyperion-Omni delivers low-latency neural translation across seventeen languages.",
+    "tgt": "A AtlasFlame Hyperion-Omni entrega tradução neural de baixa latência em dezessete idiomas."
+  },
+  {
+    "src_lang": "en",
+    "src": "Every language pipeline passed stress testing for accuracy, reflection, and speed.",
+    "tgt": "Cada pipeline de idioma passou nos testes de estresse de precisão, reflexão e velocidade."
+  },
+  {
+    "src_lang": "es",
+    "src": "Miles de pruebas de traducción multilingüe validaron la versión diez de AtlasFlame.",
+    "tgt": "Milhares de testes de tradução multilíngue validaram a versão dez da AtlasFlame."
+  },
+  {
+    "src_lang": "es",
+    "src": "El motor neuronal mantiene máxima fidelidad en textos técnicos, subtítulos y voz.",
+    "tgt": "O motor neural mantém máxima fidelidade em textos técnicos, legendas e voz."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Des milliers de tests de traduction multilingue ont confirmé la robustesse du système.",
+    "tgt": "Milhares de testes de tradução multilíngue confirmaram a robustez do sistema."
+  },
+  {
+    "src_lang": "fr",
+    "src": "L'architecture à neuf couches optimise la précision et la latence en temps réel.",
+    "tgt": "A arquitetura de nove camadas otimiza a precisão e a latência em tempo real."
+  },
+  {
+    "src_lang": "de",
+    "src": "Tausende mehrsprachige Übersetzungstests wurden erfolgreich durchgeführt und gespeichert.",
+    "tgt": "Milhares de testes de tradução multilíngue foram executados e salvos com sucesso."
+  },
+  {
+    "src_lang": "de",
+    "src": "Das neuronale Modell verbessert sich kontinuierlich durch automatisierte Qualitätsprüfungen.",
+    "tgt": "O modelo neural melhora continuamente por meio de verificações automatizadas de qualidade."
+  },
+  {
+    "src_lang": "it",
+    "src": "Migliaia di test di traduzione multilingue confermano l'affidabilità di AtlasFlame Omni.",
+    "tgt": "Milhares de testes de tradução multilíngue confirmam a confiabilidade da AtlasFlame Omni."
+  },
+  {
+    "src_lang": "it",
+    "src": "La riflessione automatica controlla numeri, variabili e punteggiatura in ogni frase.",
+    "tgt": "A reflexão automática verifica números, variáveis e pontuação em cada frase."
+  },
+  {
+    "src_lang": "ja",
+    "src": "数千件の多言語翻訳テストが完了し、AIコアが最新バージョンに更新されました。",
+    "tgt": "Milhares de testes de tradução multilíngue foram concluídos e o núcleo de IA foi atualizado para a versão mais recente."
+  },
+  {
+    "src_lang": "ja",
+    "src": "日本語とポルトガル語の高精度なリアルタイム翻訳が安定して稼働しています。",
+    "tgt": "A tradução em tempo real de alta precisão entre japonês e português está operando com estabilidade."
+  },
+  {
+    "src_lang": "ko",
+    "src": "수천 건의 다국어 번역 테스트가 통과되어 인공지능이 최신 버전으로 업데이트되었습니다.",
+    "tgt": "Milhares de testes de tradução multilíngue foram aprovados e a inteligência artificial foi atualizada para a versão mais recente."
+  },
+  {
+    "src_lang": "ko",
+    "src": "로동자와 과학자들이 새로운 번역 체계를 검증하고 있습니다.",
+    "tgt": "Trabalhadores e cientistas estão validando o novo sistema de tradução."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Тысячи тестов многоязычного перевода успешно пройдены и сохранены в системе.",
+    "tgt": "Milhares de testes de tradução multilíngue foram aprovados com sucesso e salvos no sistema."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Нейронный движок обеспечивает мгновенный и точный перевод на семнадцать языков.",
+    "tgt": "O motor neural oferece tradução instantânea e precisa para dezessete idiomas."
+  },
+  {
+    "src_lang": "ar",
+    "src": "تم تنفيذ آلاف اختبارات الترجمة متعددة اللغات بنجاح وتحديث الذكاء الاصطناعي.",
+    "tgt": "Milhares de testes de tradução multilíngue foram executados com sucesso e a inteligência artificial foi atualizada."
+  },
+  {
+    "src_lang": "ar",
+    "src": "يحافظ النظام العصبي على دقة عالية في جميع اللغات العالمية.",
+    "tgt": "O sistema neural mantém alta precisão em todos os idiomas globais."
+  },
+  {
+    "src_lang": "fa",
+    "src": "هزاران آزمون ترجمه چندزبانه با موفقیت اجرا و در گزارش نهایی ذخیره شد.",
+    "tgt": "Milhares de testes de tradução multilíngue foram executados com sucesso e salvos no relatório final."
+  },
+  {
+    "src_lang": "fa",
+    "src": "هوش مصنوعی اطلس‌فلیم با پیشرفت مداوم به نسخه دهم ارتقا یافت.",
+    "tgt": "A inteligência artificial AtlasFlame foi atualizada para a décima versão com progresso contínuo."
+  },
+  {
+    "src_lang": "he",
+    "src": "אלפי בדיקות תרגום רב-לשוניות הושלמו בהצלחה והמערכת עודכנה לגרסה עשר.",
+    "tgt": "Milhares de testes de tradução multilíngue foram concluídos com sucesso e o sistema foi atualizado para a versão dez."
+  },
+  {
+    "src_lang": "he",
+    "src": "המנוע העצבי שומר על דיוק מרבי בתרגום בזמן אמת.",
+    "tgt": "O motor neural mantém precisão máxima na tradução em tempo real."
+  },
+  {
+    "src_lang": "hi",
+    "src": "हजारों बहुभाषी अनुवाद परीक्षण सफलतापूर्वक पूरे हुए और एआई को अपडेट किया गया।",
+    "tgt": "Milhares de testes de tradução multilíngue foram concluídos com sucesso e a IA foi atualizada."
+  },
+  {
+    "src_lang": "hi",
+    "src": "नौ-स्तरीय तंत्रिका वास्तुकला सभी भाषाओं में सटीक परिणाम देती है।",
+    "tgt": "A arquitetura neural de nove camadas entrega resultados precisos em todos os idiomas."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Binlerce çok dilli çeviri testi başarıyla tamamlandı ve yapay zeka güncellendi.",
+    "tgt": "Milhares de testes de tradução multilíngue foram concluídos com sucesso e a inteligência artificial foi atualizada."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Sürekli öğrenme ve bilgi grafiği her dilde yüksek doğruluk sağlar.",
+    "tgt": "O aprendizado contínuo e o grafo de conhecimento garantem alta precisão em cada idioma."
+  },
+  {
+    "src_lang": "nl",
+    "src": "Duizenden meertalige vertaaltests zijn met succes uitgevoerd en opgeslagen.",
+    "tgt": "Milhares de testes de tradução multilíngue foram executados e salvos com sucesso."
+  },
+  {
+    "src_lang": "nl",
+    "src": "De geüpdatete AtlasFlame Omni AI levert stabiele prestaties in zeventien talen.",
+    "tgt": "A IA atualizada AtlasFlame Omni entrega desempenho estável em dezessete idiomas."
+  },
+  {
+    "src_lang": "en",
+    "src": "All seventeen language benchmarks are permanently archived for continuous evolution.",
+    "tgt": "Todos os benchmarks dos dezessete idiomas ficam arquivados permanentemente para evolução contínua."
+  },
+  {
+    "src_lang": "en",
+    "src": "Break a leg on stage tonight, everyone is rooting for you.",
+    "tgt": "Boa sorte no palco hoje à noite, todo mundo está torcendo por você."
+  },
+  {
+    "src_lang": "en",
+    "src": "That bug was a blessing in disguise because it exposed a deeper flaw.",
+    "tgt": "Aquele bug foi um mal que veio para o bem, porque expôs uma falha mais profunda."
+  },
+  {
+    "src_lang": "en",
+    "src": "Real-time neural distillation transfers contextual nuance directly into the model weights.",
+    "tgt": "A destilação neural em tempo real transfere nuances contextuais diretamente para os pesos do modelo."
+  },
+  {
+    "src_lang": "en",
+    "src": "Keep the subtitle timing aligned to the millisecond with the speaker's voice.",
+    "tgt": "Mantenha a sincronia da legenda alinhada ao milissegundo com a voz do falante."
+  },
+  {
+    "src_lang": "en",
+    "src": "Do not cut corners when encrypting user data and cryptographic keys.",
+    "tgt": "Não pegue atalhos ao criptografar dados de usuários e chaves criptográficas."
+  },
+  {
+    "src_lang": "en",
+    "src": "Once in a blue moon, a single optimization doubles system throughput.",
+    "tgt": "De vez em nunca, uma única otimização dobra a vazão do sistema."
+  },
+  {
+    "src_lang": "zh",
+    "src": "一石二鸟的优化策略同时降低了延迟并提高了翻译准确率。",
+    "tgt": "A estratégia de otimização de matar dois coelhos com uma cajadada só reduziu a latência e aumentou a precisão da tradução ao mesmo tempo."
+  },
+  {
+    "src_lang": "zh",
+    "src": "实时知识蒸馏使神经网络在循环训练中持续进化。",
+    "tgt": "A destilação de conhecimento em tempo real permite que a rede neural evolua continuamente durante o treinamento em loop."
+  },
+  {
+    "src_lang": "zh",
+    "src": "字幕时间轴必须与音频波形保持毫秒级同步。",
+    "tgt": "A linha do tempo das legendas deve manter sincronia em nível de milissegundos com a forma de onda do áudio."
+  },
+  {
+    "src_lang": "zh",
+    "src": "半途而废永远无法打造出世界级的人工智能系统。",
+    "tgt": "Desistir no meio do caminho nunca permitirá construir um sistema de inteligência artificial de nível mundial."
+  },
+  {
+    "src_lang": "zh",
+    "src": "画蛇添足的修饰会破坏技术文档的清晰度。",
+    "tgt": "Enfeites desnecessários prejudicam a clareza da documentação técnica."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "知識蒸餾將高階語言理解能力注入本地神經翻譯引擎。",
+    "tgt": "A destilação de conhecimento injeta capacidade avançada de compreensão linguística no motor de tradução neural local."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "連續三十分鐘的迴圈訓練大幅提升了多語言檢索準確率。",
+    "tgt": "O treinamento em loop por trinta minutos consecutivos elevou drasticamente a precisão de recuperação multilíngue."
+  },
+  {
+    "src_lang": "zh-tw",
+    "src": "語音辨識與即時字幕渲染在電視端流暢運行。",
+    "tgt": "O reconhecimento de voz e a renderização de legendas em tempo real funcionam com fluidez na TV."
+  },
+  {
+    "src_lang": "ja",
+    "src": "七転び八起きの精神で、システムは毎回の学習サイクルで強くなる。",
+    "tgt": "Com o espírito de cair sete vezes e levantar oito, o sistema fica mais forte a cada ciclo de aprendizado."
+  },
+  {
+    "src_lang": "ja",
+    "src": "リアルタイム知識蒸留により、文脈に沿った自然なポルトガル語翻訳が実現します。",
+    "tgt": "Graças à destilação de conhecimento em tempo real, alcança-se uma tradução natural em português alinhada ao contexto."
+  },
+  {
+    "src_lang": "ja",
+    "src": "漫画のセリフと効果音は、ニュアンスを損なわずに翻訳する必要があります。",
+    "tgt": "Os diálogos e onomatopeias de mangá precisam ser traduzidos sem perder as nuances."
+  },
+  {
+    "src_lang": "ja",
+    "src": "音声と字幕の同期ズレをゼロに近づける最適化が完了しました。",
+    "tgt": "A otimização para aproximar de zero o atraso de sincronia entre áudio e legendas foi concluída."
+  },
+  {
+    "src_lang": "ko",
+    "src": "실시간 지식 증류 훈련을 통해 다국어 번역 품질이 획기적으로 향상되었습니다.",
+    "tgt": "Por meio do treinamento com destilação de conhecimento em tempo real, a qualidade da tradução multilíngue melhorou drasticamente."
+  },
+  {
+    "src_lang": "ko",
+    "src": "백지장도 맞들면 낫다는 말처럼 여러 엔진이 협력해 최적의 번역을 만듭니다.",
+    "tgt": "Como diz o ditado de que a união faz a força, vários motores cooperam para criar a tradução ideal."
+  },
+  {
+    "src_lang": "ko",
+    "src": "연속 루프 학습은 모델의 손실 함수를 안정적으로 최소화합니다.",
+    "tgt": "O aprendizado em loop contínuo minimiza de forma estável a função de perda do modelo."
+  },
+  {
+    "src_lang": "ko",
+    "src": "평양식 표현과 서울식 표현을 정확하게 구분하여 번역합니다.",
+    "tgt": "Traduz distinguindo com precisão as expressões do estilo de Pyongyang e do estilo de Seul."
+  },
+  {
+    "src_lang": "es",
+    "src": "No hay mal que por bien no venga cuando detectamos un error antes del lanzamiento.",
+    "tgt": "Há males que vêm para o bem quando detectamos um erro antes do lançamento."
+  },
+  {
+    "src_lang": "es",
+    "src": "El entrenamiento continuo en bucle durante treinta minutos consolida la memoria semántica.",
+    "tgt": "O treinamento contínuo em loop durante trinta minutos consolida a memória semântica."
+  },
+  {
+    "src_lang": "es",
+    "src": "La destilación de conocimiento transfiere precisión idiomática entre diecisiete idiomas.",
+    "tgt": "A destilação de conhecimento transfere precisão idiomática entre dezessete idiomas."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Petit à petit, l'oiseau fait son nid grâce à l'apprentissage continu.",
+    "tgt": "De grão em grão a galinha enche o papo graças ao aprendizado contínuo."
+  },
+  {
+    "src_lang": "fr",
+    "src": "La distillation en temps réel renforce la cohérence terminologique du traducteur.",
+    "tgt": "A destilação em tempo real reforça a coerência terminológica do tradutor."
+  },
+  {
+    "src_lang": "fr",
+    "src": "Chaque cycle d'évolution réduit la perte et augmente le rappel sémantique.",
+    "tgt": "Cada ciclo de evolução reduz a perda e aumenta a revocação semântica."
+  },
+  {
+    "src_lang": "de",
+    "src": "Übung macht den Meister, besonders bei kontinuierlichem neuronalem Training.",
+    "tgt": "A prática leva à perfeição, especialmente no treinamento neural contínuo."
+  },
+  {
+    "src_lang": "de",
+    "src": "Die Echtzeit-Wissensdestillation verbessert idiomatische Übersetzungen spürbar.",
+    "tgt": "A destilação de conhecimento em tempo real melhora sensivelmente as traduções idiomáticas."
+  },
+  {
+    "src_lang": "de",
+    "src": "Alle kryptografischen Signaturen werden nach jedem Trainingszyklus automatisch erneuert.",
+    "tgt": "Todas as assinaturas criptográficas são renovadas automaticamente após cada ciclo de treinamento."
+  },
+  {
+    "src_lang": "it",
+    "src": "Chi dorme non piglia pesci, perciò il demone lavora ventiquattro ore su ventiquattro.",
+    "tgt": "Quem dorme não pega peixe, por isso o daemon trabalha vinte e quatro horas por dia."
+  },
+  {
+    "src_lang": "it",
+    "src": "La distillazione della conoscenza affina le sfumature culturali in tempo reale.",
+    "tgt": "A destilação de conhecimento refina as nuances culturais em tempo real."
+  },
+  {
+    "src_lang": "it",
+    "src": "Il ciclo di addestramento continuo salva automaticamente il modello campione.",
+    "tgt": "O ciclo de treinamento contínuo salva automaticamente o modelo campeão."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Повторение — мать учения, особенно для нейросетевого переводчика.",
+    "tgt": "A repetição é a mãe do aprendizado, especialmente para um tradutor neural."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Дистилляция знаний в реальном времени повышает точность и естественность перевода.",
+    "tgt": "A destilação de conhecimento em tempo real aumenta a precisão e a naturalidade da tradução."
+  },
+  {
+    "src_lang": "ru",
+    "src": "Непрерывный цикл обучения обновляет веса модели и сохраняет контрольные точки.",
+    "tgt": "O ciclo contínuo de treinamento atualiza os pesos do modelo e salva pontos de verificação."
+  },
+  {
+    "src_lang": "ar",
+    "src": "التقطير المعرفي الفوري يعزز دقة الترجمة العصبية عبر جميع اللغات.",
+    "tgt": "A destilação de conhecimento em tempo real aprimora a precisão da tradução neural em todos os idiomas."
+  },
+  {
+    "src_lang": "ar",
+    "src": "التدريب المتواصل في حلقات يقلل الخسارة ويحسن الاستدعاء الدلالي.",
+    "tgt": "O treinamento contínuo em loops reduz a perda e melhora a recuperação semântica."
+  },
+  {
+    "src_lang": "fa",
+    "src": "تقطیر دانش در زمان واقعی کیفیت ترجمه چندزبانه را به سطح بالاتری می‌رساند.",
+    "tgt": "A destilação de conhecimento em tempo real eleva a qualidade da tradução multilíngue a um nível superior."
+  },
+  {
+    "src_lang": "fa",
+    "src": "آموزش مداوم در حلقه باعث تکامل پایدار شبکه عصبی می‌شود.",
+    "tgt": "O treinamento contínuo em loop promove a evolução estável da rede neural."
+  },
+  {
+    "src_lang": "he",
+    "src": "זיקוק ידע בזמן אמת משפר את הדיוק והטבעיות של התרגום העצבי.",
+    "tgt": "A destilação de conhecimento em tempo real melhora a precisão e a naturalidade da tradução neural."
+  },
+  {
+    "src_lang": "he",
+    "src": "אימון מחזורי רציף מחזק את הזיכרון הסמנטי של המערכת.",
+    "tgt": "O treinamento cíclico contínuo fortalece a memória semântica do sistema."
+  },
+  {
+    "src_lang": "hi",
+    "src": "रियल-टाइम ज्ञान आसवन सभी भाषाओं में अनुवाद की सटीकता बढ़ाता है।",
+    "tgt": "A destilação de conhecimento em tempo real aumenta a precisão da tradução em todos os idiomas."
+  },
+  {
+    "src_lang": "hi",
+    "src": "लगातार लूप प्रशिक्षण से न्यूरल मॉडल हर पीढ़ी में बेहतर होता है।",
+    "tgt": "Com o treinamento contínuo em loop, o modelo neural melhora a cada geração."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Gerçek zamanlı bilgi damıtma tüm dillerde çeviri kalitesini artırır.",
+    "tgt": "A destilação de conhecimento em tempo real aumenta a qualidade da tradução em todos os idiomas."
+  },
+  {
+    "src_lang": "tr",
+    "src": "Sürekli döngü eğitimi modelin anlamsal doğruluğunu güçlendirir.",
+    "tgt": "O treinamento contínuo em loop fortalece a precisão semântica do modelo."
+  },
+  {
+    "src_lang": "nl",
+    "src": "Realtime kennisdistillatie verbetert de natuurlijke klank van elke vertaling.",
+    "tgt": "A destilação de conhecimento em tempo real melhora a naturalidade de cada tradução."
+  },
+  {
+    "src_lang": "nl",
+    "src": "Continu trainen in een lus verlaagt het verlies en verhoogt de nauwkeurigheid.",
+    "tgt": "Treinar continuamente em loop reduz a perda e aumenta a precisão."
+  },
+  {
+    "src_lang": "pt",
+    "src": "A destilação de conhecimento em tempo real e o treinamento contínuo em loop mantêm a AtlasFlame sempre evoluindo.",
+    "tgt": "A destilação de conhecimento em tempo real e o treinamento contínuo em loop mantêm a AtlasFlame sempre evoluindo."
+  }
+]

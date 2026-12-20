@@ -1,0 +1,305 @@
+[
+  {
+    "evolved": true,
+    "ai_name": "AtlasFlame v4.0 (Ignis-Aegis)",
+    "algorithm": "Multi-Generation Self-Distillation + Adam InfoNCE + Cross-Lingual Residual Projection",
+    "timestamp_utc": "2026-12-18T01:38:53.753644+00:00",
+    "base_pairs": 450,
+    "vocab_size": 1591,
+    "generations_run": 2,
+    "best_generation": 2,
+    "baseline_eval": {
+      "loss": 5.7991,
+      "recall_at_1_pct": 12.89,
+      "recall_at_5_pct": 19.33,
+      "mrr": 0.1689,
+      "pos_cosine": 0.2032,
+      "neg_cosine": 0.0738,
+      "margin": 0.1294
+    },
+    "final_champion_eval": {
+      "loss": 0.0527,
+      "recall_at_1_pct": 99.33,
+      "recall_at_5_pct": 100.0,
+      "mrr": 0.9967,
+      "pos_cosine": 0.9188,
+      "neg_cosine": 0.0031,
+      "margin": 0.9157
+    },
+    "recall_at_1_gain_pct": 86.44,
+    "loss_reduction": 5.7464,
+    "checkpoint_saved": "/tmp/AtlasFlame_AI_v11/output/training/atlasflame_hyperion_v11.npz",
+    "generations": [
+      {
+        "generation": 1,
+        "total_pairs_trained": 450,
+        "synthetic_curriculum_pairs": 0,
+        "epochs": 20,
+        "train_before": {
+          "loss": 5.7991,
+          "recall_at_1_pct": 12.89,
+          "recall_at_5_pct": 19.33,
+          "mrr": 0.1689,
+          "pos_cosine": 0.2032,
+          "neg_cosine": 0.0738,
+          "margin": 0.1294
+        },
+        "train_after": {
+          "loss": 0.1136,
+          "recall_at_1_pct": 98.44,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9922,
+          "pos_cosine": 0.8613,
+          "neg_cosine": 0.0017,
+          "margin": 0.8597
+        },
+        "anchor_eval": {
+          "loss": 0.1136,
+          "recall_at_1_pct": 98.44,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9922,
+          "pos_cosine": 0.8613,
+          "neg_cosine": 0.0017,
+          "margin": 0.8597
+        },
+        "promoted": true
+      },
+      {
+        "generation": 2,
+        "total_pairs_trained": 490,
+        "synthetic_curriculum_pairs": 40,
+        "epochs": 20,
+        "train_before": {
+          "loss": 0.2262,
+          "recall_at_1_pct": 93.47,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9665,
+          "pos_cosine": 0.8608,
+          "neg_cosine": 0.0023,
+          "margin": 0.8585
+        },
+        "train_after": {
+          "loss": 0.0651,
+          "recall_at_1_pct": 98.78,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9939,
+          "pos_cosine": 0.9187,
+          "neg_cosine": -0.0002,
+          "margin": 0.9188
+        },
+        "anchor_eval": {
+          "loss": 0.0527,
+          "recall_at_1_pct": 99.33,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9967,
+          "pos_cosine": 0.9188,
+          "neg_cosine": 0.0031,
+          "margin": 0.9157
+        },
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "evolved": true,
+    "ai_name": "AtlasFlame v4.0 (Ignis-Aegis)",
+    "algorithm": "Multi-Generation Self-Distillation + Adam InfoNCE + Cross-Lingual Residual Projection",
+    "timestamp_utc": "2026-12-18T01:39:22.760877+00:00",
+    "base_pairs": 450,
+    "vocab_size": 1591,
+    "generations_run": 2,
+    "best_generation": 2,
+    "baseline_eval": {
+      "loss": 0.2176,
+      "recall_at_1_pct": 98.44,
+      "recall_at_5_pct": 100.0,
+      "mrr": 0.9922,
+      "pos_cosine": 0.7834,
+      "neg_cosine": 0.0397,
+      "margin": 0.7437
+    },
+    "final_champion_eval": {
+      "loss": 0.062,
+      "recall_at_1_pct": 99.56,
+      "recall_at_5_pct": 100.0,
+      "mrr": 0.9978,
+      "pos_cosine": 0.9021,
+      "neg_cosine": 0.0065,
+      "margin": 0.8955
+    },
+    "recall_at_1_gain_pct": 1.12,
+    "loss_reduction": 0.1556,
+    "checkpoint_saved": "/tmp/AtlasFlame_AI_v11/output/training/atlasflame_hyperion_v11.npz",
+    "generations": [
+      {
+        "generation": 1,
+        "total_pairs_trained": 450,
+        "synthetic_curriculum_pairs": 0,
+        "epochs": 20,
+        "train_before": {
+          "loss": 0.2176,
+          "recall_at_1_pct": 98.44,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9922,
+          "pos_cosine": 0.7834,
+          "neg_cosine": 0.0397,
+          "margin": 0.7437
+        },
+        "train_after": {
+          "loss": 0.0482,
+          "recall_at_1_pct": 99.33,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9967,
+          "pos_cosine": 0.9174,
+          "neg_cosine": 0.0042,
+          "margin": 0.9132
+        },
+        "anchor_eval": {
+          "loss": 0.0482,
+          "recall_at_1_pct": 99.33,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9967,
+          "pos_cosine": 0.9174,
+          "neg_cosine": 0.0042,
+          "margin": 0.9132
+        },
+        "promoted": true
+      },
+      {
+        "generation": 2,
+        "total_pairs_trained": 490,
+        "synthetic_curriculum_pairs": 40,
+        "epochs": 20,
+        "train_before": {
+          "loss": 0.1286,
+          "recall_at_1_pct": 98.16,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9908,
+          "pos_cosine": 0.9172,
+          "neg_cosine": 0.0041,
+          "margin": 0.9131
+        },
+        "train_after": {
+          "loss": 0.1039,
+          "recall_at_1_pct": 99.18,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9959,
+          "pos_cosine": 0.9027,
+          "neg_cosine": 0.0055,
+          "margin": 0.8971
+        },
+        "anchor_eval": {
+          "loss": 0.062,
+          "recall_at_1_pct": 99.56,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9978,
+          "pos_cosine": 0.9021,
+          "neg_cosine": 0.0065,
+          "margin": 0.8955
+        },
+        "promoted": true
+      }
+    ]
+  },
+  {
+    "evolved": true,
+    "ai_name": "AtlasFlame v4.0 (Ignis-Aegis)",
+    "algorithm": "Multi-Generation Self-Distillation + Adam InfoNCE + Cross-Lingual Residual Projection",
+    "timestamp_utc": "2026-12-18T01:39:48.229691+00:00",
+    "base_pairs": 450,
+    "vocab_size": 1591,
+    "generations_run": 2,
+    "best_generation": 2,
+    "baseline_eval": {
+      "loss": 0.3932,
+      "recall_at_1_pct": 99.11,
+      "recall_at_5_pct": 100.0,
+      "mrr": 0.9956,
+      "pos_cosine": 0.716,
+      "neg_cosine": 0.0598,
+      "margin": 0.6563
+    },
+    "final_champion_eval": {
+      "loss": 0.0572,
+      "recall_at_1_pct": 99.56,
+      "recall_at_5_pct": 100.0,
+      "mrr": 0.9978,
+      "pos_cosine": 0.9109,
+      "neg_cosine": 0.0046,
+      "margin": 0.9063
+    },
+    "recall_at_1_gain_pct": 0.45,
+    "loss_reduction": 0.336,
+    "checkpoint_saved": "/tmp/AtlasFlame_AI_v11/output/training/atlasflame_hyperion_v11.npz",
+    "generations": [
+      {
+        "generation": 1,
+        "total_pairs_trained": 450,
+        "synthetic_curriculum_pairs": 0,
+        "epochs": 20,
+        "train_before": {
+          "loss": 0.3932,
+          "recall_at_1_pct": 99.11,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9956,
+          "pos_cosine": 0.716,
+          "neg_cosine": 0.0598,
+          "margin": 0.6563
+        },
+        "train_after": {
+          "loss": 0.0553,
+          "recall_at_1_pct": 98.67,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9933,
+          "pos_cosine": 0.9097,
+          "neg_cosine": 0.0011,
+          "margin": 0.9087
+        },
+        "anchor_eval": {
+          "loss": 0.0553,
+          "recall_at_1_pct": 98.67,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9933,
+          "pos_cosine": 0.9097,
+          "neg_cosine": 0.0011,
+          "margin": 0.9087
+        },
+        "promoted": false
+      },
+      {
+        "generation": 2,
+        "total_pairs_trained": 490,
+        "synthetic_curriculum_pairs": 40,
+        "epochs": 20,
+        "train_before": {
+          "loss": 0.4691,
+          "recall_at_1_pct": 97.35,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9867,
+          "pos_cosine": 0.7164,
+          "neg_cosine": 0.0572,
+          "margin": 0.6592
+        },
+        "train_after": {
+          "loss": 0.0746,
+          "recall_at_1_pct": 98.98,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9949,
+          "pos_cosine": 0.9112,
+          "neg_cosine": 0.0013,
+          "margin": 0.9099
+        },
+        "anchor_eval": {
+          "loss": 0.0572,
+          "recall_at_1_pct": 99.56,
+          "recall_at_5_pct": 100.0,
+          "mrr": 0.9978,
+          "pos_cosine": 0.9109,
+          "neg_cosine": 0.0046,
+          "margin": 0.9063
+        },
+        "promoted": true
+      }
+    ]
+  }
+]

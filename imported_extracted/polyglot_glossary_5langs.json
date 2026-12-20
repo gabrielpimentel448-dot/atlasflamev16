@@ -1,0 +1,1074 @@
+[
+  {
+    "category": "cotidiano",
+    "pt_br": "Olá, tudo bem?",
+    "en": "Hello, how are you?",
+    "zh": "你好，你好吗？",
+    "ja": "こんにちは、お元気ですか？",
+    "ko": "안녕하세요, 잘 지내세요?"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Bom dia!",
+    "en": "Good morning!",
+    "zh": "早上好！",
+    "ja": "おはようございます！",
+    "ko": "좋은 아침이에요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Boa tarde!",
+    "en": "Good afternoon!",
+    "zh": "下午好！",
+    "ja": "こんにちは！",
+    "ko": "안녕하세요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Boa noite!",
+    "en": "Good evening!",
+    "zh": "晚上好！",
+    "ja": "こんばんは！",
+    "ko": "좋은 저녁이에요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Boa noite, durma bem.",
+    "en": "Good night, sleep well.",
+    "zh": "晚安，做个好梦。",
+    "ja": "おやすみなさい、よく寝てね。",
+    "ko": "잘 자요, 좋은 꿈 꿔요."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Muito obrigado!",
+    "en": "Thank you very much!",
+    "zh": "非常感谢！",
+    "ja": "本当にありがとうございます！",
+    "ko": "정말 감사합니다!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "De nada.",
+    "en": "You're welcome.",
+    "zh": "不客气。",
+    "ja": "どういたしまして。",
+    "ko": "천만에요."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Desculpe-me.",
+    "en": "I'm sorry.",
+    "zh": "对不起。",
+    "ja": "ごめんなさい。",
+    "ko": "죄송합니다."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Com licença.",
+    "en": "Excuse me.",
+    "zh": "打扰一下。",
+    "ja": "すみません。",
+    "ko": "실례합니다."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Sim, com certeza.",
+    "en": "Yes, definitely.",
+    "zh": "是的，当然。",
+    "ja": "はい、もちろんです。",
+    "ko": "네, 물론이죠."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Não, obrigado.",
+    "en": "No, thank you.",
+    "zh": "不用了，谢谢。",
+    "ja": "いいえ、結構です。",
+    "ko": "아니요, 괜찮습니다."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Eu entendi perfeitamente.",
+    "en": "I understood completely.",
+    "zh": "我完全明白了。",
+    "ja": "完全に理解しました。",
+    "ko": "완전히 이해했어요."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Não entendi o que você disse.",
+    "en": "I didn't understand what you said.",
+    "zh": "我没听懂你说的话。",
+    "ja": "あなたの言ったことがわかりませんでした。",
+    "ko": "무슨 말씀인지 이해하지 못했어요."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Espere um segundo!",
+    "en": "Wait a second!",
+    "zh": "等一下！",
+    "ja": "ちょっと待って！",
+    "ko": "잠깐만요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Vamos embora agora!",
+    "en": "Let's go right now!",
+    "zh": "我们现在就走吧！",
+    "ja": "今すぐ行きましょう！",
+    "ko": "지금 당장 갑시다!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "O que está acontecendo aqui?",
+    "en": "What is happening here?",
+    "zh": "这里发生什么事了？",
+    "ja": "ここで何が起きているんですか？",
+    "ko": "여기서 무슨 일이 일어나고 있나요?"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Onde você está agora?",
+    "en": "Where are you right now?",
+    "zh": "你现在在哪里？",
+    "ja": "今どこにいますか？",
+    "ko": "지금 어디에 있어요?"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Quem é aquela pessoa?",
+    "en": "Who is that person?",
+    "zh": "那个人是谁？",
+    "ja": "あの人は誰ですか？",
+    "ko": "저 사람은 누구예요?"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Por que você fez isso?",
+    "en": "Why did you do that?",
+    "zh": "你为什么这么做？",
+    "ja": "どうしてそんなことをしたの？",
+    "ko": "왜 그런 짓을 했어요?"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Não se preocupe com isso.",
+    "en": "Don't worry about it.",
+    "zh": "别担心这件事。",
+    "ja": "そのことは心配しないで。",
+    "ko": "그건 걱정하지 마세요."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Está tudo sob controle.",
+    "en": "Everything is under control.",
+    "zh": "一切尽在掌握。",
+    "ja": "すべて順調です。",
+    "ko": "모든 게 잘 처리되고 있어요."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Eu te amo muito.",
+    "en": "I love you so much.",
+    "zh": "我非常爱你。",
+    "ja": "本当に愛してる。",
+    "ko": "정말 많이 사랑해요."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Sinto muito a sua falta.",
+    "en": "I miss you so much.",
+    "zh": "我非常想你。",
+    "ja": "すごく会いたいよ。",
+    "ko": "정말 보고 싶어요."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Parabéns pela conquista!",
+    "en": "Congratulations on the achievement!",
+    "zh": "恭喜你取得成功！",
+    "ja": "おめでとうございます！",
+    "ko": "성공을 진심으로 축하해요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Boa sorte hoje!",
+    "en": "Good luck today!",
+    "zh": "祝你今天好运！",
+    "ja": "今日も頑張ってね！",
+    "ko": "오늘 행운을 빌어요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Até a próxima!",
+    "en": "See you next time!",
+    "zh": "下次见！",
+    "ja": "また今度ね！",
+    "ko": "다음에 또 봐요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Tenha muito cuidado!",
+    "en": "Be very careful!",
+    "zh": "一定要小心！",
+    "ja": "本当に気をつけて！",
+    "ko": "정말 조심하세요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Me ajude, por favor!",
+    "en": "Please help me!",
+    "zh": "请帮帮我！",
+    "ja": "お願い、助けて！",
+    "ko": "제발 도와주세요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Quanto custa isso?",
+    "en": "How much does this cost?",
+    "zh": "这个多少钱？",
+    "ja": "これはいくらですか？",
+    "ko": "이거 얼마예요?"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Pode falar mais devagar?",
+    "en": "Can you speak more slowly?",
+    "zh": "你能说慢一点吗？",
+    "ja": "もう少しゆっくり話せますか？",
+    "ko": "좀 더 천천히 말씀해 주실래요?"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Faz todo sentido.",
+    "en": "That makes total sense.",
+    "zh": "非常有道理。",
+    "ja": "なるほど、その通りだ。",
+    "ko": "완전히 말이 되네요."
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "De jeito nenhum!",
+    "en": "No way!",
+    "zh": "绝对不行！",
+    "ja": "絶対にダメだ！",
+    "ko": "절대 안 돼요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Sério mesmo?",
+    "en": "Are you serious?",
+    "zh": "真的吗？",
+    "ja": "本気で言ってるの？",
+    "ko": "진짜로 하는 말이야?"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Isso é impossível!",
+    "en": "That is impossible!",
+    "zh": "这不可能！",
+    "ja": "そんなのありえない！",
+    "ko": "그건 불가능해!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Que surpresa boa!",
+    "en": "What a nice surprise!",
+    "zh": "真是太惊喜了！",
+    "ja": "嬉しいサプライズだね！",
+    "ko": "정말 반가운 깜짝 선물이네요!"
+  },
+  {
+    "category": "cotidiano",
+    "pt_br": "Estou chegando em casa.",
+    "en": "I'm getting home.",
+    "zh": "我快到家了。",
+    "ja": "もうすぐ家に着くよ。",
+    "ko": "곧 집에 도착해요."
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Eu nunca vou desistir!",
+    "en": "I will never give up!",
+    "zh": "我绝不会放弃！",
+    "ja": "俺は絶対に諦めない！",
+    "ko": "난 절대 포기하지 않아!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Este é o meu verdadeiro poder!",
+    "en": "This is my true power!",
+    "zh": "这才是我的真正力量！",
+    "ja": "これが俺の本当の力だ！",
+    "ko": "이것이 나의 진짜 힘이다!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Expansão de Domínio!",
+    "en": "Domain Expansion!",
+    "zh": "领域展开！",
+    "ja": "領域展開！",
+    "ko": "영역 전개!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Levante-se!",
+    "en": "Arise!",
+    "zh": "起来吧！",
+    "ja": "起きろ！",
+    "ko": "일어나라!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Que pressão espiritual absurda!",
+    "en": "What an absurd spiritual pressure!",
+    "zh": "好恐怖的灵压！",
+    "ja": "なんて凄まじい霊圧だ！",
+    "ko": "엄청난 영압이군!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Ele sumiu da minha vista!",
+    "en": "He vanished from my sight!",
+    "zh": "他从我眼前消失了！",
+    "ja": "視界から消えただと！？",
+    "ko": "눈앞에서 사라졌어?!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Eu prometo que vou te proteger!",
+    "en": "I promise I will protect you!",
+    "zh": "我发誓我会保护你！",
+    "ja": "必ずお前を守ってみせる！",
+    "ko": "반드시 너를 지켜줄게!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Prepare-se para a batalha!",
+    "en": "Prepare for battle!",
+    "zh": "准备战斗吧！",
+    "ja": "戦う準備をしろ！",
+    "ko": "전투를 준비해라!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Você ficou muito mais forte.",
+    "en": "You have become much stronger.",
+    "zh": "你变得强大了很多。",
+    "ja": "随分と強くなったな。",
+    "ko": "훨씬 더 강해졌구나."
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Não me subestime!",
+    "en": "Don't underestimate me!",
+    "zh": "别小看我！",
+    "ja": "俺をなめるなよ！",
+    "ko": "나를 얕보지 마!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Finalmente nos encontramos de novo.",
+    "en": "We finally meet again.",
+    "zh": "我们终于再次见面了。",
+    "ja": "やっとまた会えたな。",
+    "ko": "드디어 다시 만났군."
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Vou acabar com isso em um golpe!",
+    "en": "I'll end this in one strike!",
+    "zh": "我一招解决你！",
+    "ja": "一撃で決めてやる！",
+    "ko": "한 방에 끝내주지!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Técnica secreta proibida!",
+    "en": "Forbidden secret technique!",
+    "zh": "禁忌秘术！",
+    "ja": "禁じられた奥義！",
+    "ko": "금지된 비술!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "O portal da masmorra abriu!",
+    "en": "The dungeon gate has opened!",
+    "zh": "地下城传送门打开了！",
+    "ja": "ダンジョンのゲートが開いた！",
+    "ko": "던전 게이트가 열렸어!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Caçador de Rank S",
+    "en": "S-Rank Hunter",
+    "zh": "S级猎人",
+    "ja": "S級ハンター",
+    "ko": "S급 헌터"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Monarca das Sombras",
+    "en": "Shadow Monarch",
+    "zh": "暗影君王",
+    "ja": "影の君主",
+    "ko": "그림자 군주"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Rei Demônio",
+    "en": "Demon King",
+    "zh": "魔王",
+    "ja": "魔王",
+    "ko": "마왕"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Cultivação imortal",
+    "en": "Immortal cultivation",
+    "zh": "修仙",
+    "ja": "仙人修行",
+    "ko": "선인 수련"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Espada divina lendária",
+    "en": "Legendary divine sword",
+    "zh": "传说中的神剑",
+    "ja": "伝説の神剣",
+    "ko": "전설의 신검"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Você subiu de nível!",
+    "en": "You leveled up!",
+    "zh": "你升级了！",
+    "ja": "レベルアップした！",
+    "ko": "레벨 업 했습니다!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Não pode ser verdade!",
+    "en": "It can't be true!",
+    "zh": "这怎么可能！",
+    "ja": "そんなバカな！",
+    "ko": "말도 안 돼!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Recue imediatamente!",
+    "en": "Fall back immediately!",
+    "zh": "立刻撤退！",
+    "ja": "すぐに下がれ！",
+    "ko": "즉시 물러나!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Nossa luta só começou!",
+    "en": "Our fight has just begun!",
+    "zh": "我们的战斗才刚刚开始！",
+    "ja": "俺たちの戦いはこれからだ！",
+    "ko": "우리의 싸움은 이제 시작이야!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Mestre, me ensine essa técnica!",
+    "en": "Master, teach me this technique!",
+    "zh": "师父，请教我这招！",
+    "ja": "師匠、その技を教えてください！",
+    "ko": "스승님, 그 기술을 가르쳐 주세요!"
+  },
+  {
+    "category": "anime_manga",
+    "pt_br": "Maldição de grau especial",
+    "en": "Special grade curse",
+    "zh": "特级咒灵",
+    "ja": "特級呪霊",
+    "ko": "특급 주령"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "Mandou muito bem! (666)",
+    "en": "Awesome / Well played! (666)",
+    "zh": "666，太强了！",
+    "ja": "すごい！神プレイ！",
+    "ko": "대박! 진짜 잘한다!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "Morrendo de rir! (2333)",
+    "en": "Laughing so hard! (2333)",
+    "zh": "2333，笑死我了！",
+    "ja": "草、爆笑した！",
+    "ko": "ㅋㅋㅋ 빵 터졌어!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "Alerta de cena épica chegando!",
+    "en": "Epic scene alert ahead!",
+    "zh": "前方高能预警！",
+    "ja": "この先神回注意！",
+    "ko": "곧 레전드 장면 나옵니다!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "Criador do vídeo (UP)",
+    "en": "Video creator (UP)",
+    "zh": "UP主辛苦了！",
+    "ja": "うp主お疲れ様！",
+    "ko": "업로더님 수고하셨어요!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "Curte, dá moeda e favorita!",
+    "en": "Like, coin, and favorite!",
+    "zh": "一键三连支持一下！",
+    "ja": "高評価とチャンネル登録よろしく！",
+    "ko": "좋아요와 구독 부탁드려요!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "A animação está insana!",
+    "en": "The animation is insane!",
+    "zh": "经费在燃烧！作画爆炸！",
+    "ja": "作画が神すぎる！",
+    "ko": "작화가 미쳤네요!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "Qualidade 4K cristalina!",
+    "en": "Crystal clear 4K quality!",
+    "zh": "4K画质太清晰了！",
+    "ja": "4K画質が綺麗すぎる！",
+    "ko": "4K 화질 진짜 선명하네요!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "Sem spoilers nos comentários!",
+    "en": "No spoilers in the comments!",
+    "zh": "弹幕不要剧透！",
+    "ja": "ネタバレ禁止！",
+    "ko": "스포일러 금지!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "A música tema arrepiou!",
+    "en": "The theme song gave me chills!",
+    "zh": "BGM一响，鸡皮疙瘩起来了！",
+    "ja": "神BGMで鳥肌立った！",
+    "ko": "배경음악 소름 돋았어!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "Clássico que marcou época!",
+    "en": "Timeless classic!",
+    "zh": "爷青回！经典永不过时！",
+    "ja": "懐かしすぎる名作！",
+    "ko": "추억의 명작이네요!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "Olha a riqueza de detalhes!",
+    "en": "Look at the level of detail!",
+    "zh": "细节拉满了！",
+    "ja": "細部まで作り込まれてる！",
+    "ko": "디테일이 살아있어요!"
+  },
+  {
+    "category": "bilibili_danmaku",
+    "pt_br": "Bem-vindos de volta ao canal!",
+    "en": "Welcome back to the channel!",
+    "zh": "欢迎回到我的频道！",
+    "ja": "チャンネルへようこそ！",
+    "ko": "채널에 다시 오신 걸 환영해요!"
+  },
+  {
+    "category": "dorama_kpop",
+    "pt_br": "Nossa, incrível! (Daebak)",
+    "en": "Whoa, awesome! (Daebak)",
+    "zh": "大发！太牛了！",
+    "ja": "やばい！最高！",
+    "ko": "대박!"
+  },
+  {
+    "category": "dorama_kpop",
+    "pt_br": "Ai meu Deus! (Aigoo)",
+    "en": "Oh my goodness! (Aigoo)",
+    "zh": "哎呀妈呀！",
+    "ja": "ああもう！",
+    "ko": "아이고!"
+  },
+  {
+    "category": "dorama_kpop",
+    "pt_br": "Sério mesmo? (Jinjja?)",
+    "en": "Really? (Jinjja?)",
+    "zh": "真的假的？",
+    "ja": "マジで？",
+    "ko": "진짜?"
+  },
+  {
+    "category": "dorama_kpop",
+    "pt_br": "Você está bem? (Gwenchana?)",
+    "en": "Are you okay?",
+    "zh": "你没事吧？",
+    "ja": "大丈夫？",
+    "ko": "괜찮아?"
+  },
+  {
+    "category": "dorama_kpop",
+    "pt_br": "Força, você consegue! (Fighting!)",
+    "en": "You got this! (Fighting!)",
+    "zh": "加油！你能行！",
+    "ja": "ファイト！頑張って！",
+    "ko": "파이팅! 할 수 있어!"
+  },
+  {
+    "category": "dorama_kpop",
+    "pt_br": "Por favor, não chore.",
+    "en": "Please don't cry.",
+    "zh": "请不要哭了。",
+    "ja": "お願い、泣かないで。",
+    "ko": "제발 울지 마."
+  },
+  {
+    "category": "dorama_kpop",
+    "pt_br": "Coma bem e cuide da saúde.",
+    "en": "Eat well and take care.",
+    "zh": "好好吃饭，照顾好身体。",
+    "ja": "ちゃんと食べて元気でね。",
+    "ko": "밥 잘 챙겨 먹고 건강해."
+  },
+  {
+    "category": "dorama_kpop",
+    "pt_br": "Eu sempre vou confiar em você.",
+    "en": "I will always trust you.",
+    "zh": "我永远相信你。",
+    "ja": "ずっと君を信じているよ。",
+    "ko": "난 언제나 너를 믿어."
+  },
+  {
+    "category": "dorama_kpop",
+    "pt_br": "Esse episódio foi emocionante.",
+    "en": "This episode was so moving.",
+    "zh": "这一集太感人了。",
+    "ja": "この回は本当に感動した。",
+    "ko": "이번 화 정말 감동적이었어요."
+  },
+  {
+    "category": "dorama_kpop",
+    "pt_br": "Que reviravolta inesperada!",
+    "en": "What an unexpected plot twist!",
+    "zh": "太意想不到的反转了！",
+    "ja": "予想外のどんでん返しだ！",
+    "ko": "정말 예상치 못한 반전이네요!"
+  },
+  {
+    "category": "tech_youtube",
+    "pt_br": "Inteligência Artificial em tempo real",
+    "en": "Real-time Artificial Intelligence",
+    "zh": "实时人工智能",
+    "ja": "リアルタイム人工知能",
+    "ko": "실시간 인공지능"
+  },
+  {
+    "category": "tech_youtube",
+    "pt_br": "Hoje vamos testar este aparelho.",
+    "en": "Today we are testing this device.",
+    "zh": "今天我们来测评这款设备。",
+    "ja": "今日はこのデバイスをレビューします。",
+    "ko": "오늘은 이 기기를 리뷰해 볼게요."
+  },
+  {
+    "category": "tech_youtube",
+    "pt_br": "Vale a pena comprar?",
+    "en": "Is it worth buying?",
+    "zh": "值得买吗？",
+    "ja": "買う価値はある？",
+    "ko": "살 가치가 있을까요?"
+  },
+  {
+    "category": "tech_youtube",
+    "pt_br": "Desempenho máximo em jogos",
+    "en": "Maximum gaming performance",
+    "zh": "极致游戏性能",
+    "ja": "最高のゲーム性能",
+    "ko": "최고의 게임 성능"
+  },
+  {
+    "category": "tech_youtube",
+    "pt_br": "Taxa de quadros estável em 60 FPS",
+    "en": "Stable 60 FPS frame rate",
+    "zh": "稳定60帧",
+    "ja": "安定した60FPS",
+    "ko": "안정적인 60프레임"
+  },
+  {
+    "category": "tech_youtube",
+    "pt_br": "Consumo ultrabaixo de memória RAM",
+    "en": "Ultra-low RAM usage",
+    "zh": "超低内存占用",
+    "ja": "超低メモリ消費",
+    "ko": "초저메모리 사용량"
+  },
+  {
+    "category": "tech_youtube",
+    "pt_br": "Tutorial completo passo a passo",
+    "en": "Complete step-by-step tutorial",
+    "zh": "完整手把手教程",
+    "ja": "完全ステップバイステップ解説",
+    "ko": "완벽한 단계별 튜토리얼"
+  },
+  {
+    "category": "tech_youtube",
+    "pt_br": "O link está na descrição.",
+    "en": "The link is in the description.",
+    "zh": "链接在视频简介里。",
+    "ja": "リンクは概要欄にあります。",
+    "ko": "링크는 설명란에 있습니다."
+  },
+  {
+    "category": "tech_youtube",
+    "pt_br": "Inscreva-se e ative o sininho!",
+    "en": "Subscribe and hit the bell!",
+    "zh": "订阅并打开小铃铛！",
+    "ja": "チャンネル登録と通知オンよろしく！",
+    "ko": "구독과 알림 설정 부탁드려요!"
+  },
+  {
+    "category": "tech_youtube",
+    "pt_br": "Criptografia de ponta a ponta",
+    "en": "End-to-end encryption",
+    "zh": "端到端加密",
+    "ja": "エンドツーエンド暗号化",
+    "ko": "종단간 암호화"
+  },
+  {
+    "category": "games_esports",
+    "pt_br": "Vitória perfeita da equipe!",
+    "en": "Flawless team victory!",
+    "zh": "团队完美胜利！",
+    "ja": "チームの完全勝利だ！",
+    "ko": "완벽한 팀 승리입니다!"
+  },
+  {
+    "category": "games_esports",
+    "pt_br": "Que jogada absurda!",
+    "en": "What an insane play!",
+    "zh": "太离谱的操作了！",
+    "ja": "なんて神プレイだ！",
+    "ko": "정말 미친 플레이네요!"
+  },
+  {
+    "category": "games_esports",
+    "pt_br": "Cuidado com a emboscada!",
+    "en": "Watch out for the ambush!",
+    "zh": "小心埋伏！",
+    "ja": "待ち伏せに気をつけろ！",
+    "ko": "매복을 조심해!"
+  },
+  {
+    "category": "games_esports",
+    "pt_br": "Chefe final da fase!",
+    "en": "Final stage boss!",
+    "zh": "最终关卡BOSS！",
+    "ja": "ラスボス登場！",
+    "ko": "최종 보스 등장!"
+  },
+  {
+    "category": "iptv_cinema",
+    "pt_br": "Notícias de última hora!",
+    "en": "Breaking news!",
+    "zh": "突发新闻！",
+    "ja": "速報ニュース！",
+    "ko": "속보입니다!"
+  },
+  {
+    "category": "iptv_cinema",
+    "pt_br": "Transmissão ao vivo em alta definição",
+    "en": "High-definition live broadcast",
+    "zh": "高清现场直播",
+    "ja": "高画質生放送",
+    "ko": "고화질 생방송"
+  },
+  {
+    "category": "iptv_cinema",
+    "pt_br": "Voltamos já após os comerciais.",
+    "en": "We'll be right back after the break.",
+    "zh": "广告之后马上回来。",
+    "ja": "CMの後すぐ戻ります。",
+    "ko": "광고 후에 바로 돌아오겠습니다."
+  },
+  {
+    "category": "iptv_cinema",
+    "pt_br": "Gol! Que chute espetacular!",
+    "en": "Goal! What a spectacular shot!",
+    "zh": "球进了！精彩绝伦的射门！",
+    "ja": "ゴール！素晴らしいシュートだ！",
+    "ko": "골! 정말 환상적인 슛이네요!"
+  },
+  {
+    "category": "iptv_cinema",
+    "pt_br": "Fim de jogo, vitória confirmada!",
+    "en": "Full time, victory confirmed!",
+    "zh": "比赛结束，锁定胜局！",
+    "ja": "試合終了、勝利確定！",
+    "ko": "경기 종료, 승리가 확정되었습니다!"
+  },
+  {
+    "category": "iptv_cinema",
+    "pt_br": "Continua no próximo episódio...",
+    "en": "To be continued next episode...",
+    "zh": "下集待续……",
+    "ja": "次回へつづく……",
+    "ko": "다음 화에 계속..."
+  },
+  {
+    "category": "iptv_cinema",
+    "pt_br": "No episódio anterior...",
+    "en": "Previously on...",
+    "zh": "前情提要……",
+    "ja": "これまでのあらすじ……",
+    "ko": "지난 이야기..."
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "água",
+    "en": "water",
+    "zh": "水",
+    "ja": "水",
+    "ko": "물"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "fogo",
+    "en": "fire",
+    "zh": "火",
+    "ja": "火",
+    "ko": "불"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "vento",
+    "en": "wind",
+    "zh": "风",
+    "ja": "風",
+    "ko": "바람"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "terra",
+    "en": "earth",
+    "zh": "土",
+    "ja": "土",
+    "ko": "땅"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "trovão",
+    "en": "thunder",
+    "zh": "雷",
+    "ja": "雷",
+    "ko": "번개"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "luz",
+    "en": "light",
+    "zh": "光",
+    "ja": "光",
+    "ko": "빛"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "sombra",
+    "en": "shadow",
+    "zh": "暗影",
+    "ja": "影",
+    "ko": "그림자"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "tempo",
+    "en": "time",
+    "zh": "时间",
+    "ja": "時間",
+    "ko": "시간"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "espaço",
+    "en": "space",
+    "zh": "空间",
+    "ja": "空間",
+    "ko": "공간"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "coração",
+    "en": "heart",
+    "zh": "心脏",
+    "ja": "心",
+    "ko": "마음"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "esperança",
+    "en": "hope",
+    "zh": "希望",
+    "ja": "希望",
+    "ko": "희망"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "coragem",
+    "en": "courage",
+    "zh": "勇气",
+    "ja": "勇気",
+    "ko": "용기"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "amizade",
+    "en": "friendship",
+    "zh": "友谊",
+    "ja": "友情",
+    "ko": "우정"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "família",
+    "en": "family",
+    "zh": "家人",
+    "ja": "家族",
+    "ko": "가족"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "vitória",
+    "en": "victory",
+    "zh": "胜利",
+    "ja": "勝利",
+    "ko": "승리"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "derrota",
+    "en": "defeat",
+    "zh": "失败",
+    "ja": "敗北",
+    "ko": "패배"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "verdade",
+    "en": "truth",
+    "zh": "真相",
+    "ja": "真実",
+    "ko": "진실"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "segredo",
+    "en": "secret",
+    "zh": "秘密",
+    "ja": "秘密",
+    "ko": "비밀"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "destino",
+    "en": "destiny",
+    "zh": "命运",
+    "ja": "運命",
+    "ko": "운명"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "liberdade",
+    "en": "freedom",
+    "zh": "自由",
+    "ja": "自由",
+    "ko": "자유"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "justiça",
+    "en": "justice",
+    "zh": "正义",
+    "ja": "正義",
+    "ko": "정의"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "energia",
+    "en": "energy",
+    "zh": "能量",
+    "ja": "エネルギー",
+    "ko": "에너지"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "velocidade",
+    "en": "speed",
+    "zh": "速度",
+    "ja": "スピード",
+    "ko": "속도"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "segurança",
+    "en": "security",
+    "zh": "安全",
+    "ja": "セキュリティ",
+    "ko": "보안"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "futuro",
+    "en": "future",
+    "zh": "未来",
+    "ja": "未来",
+    "ko": "미래"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "passado",
+    "en": "past",
+    "zh": "过去",
+    "ja": "過去",
+    "ko": "과거"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "presente",
+    "en": "present",
+    "zh": "现在",
+    "ja": "現在",
+    "ko": "현재"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "cidade",
+    "en": "city",
+    "zh": "城市",
+    "ja": "都市",
+    "ko": "도시"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "mundo",
+    "en": "world",
+    "zh": "世界",
+    "ja": "世界",
+    "ko": "세계"
+  },
+  {
+    "category": "vocabulario",
+    "pt_br": "universo",
+    "en": "universe",
+    "zh": "宇宙",
+    "ja": "宇宙",
+    "ko": "우주"
+  }
+]

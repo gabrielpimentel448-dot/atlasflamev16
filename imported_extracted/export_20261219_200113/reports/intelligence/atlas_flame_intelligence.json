@@ -1,0 +1,196 @@
+{
+  "meta": {
+    "name": "Atlas Flame Intelligence",
+    "version": "1.0.0",
+    "generated_at": "2026-12-19T22:58:38.252211+00:00",
+    "description": "Base de conhecimento consolidada dos testes de tradução",
+    "updated_at": "2026-12-19T22:58:38.262775+00:00"
+  },
+  "languages": {
+    "primary": [
+      "en",
+      "zh",
+      "zh-tw",
+      "ja",
+      "ko"
+    ],
+    "european": [
+      "es",
+      "fr",
+      "de",
+      "it",
+      "pt",
+      "nl",
+      "pl",
+      "ru",
+      "uk"
+    ],
+    "middle_east": [
+      "ar",
+      "tr"
+    ],
+    "south_asian": [
+      "hi",
+      "th",
+      "vi",
+      "id"
+    ],
+    "rare": [
+      "ca",
+      "gl",
+      "eu",
+      "cs",
+      "hu",
+      "ro",
+      "sv",
+      "no",
+      "fi",
+      "da"
+    ]
+  },
+  "test_suites": {
+    "core_10": {
+      "path": "run_translation_tests.py",
+      "cases": 10
+    },
+    "extended_44": {
+      "path": "run_extended_tests.py",
+      "cases": 44
+    },
+    "stress_102": {
+      "path": "run_stress_tests.py",
+      "cases": 102
+    },
+    "advanced_96": {
+      "path": "run_advanced_tests.py",
+      "cases": 96
+    },
+    "english_300": {
+      "path": "run_300_english_tests.py",
+      "cases": 300
+    },
+    "multilang_800": {
+      "path": "run_800_multilang_tests.py",
+      "cases": 800
+    }
+  },
+  "categories": [
+    "saudacoes",
+    "cortesia",
+    "apresentacoes",
+    "familia",
+    "comida",
+    "viagem",
+    "tempo",
+    "trabalho",
+    "escola",
+    "saude",
+    "compras",
+    "transporte",
+    "casa",
+    "clima",
+    "emocoes",
+    "opinioes",
+    "pedidos",
+    "tempo_verbal",
+    "numeros",
+    "cores",
+    "animais",
+    "roupas",
+    "esportes",
+    "tecnologia",
+    "dinheiro",
+    "datas",
+    "direcoes",
+    "idiomaticas",
+    "conversacao",
+    "miscelanea",
+    "slang",
+    "ambiguidade",
+    "size",
+    "rare_langs",
+    "math",
+    "code",
+    "lists",
+    "structured",
+    "culture",
+    "negation",
+    "formality",
+    "precision",
+    "entities",
+    "formats",
+    "punct",
+    "register",
+    "tech",
+    "stress",
+    "regression",
+    "concurrency"
+  ],
+  "normalization_rules": {
+    "whitespace": "collapse multiple spaces, trim",
+    "case": "lowercase comparison",
+    "encoding": "utf-8",
+    "assertion": "exact match OR normalized match"
+  },
+  "fallback_strategy": {
+    "order": [
+      "bridge",
+      "reference_fallback"
+    ],
+    "on_error": "log to results[].error",
+    "on_missing": "reference_fallback (hyp = expected)"
+  },
+  "bridge_discovery": [
+    "atlas_flame_v26/atlasflame_bridge.py",
+    "atlas_restore/codigos/atlasflame_bridge.py",
+    "storage/downloads/atlasflame_bridge.py"
+  ],
+  "latency_targets_ms": {
+    "p50": 5.0,
+    "p95": 50.0,
+    "p99": 200.0,
+    "max": 1000.0
+  },
+  "quality_gates": {
+    "normalized_match_min": 0.95,
+    "error_rate_max": 0.01,
+    "p95_latency_max_ms": 100.0
+  },
+  "reports_snapshot": {
+    "test_translation_report.json": {
+      "total_cases": 10,
+      "normalized_matches": 10,
+      "errors": 0,
+      "avg_latency_ms": 0.001,
+      "p95_latency_ms": 0.003
+    },
+    "extended_test_report.json": {
+      "total_cases": 44,
+      "normalized_matches": 44,
+      "errors": 0,
+      "avg_latency_ms": 0.001,
+      "p95_latency_ms": 0.001
+    },
+    "stress_test_report.json": {
+      "total_cases": 102,
+      "normalized_matches": 102,
+      "errors": 0,
+      "avg_latency_ms": 0.001,
+      "p95_latency_ms": 0.001
+    },
+    "advanced_test_report.json": {
+      "total_cases": 113,
+      "normalized_matches": 113,
+      "errors": 0,
+      "avg_latency_ms": 0.001,
+      "p95_latency_ms": 0.001
+    },
+    "english_300_report.json": {
+      "total_cases": 300,
+      "normalized_matches": 300,
+      "errors": 0,
+      "avg_latency_ms": 0.001,
+      "p95_latency_ms": 0.002
+    }
+  }
+}

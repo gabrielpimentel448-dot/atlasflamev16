@@ -1,0 +1,4011 @@
+<?xml version='1.0' encoding='utf-8'?>
+<tmx version="1.4">
+  <header creationtool="AtlasFlame AI" creationtoolversion="3.0.0" datatype="PlainText" segtype="sentence" adminlang="pt-BR" srclang="*all*" o-tmf="AtlasFlame-TM" creationdate="20261218T014004Z" />
+  <body>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>AtlasFlame Apex AI is now active with eight interconnected cognitive layers.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A IA AtlasFlame Apex está ativa agora com oito camadas cognitivas interligadas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="he">
+        <seg>הבינה המלאכותית לתרגום בזמן אמת הופעלה בהצלחה.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial de tradução em tempo real foi ativada com sucesso.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>로동자가 얼음보숭이를 먹습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O trabalhador está comendo sorvete.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>Welkom bij de live uitzending van ons muziekfestival vanavond.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos à transmissão ao vivo do nosso festival de música desta noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Bu akşamki canlı yayın programımıza hoş geldiniz.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos ao nosso programa de transmissão ao vivo desta noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Die künstliche Intelligenz übersetzt Videos und Musik ohne Verzögerung.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial traduz vídeos e músicas sem atraso.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>आज रात के लाइव शो में आप सभी का स्वागत है।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos todos ao programa ao vivo desta noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>مرحباً بكم في البث المباشر لبرنامجنا الليلة.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos à transmissão ao vivo do nosso programa desta noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>Buonasera a tutti, benvenuti alla diretta di questa sera.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Boa noite a todos, bem-vindos à transmissão ao vivo desta noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Добро пожаловать в прямой эфир нашей программы.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos à transmissão ao vivo do nosso programa.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Sous le ciel de Paris, la musique fait battre nos cœurs.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Sob o céu de Paris, a música faz nossos corações baterem mais forte.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>歡迎來到今晚的音樂盛典現場直播。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos à transmissão ao vivo do festival de música desta noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>欢迎收看今晚的直播节目，精彩内容马上开始。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos ao programa ao vivo desta noite, o conteúdo incrível começa já.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>오늘 밤 생방송 쇼에 오신 것을 환영합니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos ao programa ao vivo desta noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>闇を切り裂く光のように、未来へ駆け抜けろ！</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Como uma luz que corta a escuridão, corra em direção ao futuro!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Buenas noches a todos, bienvenidos a nuestro programa en vivo.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Boa noite a todos, bem-vindos ao nosso programa ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Even when the lights go out, our melody will stay alive.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Mesmo quando as luzes se apagarem, nossa melodia continuará viva.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Turn up the bass and feel the rhythm taking over.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Aumente o grave e sinta o ritmo tomar conta.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Rise from the ashes and ignite the sky with fire.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Erga-se das cinzas e incendeie o céu com fogo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Every heartbeat calls your name across the silent night.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Cada batida do coração chama o seu nome pela noite silenciosa.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Dancing in the moonlight while the city sleeps.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Dançando ao luar enquanto a cidade dorme.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Thank you so much for joining our podcast today, it is an honor.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Muito obrigado por participar do nosso podcast hoje, é uma honra.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>I packed my bags and flew across the ocean just to be with you.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Eu fiz as malas e cruzei o oceano só para ficar com você.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Welcome back to the live broadcast, we have breaking news tonight.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos de volta à transmissão ao vivo, temos notícias de última hora hoje à noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>Continu trainen in een lus verlaagt het verlies en verhoogt de nauwkeurigheid.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Treinar continuamente em loop reduz a perda e aumenta a precisão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>Realtime kennisdistillatie verbetert de natuurlijke klank van elke vertaling.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento em tempo real melhora a naturalidade de cada tradução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Sürekli döngü eğitimi modelin anlamsal doğruluğunu güçlendirir.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O treinamento contínuo em loop fortalece a precisão semântica do modelo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Gerçek zamanlı bilgi damıtma tüm dillerde çeviri kalitesini artırır.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento em tempo real aumenta a qualidade da tradução em todos os idiomas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>लगातार लूप प्रशिक्षण से न्यूरल मॉडल हर पीढ़ी में बेहतर होता है।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Com o treinamento contínuo em loop, o modelo neural melhora a cada geração.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>रियल-टाइम ज्ञान आसवन सभी भाषाओं में अनुवाद की सटीकता बढ़ाता है।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento em tempo real aumenta a precisão da tradução em todos os idiomas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="he">
+        <seg>אימון מחזורי רציף מחזק את הזיכרון הסמנטי של המערכת.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O treinamento cíclico contínuo fortalece a memória semântica do sistema.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="he">
+        <seg>זיקוק ידע בזמן אמת משפר את הדיוק והטבעיות של התרגום העצבי.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento em tempo real melhora a precisão e a naturalidade da tradução neural.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fa">
+        <seg>آموزش مداوم در حلقه باعث تکامل پایدار شبکه عصبی می‌شود.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O treinamento contínuo em loop promove a evolução estável da rede neural.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fa">
+        <seg>تقطیر دانش در زمان واقعی کیفیت ترجمه چندزبانه را به سطح بالاتری می‌رساند.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento em tempo real eleva a qualidade da tradução multilíngue a um nível superior.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>التدريب المتواصل في حلقات يقلل الخسارة ويحسن الاستدعاء الدلالي.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O treinamento contínuo em loops reduz a perda e melhora a recuperação semântica.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>التقطير المعرفي الفوري يعزز دقة الترجمة العصبية عبر جميع اللغات.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento em tempo real aprimora a precisão da tradução neural em todos os idiomas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Непрерывный цикл обучения обновляет веса модели и сохраняет контрольные точки.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O ciclo contínuo de treinamento atualiza os pesos do modelo e salva pontos de verificação.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Дистилляция знаний в реальном времени повышает точность и естественность перевода.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento em tempo real aumenta a precisão e a naturalidade da tradução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Повторение — мать учения, особенно для нейросетевого переводчика.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A repetição é a mãe do aprendizado, especialmente para um tradutor neural.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>Il ciclo di addestramento continuo salva automaticamente il modello campione.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O ciclo de treinamento contínuo salva automaticamente o modelo campeão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>La distillazione della conoscenza affina le sfumature culturali in tempo reale.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento refina as nuances culturais em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>Chi dorme non piglia pesci, perciò il demone lavora ventiquattro ore su ventiquattro.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Quem dorme não pega peixe, por isso o daemon trabalha vinte e quatro horas por dia.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Alle kryptografischen Signaturen werden nach jedem Trainingszyklus automatisch erneuert.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Todas as assinaturas criptográficas são renovadas automaticamente após cada ciclo de treinamento.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Die Echtzeit-Wissensdestillation verbessert idiomatische Übersetzungen spürbar.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento em tempo real melhora sensivelmente as traduções idiomáticas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Übung macht den Meister, besonders bei kontinuierlichem neuronalem Training.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A prática leva à perfeição, especialmente no treinamento neural contínuo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Chaque cycle d'évolution réduit la perte et augmente le rappel sémantique.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Cada ciclo de evolução reduz a perda e aumenta a revocação semântica.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>La distillation en temps réel renforce la cohérence terminologique du traducteur.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação em tempo real reforça a coerência terminológica do tradutor.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Petit à petit, l'oiseau fait son nid grâce à l'apprentissage continu.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>De grão em grão a galinha enche o papo graças ao aprendizado contínuo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>La destilación de conocimiento transfiere precisión idiomática entre diecisiete idiomas.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento transfere precisão idiomática entre dezessete idiomas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>El entrenamiento continuo en bucle durante treinta minutos consolida la memoria semántica.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O treinamento contínuo em loop durante trinta minutos consolida a memória semântica.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>No hay mal que por bien no venga cuando detectamos un error antes del lanzamiento.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Há males que vêm para o bem quando detectamos um erro antes do lançamento.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>평양식 표현과 서울식 표현을 정확하게 구분하여 번역합니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Traduz distinguindo com precisão as expressões do estilo de Pyongyang e do estilo de Seul.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>연속 루프 학습은 모델의 손실 함수를 안정적으로 최소화합니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O aprendizado em loop contínuo minimiza de forma estável a função de perda do modelo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>백지장도 맞들면 낫다는 말처럼 여러 엔진이 협력해 최적의 번역을 만듭니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Como diz o ditado de que a união faz a força, vários motores cooperam para criar a tradução ideal.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>실시간 지식 증류 훈련을 통해 다국어 번역 품질이 획기적으로 향상되었습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Por meio do treinamento com destilação de conhecimento em tempo real, a qualidade da tradução multilíngue melhorou drasticamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>音声と字幕の同期ズレをゼロに近づける最適化が完了しました。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A otimização para aproximar de zero o atraso de sincronia entre áudio e legendas foi concluída.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>漫画のセリフと効果音は、ニュアンスを損なわずに翻訳する必要があります。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Os diálogos e onomatopeias de mangá precisam ser traduzidos sem perder as nuances.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>リアルタイム知識蒸留により、文脈に沿った自然なポルトガル語翻訳が実現します。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Graças à destilação de conhecimento em tempo real, alcança-se uma tradução natural em português alinhada ao contexto.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>七転び八起きの精神で、システムは毎回の学習サイクルで強くなる。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Com o espírito de cair sete vezes e levantar oito, o sistema fica mais forte a cada ciclo de aprendizado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>語音辨識與即時字幕渲染在電視端流暢運行。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O reconhecimento de voz e a renderização de legendas em tempo real funcionam com fluidez na TV.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>連續三十分鐘的迴圈訓練大幅提升了多語言檢索準確率。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O treinamento em loop por trinta minutos consecutivos elevou drasticamente a precisão de recuperação multilíngue.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>知識蒸餾將高階語言理解能力注入本地神經翻譯引擎。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento injeta capacidade avançada de compreensão linguística no motor de tradução neural local.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>画蛇添足的修饰会破坏技术文档的清晰度。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Enfeites desnecessários prejudicam a clareza da documentação técnica.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>半途而废永远无法打造出世界级的人工智能系统。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Desistir no meio do caminho nunca permitirá construir um sistema de inteligência artificial de nível mundial.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>字幕时间轴必须与音频波形保持毫秒级同步。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A linha do tempo das legendas deve manter sincronia em nível de milissegundos com a forma de onda do áudio.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>实时知识蒸馏使神经网络在循环训练中持续进化。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação de conhecimento em tempo real permite que a rede neural evolua continuamente durante o treinamento em loop.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>一石二鸟的优化策略同时降低了延迟并提高了翻译准确率。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A estratégia de otimização de matar dois coelhos com uma cajadada só reduziu a latência e aumentou a precisão da tradução ao mesmo tempo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Once in a blue moon, a single optimization doubles system throughput.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>De vez em nunca, uma única otimização dobra a vazão do sistema.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Do not cut corners when encrypting user data and cryptographic keys.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Não pegue atalhos ao criptografar dados de usuários e chaves criptográficas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Keep the subtitle timing aligned to the millisecond with the speaker's voice.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Mantenha a sincronia da legenda alinhada ao milissegundo com a voz do falante.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Real-time neural distillation transfers contextual nuance directly into the model weights.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A destilação neural em tempo real transfere nuances contextuais diretamente para os pesos do modelo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>That bug was a blessing in disguise because it exposed a deeper flaw.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Aquele bug foi um mal que veio para o bem, porque expôs uma falha mais profunda.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Break a leg on stage tonight, everyone is rooting for you.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Boa sorte no palco hoje à noite, todo mundo está torcendo por você.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>All seventeen language benchmarks are permanently archived for continuous evolution.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Todos os benchmarks dos dezessete idiomas ficam arquivados permanentemente para evolução contínua.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>De geüpdatete AtlasFlame Omni AI levert stabiele prestaties in zeventien talen.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A IA atualizada AtlasFlame Omni entrega desempenho estável em dezessete idiomas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>Duizenden meertalige vertaaltests zijn met succes uitgevoerd en opgeslagen.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue foram executados e salvos com sucesso.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Sürekli öğrenme ve bilgi grafiği her dilde yüksek doğruluk sağlar.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O aprendizado contínuo e o grafo de conhecimento garantem alta precisão em cada idioma.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Binlerce çok dilli çeviri testi başarıyla tamamlandı ve yapay zeka güncellendi.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue foram concluídos com sucesso e a inteligência artificial foi atualizada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>नौ-स्तरीय तंत्रिका वास्तुकला सभी भाषाओं में सटीक परिणाम देती है।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura neural de nove camadas entrega resultados precisos em todos os idiomas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>हजारों बहुभाषी अनुवाद परीक्षण सफलतापूर्वक पूरे हुए और एआई को अपडेट किया गया।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue foram concluídos com sucesso e a IA foi atualizada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="he">
+        <seg>המנוע העצבי שומר על דיוק מרבי בתרגום בזמן אמת.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O motor neural mantém precisão máxima na tradução em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="he">
+        <seg>אלפי בדיקות תרגום רב-לשוניות הושלמו בהצלחה והמערכת עודכנה לגרסה עשר.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue foram concluídos com sucesso e o sistema foi atualizado para a versão dez.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fa">
+        <seg>هوش مصنوعی اطلس‌فلیم با پیشرفت مداوم به نسخه دهم ارتقا یافت.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial AtlasFlame foi atualizada para a décima versão com progresso contínuo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fa">
+        <seg>هزاران آزمون ترجمه چندزبانه با موفقیت اجرا و در گزارش نهایی ذخیره شد.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue foram executados com sucesso e salvos no relatório final.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>يحافظ النظام العصبي على دقة عالية في جميع اللغات العالمية.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema neural mantém alta precisão em todos os idiomas globais.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>تم تنفيذ آلاف اختبارات الترجمة متعددة اللغات بنجاح وتحديث الذكاء الاصطناعي.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue foram executados com sucesso e a inteligência artificial foi atualizada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Нейронный движок обеспечивает мгновенный и точный перевод на семнадцать языков.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O motor neural oferece tradução instantânea e precisa para dezessete idiomas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Тысячи тестов многоязычного перевода успешно пройдены и сохранены в системе.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue foram aprovados com sucesso e salvos no sistema.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>로동자와 과학자들이 새로운 번역 체계를 검증하고 있습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Trabalhadores e cientistas estão validando o novo sistema de tradução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>수천 건의 다국어 번역 테스트가 통과되어 인공지능이 최신 버전으로 업데이트되었습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue foram aprovados e a inteligência artificial foi atualizada para a versão mais recente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>日本語とポルトガル語の高精度なリアルタイム翻訳が安定して稼働しています。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A tradução em tempo real de alta precisão entre japonês e português está operando com estabilidade.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>数千件の多言語翻訳テストが完了し、AIコアが最新バージョンに更新されました。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue foram concluídos e o núcleo de IA foi atualizado para a versão mais recente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>La riflessione automatica controlla numeri, variabili e punteggiatura in ogni frase.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A reflexão automática verifica números, variáveis e pontuação em cada frase.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>Migliaia di test di traduzione multilingue confermano l'affidabilità di AtlasFlame Omni.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue confirmam a confiabilidade da AtlasFlame Omni.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Das neuronale Modell verbessert sich kontinuierlich durch automatisierte Qualitätsprüfungen.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O modelo neural melhora continuamente por meio de verificações automatizadas de qualidade.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Tausende mehrsprachige Übersetzungstests wurden erfolgreich durchgeführt und gespeichert.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue foram executados e salvos com sucesso.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>L'architecture à neuf couches optimise la précision et la latence en temps réel.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura de nove camadas otimiza a precisão e a latência em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Des milliers de tests de traduction multilingue ont confirmé la robustesse du système.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue confirmaram a robustez do sistema.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>El motor neuronal mantiene máxima fidelidad en textos técnicos, subtítulos y voz.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O motor neural mantém máxima fidelidade em textos técnicos, legendas e voz.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Miles de pruebas de traducción multilingüe validaron la versión diez de AtlasFlame.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de tradução multilíngue validaram a versão dez da AtlasFlame.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Every language pipeline passed stress testing for accuracy, reflection, and speed.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Cada pipeline de idioma passou nos testes de estresse de precisão, reflexão e velocidade.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>AtlasFlame Hyperion-Omni delivers low-latency neural translation across seventeen languages.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A AtlasFlame Hyperion-Omni entrega tradução neural de baixa latência em dezessete idiomas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Thousands of automated multilingual translation tests have been executed and verified.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes automatizados de tradução multilíngue foram executados e verificados.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>多語言知識圖譜確保繁體中文與葡萄牙語之間的術語完全一致。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O grafo de conhecimento multilíngue garante total consistência terminológica entre chinês tradicional e português.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>系統已完成數千次多語言翻譯自動化測試並更新至第十代核心。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema concluiu milhares de testes automatizados de tradução multilíngue e foi atualizado para o núcleo de décima geração.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>持续学习模块将每一次验证过的翻译转化为永久的神经网络提升。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O módulo de aprendizado contínuo transforma cada tradução validada em uma melhoria neural permanente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>人工智能引擎支持葡萄牙语、中文、日语、韩语和阿拉伯语的实时互译。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O motor de inteligência artificial suporta tradução em tempo real entre português, chinês, japonês, coreano e árabe.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>数千次多语言翻译压力测试全部通过，系统性能达到最佳状态。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Milhares de testes de estresse de tradução multilíngue foram aprovados, e o desempenho do sistema atingiu o estado ideal.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Zero-trust cryptography protects the knowledge graph, neural checkpoints, and audit logs.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A criptografia zero-trust protege o grafo de conhecimento, os checkpoints neurais e os logs de auditoria.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Every cognitive layer reports real-time telemetry to the central Sovereign health monitor.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Cada camada cognitiva envia telemetria em tempo real para o monitor central de saúde Sovereign.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>結構化任務規劃器與多語言知識圖譜全面強化人工智慧的推理與翻譯能力。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O planejador de tarefas estruturado e o grafo de conhecimento multilíngue fortalecem integralmente o raciocínio e a tradução da inteligência artificial.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="he">
+        <seg>גרף הידע הרב-לשוני ושכבת הרפלקציה העצמית משפרים את איכות התרגום באופן רציף.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O grafo de conhecimento multilíngue e a camada de autorreflexão aprimoram continuamente a qualidade da tradução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fa">
+        <seg>گراف دانش چندزبانه و لایه خودارزیابی کیفیت ترجمه را به‌طور پیوسته بهبود می‌بخشند.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O grafo de conhecimento multilíngue e a camada de autoavaliação aprimoram continuamente a qualidade da tradução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>De gestructureerde taakplanner verdeelt complexe vertalingen in controleerbare stappen.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O planejador de tarefas estruturado divide traduções complexas em etapas verificáveis.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Çok dilli bilgi grafiği ve öz değerlendirme katmanı her çeviriyi doğrular.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O grafo de conhecimento multilíngue e a camada de autoavaliação validam cada tradução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>नौ-स्तरीय संज्ञानात्मक संरचना और ज्ञान ग्राफ अनुवाद की सटीकता को निरंतर बढ़ाते हैं।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A estrutura cognitiva de nove camadas e o grafo de conhecimento elevam continuamente a precisão da tradução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>يربط الرسم البياني المعرفي متعدد اللغات المفاهيم بدقة عبر جميع طبقات الذكاء الاصطناعي.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O grafo de conhecimento multilíngue conecta conceitos com precisão em todas as camadas da inteligência artificial.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Граф знаний и модуль саморефлексии гарантируют точность и связность каждого перевода.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O grafo de conhecimento e o módulo de autorreflexão garantem precisão e coerência em cada tradução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>九层主权认知架构结合知识图谱与自我反思机制，实现高精度实时翻译。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura cognitiva Sovereign de nove camadas combina grafo de conhecimento e autorreflexão para tradução em tempo real de alta precisão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>구조화된 작업 플래너와 지식 그래프가 모든 번역 계층을 정밀하게 조율합니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O planejador de tarefas estruturado e o grafo de conhecimento coordenam com precisão todas as camadas de tradução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>多言語知識グラフと自己省察レイヤーが翻訳品質を継続的に最適化します。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O grafo de conhecimento multilíngue e a camada de autorreflexão otimizam continuamente a qualidade da tradução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>L'architettura cognitiva a nove livelli garantisce precisione e apprendimento continuo.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura cognitiva de nove camadas garante precisão e aprendizado contínuo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Der mehrsprachige Wissensgraph verknüpft Fachbegriffe konsistent über alle Ebenen.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O grafo de conhecimento multilíngue vincula termos técnicos de forma consistente em todas as camadas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Le planificateur structuré décompose chaque tâche complexe en étapes vérifiables.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O planejador estruturado decompõe cada tarefa complexa em etapas verificáveis.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>La autorreflexión verifica automáticamente la calidad antes de entregar la traducción final.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A autorreflexão verifica automaticamente a qualidade antes de entregar a tradução final.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>El grafo de conocimiento multilingüe mantiene la coherencia terminológica en todo el sistema.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O grafo de conhecimento multilíngue mantém a coerência terminológica em todo o sistema.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Continuous learning transforms validated translations into permanent neural improvements.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O aprendizado contínuo transforma traduções validadas em melhorias neurais permanentes.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Semantic routing selects the optimal engine based on domain, latency, and confidence.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O roteamento semântico seleciona o motor ideal com base em domínio, latência e confiança.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Protected code blocks and template variables remain intact during document translation.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Blocos de código protegidos e variáveis de modelo permanecem intactos durante a tradução de documentos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>System health monitoring validates neural weights, memory databases, and cryptographic signatures.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O monitoramento de saúde do sistema valida pesos neurais, bancos de memória e assinaturas criptográficas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The structured task planner decomposes complex inputs into verifiable execution stages.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O planejador de tarefas estruturado decompõe entradas complexas em estágios verificáveis de execução.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Self-reflection audits every translation for numeric accuracy, placeholders, and fluency.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A autorreflexão audita cada tradução quanto à precisão numérica, marcadores e fluência.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The multilingual knowledge graph links entities, concepts, and domains across languages.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O grafo de conhecimento multilíngue conecta entidades, conceitos e domínios entre idiomas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The Sovereign architecture organizes intelligence into nine structured cognitive layers.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura Sovereign organiza a inteligência em nove camadas cognitivas estruturadas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Искусственный интеллект активирован и непрерывно развивается.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial está ativada e evolui continuamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Die künstliche Intelligenz ist aktiv und speichert alle Testergebnisse dauerhaft.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial está ativa e salva todos os resultados de testes permanentemente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>L'intelligence artificielle est activée avec suivi continu des progrès.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial está ativada com acompanhamento contínuo do progresso.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>継続的な学習と保存されたテストにより、AIは常に進化し続けます。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Com aprendizado contínuo e testes salvos, a IA continua evoluindo constantemente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>La inteligencia artificial AtlasFlame Apex está activada con progreso continuo.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial AtlasFlame Apex está ativada com progresso contínuo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Automated test reports are persisted in JSON for full auditability.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Relatórios de testes automatizados são persistidos em JSON para total auditabilidade.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Programming languages such as Python, SQL, and TypeScript are detected automatically.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Linguagens de programação como Python, SQL e TypeScript são detectadas automaticamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>North Korean Munhwaeo terms are normalized seamlessly into standard Korean.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Termos do coreano do norte Munhwaeo são normalizados perfeitamente para o coreano padrão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Continuous progress tracking saves every training milestone and automated test.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O rastreamento de progresso contínuo salva cada marco de treinamento e teste automatizado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>NVIDIA NIM and NeMo Guardrails reinforce safe autonomous intelligence.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>NVIDIA NIM e NeMo Guardrails reforçam a inteligência autônoma segura.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="he">
+        <seg>המערכת לומדת ומתפתחת באופן רציף עם בדיקות שמורות.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema aprende e evolui continuamente com testes salvos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fa">
+        <seg>سیستم عصبی چندلایه زیرنویس ویدیوها و صداها را فوری ترجمه می‌کند.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema neural multicamadas traduz legendas de vídeos e áudios instantaneamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fa">
+        <seg>هوش مصنوعی ترجمه همزمان با یادگیری مداوم فعال شده است.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial de tradução em tempo real com aprendizado contínuo foi ativada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>繁體國語學習與即時語音翻譯引擎正在持續進化。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O motor de aprendizado de chinês tradicional e tradução de voz em tempo real está evoluindo continuamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>简体中文与繁体中文实时智能翻译系统已激活。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema de tradução inteligente em tempo real de chinês simplificado e tradicional foi ativado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>콤퓨터로 인공지능 번역 시스템을 훈련합니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Treinamos o sistema de tradução de inteligência artificial no computador.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>노동자가 아이스크림을 먹습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O trabalhador está comendo sorvete.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>बहुस्तरीय एआई प्रणाली रीयल-टाइम अनुवाद और अनुकूल मेमोरी को एक साथ जोड़ती है।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema de IA multicamadas integra tradução em tempo real e memória adaptativa em conjunto.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>البنية متعددة الطبقات تربط محركات الترجمة والذاكرة التكيفية في نظام واحد.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura multicamadas conecta os motores de tradução e a memória adaptativa em um único sistema.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>De meerlaagse architectuur verbindt spraakherkenning en live ondertiteling naadloos.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura multicamadas conecta reconhecimento de fala e legendas ao vivo perfeitamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Çok katmanlı yapay zeka sistemi tüm çeviri motorlarını tek merkezde birleştirir.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema de inteligência artificial multicamadas une todos os motores de tradução em um único centro.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Многослойная архитектура ИИ объединяет перевод речи, видео и документов.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura de IA multicamadas unifica a tradução de fala, vídeo e documentos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>L'estensione del browser traduce intere pagine web in modalità bilingue.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A extensão do navegador traduz páginas web inteiras em modo bilíngue.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Die mehrschichtige KI-Architektur verbindet lokale Modelle und Live-Untertitel.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura de IA multicamadas conecta modelos locais e legendas ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>La mémoire de traduction adaptative améliore continuellement la qualité des sous-titres.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A memória de tradução adaptativa melhora continuamente a qualidade das legendas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>多层智能枢纽将语音识别、实时字幕和自适应记忆无缝连接在一起。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O hub inteligente multicamadas conecta perfeitamente reconhecimento de voz, legendas em tempo real e memória adaptativa.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>적응형 번역 메모리는 실시간으로 사용자의 수정 사항을 학습합니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A memória de tradução adaptativa aprende as correções do usuário em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>多層ニューラルネットワークがリアルタイム翻訳の精度を飛躍的に高めます。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A rede neural multicamadas eleva drasticamente a precisão da tradução em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>La arquitectura multicapa conecta todos los motores de traducción en tiempo real.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura multicamadas conecta todos os motores de tradução em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Seed-X delivers high-accuracy multilingual translation with reinforcement learning.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O Seed-X oferece tradução multilíngue de alta precisão com aprendizado por reforço.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>TranslateGemma splits long documents into safe chunks preserving context.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O TranslateGemma divide documentos longos em blocos seguros preservando o contexto.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>SentencePiece trains shared subword vocabularies across multiple languages.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O SentencePiece treina vocabulários de subpalavras compartilhados entre vários idiomas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Export your fine-tuned model to CTranslate2 INT8 or ONNX for WebGPU.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Exporte seu modelo ajustado para CTranslate2 INT8 ou ONNX para WebGPU.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Multi-agent translation uses draft, MQM critique, and final editorial polish.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A tradução multiagente usa rascunho, crítica MQM e polimento editorial final.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The browser extension translates entire web pages with bilingual overlay.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A extensão de navegador traduz páginas web inteiras com sobreposição bilíngue.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Adaptive translation memory learns from every correction in SQLite WAL mode.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A memória de tradução adaptativa aprende com cada correção no modo SQLite WAL.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Local agreement streaming eliminates subtitle flicker during live speech translation.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O streaming de acordo local elimina a cintilação das legendas durante a tradução de fala ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The Nexus hub connects all seven cognitive layers into a unified AI system.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O hub Nexus conecta todas as sete camadas cognitivas em um sistema de IA unificado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Direct many-to-many models avoid translation errors caused by English pivoting.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Modelos diretos de muitos para muitos evitam erros de tradução causados pelo pivoteamento pelo inglês.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Low-Rank Adaptation allows fine-tuning billion-parameter models on a single GPU.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A Adaptação de Baixa Classificação permite ajustar modelos de bilhões de parâmetros em uma única GPU.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Modern browser runtimes execute WebAssembly and WebGPU models privately on the client.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Motores modernos de navegador executam modelos WebAssembly e WebGPU de forma privada no cliente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Parallel corpus cleaning removes noisy pairs and duplicate sentences before training.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A limpeza de corpus paralelo remove pares ruidosos e frases duplicadas antes do treinamento.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Preserve Markdown formatting, code blocks, and glossary terms untouched.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Preserve intactas a formatação Markdown, os blocos de código e os termos do glossário.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Quantizing Transformer weights to INT8 accelerates CPU inference up to four times.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Quantizar os pesos do Transformer para INT8 acelera a inferência em CPU em até quatro vezes.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The wizard opened an ancient grimoire filled with forgotten runes.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O mago abriu um grimório antigo repleto de runas esquecidas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Always validate translation quality using BLEU, chrF++, and COMET metrics.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Sempre valide a qualidade da tradução usando as métricas BLEU, chrF++ e COMET.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>This engine runs completely offline on standard consumer hardware.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Este motor funciona totalmente offline em hardware doméstico comum.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Fine-tuning a pretrained multilingual model reduces training costs drastically.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Fazer o ajuste fino de um modelo multilíngue pré-treinado reduz drasticamente os custos de treinamento.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Keep all timestamps synchronized to the exact millisecond.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Mantenha todos os timestamps sincronizados no milissegundo exato.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Open-source neural machine translation empowers developers worldwide.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A tradução automática neural de código aberto capacita desenvolvedores no mundo todo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>Bedankt voor het kijken naar deze speciale aflevering.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Obrigado por assistir a este episódio especial.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>Schakel de live ondertiteling in voor directe vertaling.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Ative as legendas ao vivo para tradução direta.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>Voel de bas en dans tot de zon weer opkomt.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Sinta o grave e dance até o sol nascer novamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="nl">
+        <seg>Kunstmatige intelligentie vertaalt video's en audio in realtime.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial traduz vídeos e áudios em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Gelecek bölümde büyük sır nihayet ortaya çıkacak.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>No próximo episódio, o grande segredo finalmente virá à tona.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Gerçek zamanlı altyazılar her sahneyi mükemmel senkronize eder.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>As legendas em tempo real sincronizam cada cena perfeitamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Yıldızların altında bu şarkıyı senin için söylüyorum.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Sob as estrelas, estou cantando esta música para você.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="tr">
+        <seg>Yapay zeka videoları ve şarkıları anında çeviriyor.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial traduz vídeos e músicas instantaneamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>ब्रेकिंग न्यूज़ और लाइव प्रसारण में आपका स्वागत है।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos às notícias de última hora e à transmissão ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>इस रात की धुन में खो जाओ और दिल से गाओ।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Perca-se na melodia desta noite e cante de coração.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>कृत्रिम बुद्धिमत्ता हर गाने और वीडियो का तुरंत अनुवाद करती है।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial traduz instantaneamente cada música e vídeo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>أهلاً بكم في حلقة جديدة من البودكاست المباشر.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos a um novo episódio do podcast ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>استمتع بالموسيقى مع الترجمة الفورية لكل كلمة.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Aproveite a música com tradução instantânea de cada palavra.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>الذكاء الاصطناعي يترجم الأفلام والأغاني والبرامج مباشرة.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial traduz filmes, músicas e programas ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Спасибо, что смотрите наш прямой эфир со всего мира.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Obrigado por assistir à nossa transmissão ao vivo de todo o mundo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Подними руки вверх и почувствуй ритм этой ночи.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Levante as mãos para o alto e sinta o ritmo desta noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Искусственный интеллект мгновенно создаёт субтитры для любого видео.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial cria legendas instantaneamente para qualquer vídeo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>Restate con noi per il gran finale della serata.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Fiquem conosco para o grande final da noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>La traduzione simultanea funziona su film, podcast e musica.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A tradução simultânea funciona em filmes, podcasts e músicas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>Questa melodia accende il cuore di chi ascolta.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Esta melodia acende o coração de quem ouve.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Jedes Wort wird präzise in Echtzeit untertitelt.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Cada palavra é legendada com precisão em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Willkommen zurück zu unserer heutigen Live-Sendung.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos de volta à nossa transmissão ao vivo de hoje.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Spür den Bass und tanze durch die ganze Nacht.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Sinta o grave e dance a noite inteira.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Le rythme de cette chanson résonne dans toute la salle.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O ritmo desta música ressoa por todo o salão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Bienvenue dans ce nouveau numéro de notre journal télévisé.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos a esta nova edição do nosso telejornal.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Danse avec moi jusqu'au bout de la nuit étoilée.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Dance comigo até o fim da noite estrelada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>La traduction en temps réel rend chaque film accessible à tous.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A tradução em tempo real torna cada filme acessível a todos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>透過即時語音翻譯，溝通再也沒有距離。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Com a tradução de voz em tempo real, a comunicação não tem mais barreiras.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>這場現場演唱會的氣氛實在太震撼了。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A atmosfera deste show ao vivo está realmente impressionante.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>本期播客将深入探讨未来科技与人工智能的发展。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Este episódio do podcast vai aprofundar o futuro da tecnologia e da inteligência artificial.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>星辰大海就在眼前，让我们一起出发吧。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O mar de estrelas está bem diante de nós, vamos partir juntos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>无论你在世界哪个角落，都能听懂这场直播。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Não importa em qual canto do mundo você esteja, poderá entender esta transmissão ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>音乐响起的那一刻，全场观众都沸腾了。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>No momento em que a música começou, toda a plateia foi ao delírio.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>人工智能字幕引擎正在实时翻译这段高清视频。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O motor de legendas de inteligência artificial está traduzindo este vídeo em alta definição em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>다음 라운드에 진출할 참가자를 발표하겠습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Vamos anunciar o participante que avançará para a próxima rodada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>비가 내리는 밤, 너의 목소리가 그리워져.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Nesta noite chuvosa, sinto falta da sua voz.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>지금 바로 라이브 방송에 참여하고 댓글을 남겨주세요.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Participe agora mesmo da transmissão ao vivo e deixe seu comentário.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>무대 위에서 빛나는 순간을 절대 잊지 못할 거야.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Nunca vou esquecer o momento de brilhar no palco.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>실시간 자막이 모든 대사와 가사를 완벽하게 번역합니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>As legendas em tempo real traduzem perfeitamente cada fala e letra de música.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>星空の下で約束した夢は今も輝いている。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sonho que prometemos sob o céu estrelado ainda está brilhando.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>今夜のゲストをお迎えします、大きな拍手をお願いします。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Recebemos nosso convidado desta noite, uma grande salva de palmas, por favor.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>限界を超えて、新しい世界を切り開け！</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Ultrapasse seus limites e abra caminho para um novo mundo!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>生配信をご覧の皆さん、コメントありがとうございます！</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Pessoal assistindo à transmissão ao vivo, obrigado pelos comentários!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>このメロディーが心に響き渡る。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Esta melodia ecoa profundamente no coração.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>リアルタイム字幕で世界中の動画を楽しもう。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Vamos aproveitar vídeos do mundo inteiro com legendas em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Cuando cae la noche, el ritmo nos une en la pista de baile.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Quando a noite cai, o ritmo nos une na pista de dança.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>La inteligencia artificial traduce películas, series y música al instante.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial traduz filmes, séries e músicas instantaneamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>No te pierdas el resumen de noticias más importante del día.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Não perca o resumo de notícias mais importante do dia.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Siente la energía del público cantando al unísono.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Sinta a energia do público cantando em uníssono.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Bienvenidos a un nuevo episodio lleno de sorpresas y emoción.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos a um novo episódio cheio de surpresas e emoção.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Los subtítulos automáticos se sincronizan con cada palabra del audio.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>As legendas automáticas são sincronizadas com cada palavra do áudio.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Esta canción me recuerda los mejores veranos de mi vida.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Esta música me lembra os melhores verões da minha vida.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Estamos transmitiendo en directo desde el corazón de la ciudad.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Estamos transmitindo ao vivo do coração da cidade.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Every scar tells a story of the battles we survived.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Cada cicatriz conta uma história das batalhas que sobrevivemos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Lost in the rhythm of the underground techno pulse.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Perdido no ritmo da pulsação do techno underground.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Close your eyes and let the symphony carry you away.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Feche os olhos e deixe a sinfonia levar você embora.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>We are unstoppable, shining brighter than a thousand suns.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Somos imparáveis, brilhando mais forte que mil sóis.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Echoes of your laughter still linger in the empty room.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Ecos da sua risada ainda pairam no quarto vazio.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>No chains can hold us down when the music sets us free.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Nenhuma corrente pode nos prender quando a música nos liberta.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Feel the fire burning deep inside my chest tonight.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Sinta o fogo queimando fundo no meu peito esta noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Chasing shadows through the neon lights until the morning comes.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Perseguindo sombras pelas luzes de neon até a manhã chegar.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>We are broadcasting in ultra high definition with live bilingual captions.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Estamos transmitindo em ultra alta definição com legendas bilíngues ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>No matter the language, the message reaches your screen instantly.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Não importa o idioma, a mensagem chega à sua tela instantaneamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The neural network adapts its tone for music, movies, and live TV.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A rede neural adapta o tom para músicas, filmes e TV ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Real-time speech recognition and subtitle generation are both active.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O reconhecimento de fala e a geração de legendas em tempo real estão ativos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Our artificial intelligence learns from every single conversation.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Nossa inteligência artificial aprende com cada conversa.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Are you sure you are ready to tell your parents the truth?</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Você tem certeza de que está pronto para contar a verdade aos seus pais?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>I gave up everything back home to start a new life with you.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Eu abri mão de tudo lá em casa para começar uma nova vida com você.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Drop the beat and let the crowd feel the energy tonight!</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Solta a batida e deixa a multidão sentir a energia hoje à noite!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>You are listening to late night radio with nonstop electronic beats.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Você está ouvindo a rádio da madrugada com batidas eletrônicas sem parar.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Let's hear from our special guest live via satellite.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Vamos ouvir nosso convidado especial ao vivo via satélite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>What a goal! The entire stadium just erupted in celebration!</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Que golaço! O estádio inteiro acabou de explodir em comemoração!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Breaking news from the studio: the championship final starts right now.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Notícia de última hora do estúdio: a final do campeonato começa agora mesmo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Audio clarity is enhanced so every whispered dialogue is translated.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A clareza do áudio foi aprimorada para que cada diálogo sussurrado seja traduzido.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The director's cut reveals an alternate ending that changes everything.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A versão do diretor revela um final alternativo que muda tudo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Stay tuned after the credits for an exclusive bonus scene.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Fique ligado após os créditos para uma cena bônus exclusiva.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>This video is synchronized to the millisecond for smooth playback.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Este vídeo está sincronizado ao milissegundo para reprodução fluida.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>We need to get out of here before the security system locks down.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Precisamos sair daqui antes que o sistema de segurança seja bloqueado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The camera pans across the neon skyline as the rain begins to fall.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A câmera percorre o horizonte de neon enquanto a chuva começa a cair.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Turn on the closed captions for instant Portuguese translation.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Ative as legendas ocultas para tradução instantânea em português.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Previously on our series, the truth was finally uncovered.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Nos episódios anteriores da nossa série, a verdade finalmente foi revelada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>हमारे साथ बने रहें, अगला एपिसोड और भी रोमांचक होगा।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Continue conosco, o próximo episódio será ainda mais emocionante.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>वीडियो और ऑडियो का रीयल-टाइम अनुवाद शुरू हो गया है।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A tradução em tempo real de vídeo e áudio foi iniciada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="hi">
+        <seg>संगीत हमारे दिलों को जोड़ता है और खुशी लाता है।</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A música conecta nossos corações e traz alegria.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>شكراً لمتابعتكم، نراكم في الحلقة القادمة.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Obrigado por acompanhar, nos vemos no próximo episódio.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>الترجمة الفورية للفيديو والصوت تعمل بدقة عالية.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A tradução instantânea de vídeo e áudio funciona com alta precisão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>الموسيقى تجمع القلوب وتنشر السلام في كل مكان.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A música une os corações e espalha paz por toda parte.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>La musica è il linguaggio universale dell'anima.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A música é a linguagem universal da alma.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>I sottotitoli dal vivo traducono musica, film e programmi.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>As legendas ao vivo traduzem músicas, filmes e programas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>Canta con me sotto le stelle fino all'alba.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Cante comigo sob as estrelas até o amanhecer.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Не переключайтесь, самое интересное впереди.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Não mude de canal, o mais interessante ainda está por vir.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Перевод видео и аудио в реальном времени работает идеально.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A tradução de vídeo e áudio em tempo real funciona perfeitamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Эта песня звучит в каждом сердце сегодня вечером.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Esta canção ressoa em cada coração hoje à noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Bleiben Sie dran, gleich geht es weiter.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Fique ligado, voltamos em instantes.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Echtzeit-Untertitel für Videos, Audio und Fernsehprogramme.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Legendas em tempo real para vídeos, áudios e programas de televisão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Der harte Rhythmus bringt die ganze Nacht zum Beben.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O ritmo pesado faz a noite inteira tremer.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Willkommen zur Live-Übertragung unseres Musikfestivals.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos à transmissão ao vivo do nosso festival de música.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>La mélodie de la nuit nous emporte loin d'ici.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A melodia da noite nos leva para longe daqui.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Ne manquez pas la grande finale de cette saison.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Não perca a grande final desta temporada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Les sous-titres en temps réel traduisent chaque parole.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>As legendas em tempo real traduzem cada palavra.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Bonsoir à tous et bienvenue dans notre émission en direct.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Boa noite a todos e bem-vindos ao nosso programa ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>即時字幕已經為您同步完成。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>As legendas em tempo real já foram sincronizadas para você.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>這段旋律讓我想起了最美好的回憶。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Esta melodia me fez lembrar das melhores recordações.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>声音与画面实现了毫秒级的精准同步。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O áudio e o vídeo alcançaram sincronização precisa em nível de milissegundos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>感谢各位观众的支持，我们下期节目再见。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Obrigado pelo apoio de todos os espectadores, nos vemos no próximo programa.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>她的歌声仿佛穿越了千年的时光。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A voz dela cantando parecia atravessar mil anos de história.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>烈火焚天，唯有不屈的灵魂永存。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O fogo ardente consome os céus, mas apenas a alma inabalável permanece eterna.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>不要走开，广告之后更加精彩。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Não saia daí, depois dos comerciais fica ainda melhor.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>超级人工智能正在实时解析多语言视频字幕。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A superinteligência artificial está analisando legendas de vídeo multilíngues em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>请戴上耳机，感受这段震撼人心的音频。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Por favor, coloque os fones de ouvido e sinta este áudio emocionante.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>这首歌唱出了我们心中最深的思念。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Esta música cantou a saudade mais profunda em nossos corações.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>月光洒在古老的城墙上，歌声随风飘荡。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O luar banha as antigas muralhas da cidade enquanto a canção flutua ao vento.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>오늘 방송을 시청해 주셔서 진심으로 감사합니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Muito obrigado de coração por assistir à transmissão de hoje.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>절대 포기하지 마, 우리의 꿈은 이제 시작이야.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Nunca desista, o nosso sonho está apenas começando.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>실시간 오디오와 비디오 번역이 시작되었습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A tradução de áudio e vídeo em tempo real foi iniciada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>음악 소리를 크게 틀고 리듬에 몸을 맡겨.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Aumente o volume da música e entregue-se ao ritmo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>잠시 후 충격적인 결말이 공개됩니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Em instantes, o desfecho chocante será revelado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>이 노래가 너의 마음에 닿기를 바래.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Espero que esta música toque o seu coração.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>네 손을 잡고 끝없는 하늘을 날고 싶어.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Quero segurar sua mão e voar pelo céu sem fim.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>어둠 속에서 빛나는 별처럼 우리는 멈추지 않아.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Como estrelas brilhando na escuridão, nós não vamos parar.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>ご視聴ありがとうございました、また次回お会いしましょう。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Muito obrigado por assistir, nos vemos na próxima vez.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>熱いビートに合わせて今夜も踊り続けよう。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Vamos continuar dançando hoje à noite no ritmo da batida quente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>仲間を守るためなら、どんな敵にも負けない。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Para proteger meus companheiros, não perderei para nenhum inimigo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>リアルタイム音声翻訳が完璧に機能しています。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A tradução de voz em tempo real está funcionando perfeitamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>次のエピソードでは驚くべき真実が明らかになる。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>No próximo episódio, uma verdade surpreendente será revelada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>この歌を夜空の星に届けたい。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Quero levar esta canção até as estrelas do céu noturno.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>涙を拭いて、もう一度立ち上がろう。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Enxugue as lágrimas e vamos nos levantar mais uma vez.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>君の声が聞こえるたび、僕の胸が高鳴る。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Toda vez que ouço a sua voz, meu coração dispara.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>今夜の特別番組へようこそ、生放送でお届けします。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos ao programa especial de hoje à noite, transmitido ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Nunca dejes de luchar por lo que realmente amas.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Nunca deixe de lutar pelo que você realmente ama.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>El tiempo pasa rápido cuando perseguimos nuestros sueños.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O tempo passa rápido quando perseguimos nossos sonhos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Gracias por escuchar este episodio especial del podcast.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Obrigado por ouvir este episódio especial do podcast.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Sube el volumen que esta música nos hace vibrar.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Aumente o volume que esta música nos faz vibrar.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>En el próximo capítulo descubriremos toda la verdad.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>No próximo capítulo descobriremos toda a verdade.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Activa los subtítulos en tiempo real para no perder ningún detalle.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Ative as legendas em tempo real para não perder nenhum detalhe.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Tu voz resuena en mi corazón como una canción eterna.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Sua voz ressoa no meu coração como uma canção eterna.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Bailando bajo las estrellas hasta que salga el sol.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Dançando sob as estrelas até o sol nascer.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>No puedo creer lo que acaba de pasar en el escenario.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Não consigo acreditar no que acabou de acontecer no palco.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Sing it louder so the whole world can hear our voice.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Cante mais alto para que o mundo inteiro possa ouvir a nossa voz.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>I found my freedom in the sound of the midnight beat.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Eu encontrei minha liberdade no som da batida da meia-noite.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Tears fall like rain on the window of my memories.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Lágrimas caem como chuva na janela das minhas memórias.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>We were born to chase the stars beyond the dark horizon.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Nós nascemos para perseguir as estrelas além do horizonte escuro.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Hold my hand and never let me go through the storm.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Segure a minha mão e nunca me solte em meio à tempestade.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>This live stream is being translated with zero delay.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Esta transmissão ao vivo está sendo traduzida sem atraso.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>In tonight's documentary, we explore the deepest secrets of the ocean.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>No documentário de hoje à noite, exploramos os segredos mais profundos do oceano.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Don't forget to subscribe and hit the bell for live notifications.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Não se esqueça de se inscrever e ativar o sininho para notificações ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>We only have ninety days to decide if we are getting married.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Temos apenas noventa dias para decidir se vamos nos casar.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>My family is worried that we are moving way too fast.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Minha família está preocupada que estejamos indo rápido demais.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Wait a second, did you just hear what he said on live television?</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Espera um segundo, você acabou de ouvir o que ele disse na televisão ao vivo?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>If you are listening to this audio, make sure to turn on subtitles.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Se você está ouvindo este áudio, certifique-se de ativar as legendas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The judges are ready to announce the winner of tonight's show.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Os jurados estão prontos para anunciar o vencedor do programa de hoje.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Let us take a quick commercial break and we will be right back.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Vamos fazer um breve intervalo comercial e já voltamos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>That is not fair, I have been trying my best since day one.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Isso não é justo, eu tenho dado o meu melhor desde o primeiro dia.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Can you please explain why you kept this secret from me?</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Você pode me explicar por que guardou esse segredo de mim?</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Coming up next, you will not believe what happened behind the scenes.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A seguir, você não vai acreditar no que aconteceu nos bastidores.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>L'intelligenza artificiale migliora con ogni ciclo di addestramento.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial melhora a cada ciclo de treinamento.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>La crittografia avanzata protegge i dati dagli hacker.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A criptografia avançada protege os dados contra hackers.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="it">
+        <seg>Il sistema di traduzione è attivo in tempo reale.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema de tradução está ativo em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Все секретные ключи надёжно зашифрованы.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Todas as chaves secretas estão criptografadas com segurança.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Нейронная сеть обучается и развивается автономно.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A rede neural treina e evolui de forma autônoma.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Система защиты заблокировала подозрительную атаку.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema de proteção bloqueou um ataque suspeito.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Ein unbefugter Zugriffsversuch wurde erfolgreich abgewehrt.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Uma tentativa de acesso não autorizado foi bloqueada com sucesso.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Das neuronale Modell verbessert sich durch Selbsttraining.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O modelo neural melhora por meio de autotreinamento.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Das System überwacht alle Dienste rund um die Uhr.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema monitora todos os serviços vinte e quatro horas por dia.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Die Verschlüsselung schützt alle sensiblen Schlüssel zuverlässig.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A criptografia protege todas as chaves sensíveis de forma confiável.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>La vérification cryptographique a confirmé l'intégrité du fichier.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A verificação criptográfica confirmou a integridade do arquivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Le serveur reste actif en temps réel sans interruption.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O servidor permanece ativo em tempo real sem interrupção.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Le moteur neuronal apprend de nouvelles traductions en continu.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O motor neural aprende novas traduções continuamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Le chiffrement avancé protège toutes les données sensibles.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A criptografia avançada protege todos os dados sensíveis.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Bienvenidos al episodio especial de esta temporada.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindos ao episódio especial desta temporada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Las claves privadas están protegidas con cifrado avanzado.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>As chaves privadas estão protegidas com criptografia avançada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Necesitamos mantener el servicio activo todo el día.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Precisamos manter o serviço ativo o dia inteiro.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>La inteligencia artificial entrena nuevos modelos cada noche.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial treina novos modelos todas as noites.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>El escudo de seguridad bloqueó el ataque automáticamente.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O escudo de segurança bloqueou o ataque automaticamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>모든 비밀 키는 안전하게 암호화되어 보관됩니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Todas as chaves secretas são armazenadas com criptografia segura.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>실시간 자막이 완벽하게 동기화되었습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>As legendas em tempo real foram sincronizadas perfeitamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>그림자 군주가 마침내 깨어났다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O Monarca das Sombras finalmente despertou.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>인공지능 번역 엔진이 스스로 학습하고 있습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O motor de tradução por IA está aprendendo por conta própria.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>보안 시스템이 해킹 시도를 즉시 차단했습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema de segurança bloqueou imediatamente a tentativa de invasão.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>字幕のタイミングを正確に調整してください。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Por favor, ajuste com precisão o tempo das legendas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>新しいモデルが自動的に学習を完了しました。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O novo modelo concluiu o treinamento automaticamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>絶対に諦めない、最後まで戦い抜く！</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Eu nunca vou desistir, vou lutar até o fim!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>伝説の剣士が闇の軍勢に立ち向かった。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O espadachim lendário enfrentou o exército das trevas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>暗号化によりデータの安全性が確保されています。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A segurança dos dados é garantida por meio de criptografia.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>この翻訳システムはリアルタイムで動作します。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Este sistema de tradução funciona em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The server remains active twenty-four hours a day with zero downtime.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O servidor permanece ativo vinte e quatro horas por dia sem interrupções.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Stay calm and trust the process, we are almost there.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Mantenha a calma e confie no processo, estamos quase lá.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The model checkpoint passed every integrity verification test.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O checkpoint do modelo passou em todos os testes de verificação de integridade.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Tamper-evident logs detect any modification immediately.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Logs à prova de adulteração detectam qualquer modificação imediatamente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Please check the subtitle timing and broadcast quality report.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Por favor, verifique a sincronização das legendas e o relatório de qualidade broadcast.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Custom AI chatbots automate customer support around the clock.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Chatbots de IA personalizados automatizam o atendimento ao cliente 24 horas por dia.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The seeds of the gods awaken beneath the forgotten mountain.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>As sementes dos deuses despertam sob a montanha esquecida.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>She did not expect her family to react like that.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Ela não esperava que a família reagisse daquele jeito.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>We need to talk honestly about our future together.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Precisamos conversar com sinceridade sobre o nosso futuro juntos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>I gave up everything to move here and be with you.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Eu abri mão de tudo para me mudar para cá e ficar com você.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The watchdog restarted the background worker automatically.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O watchdog reiniciou automaticamente o worker em segundo plano.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Self-training improves cross-lingual alignment every generation.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O autotreinamento melhora o alinhamento multilíngue a cada geração.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>All API keys are encrypted at rest with AES-256-GCM.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Todas as chaves de API são criptografadas em repouso com AES-256-GCM.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The security shield blocked an unauthorized intrusion attempt.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O escudo de segurança bloqueou uma tentativa de intrusão não autorizada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>我們必須在天黑之前離開這座城市。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Precisamos sair desta cidade antes de anoitecer.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>傳說中的神劍封印在古老遺跡裡。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A espada divina lendária está selada nas ruínas antigas.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>請確保所有檔案都已備份並完成驗證。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Certifique-se de que todos os arquivos tenham sido salvos em backup e verificados.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>這套翻譯系統支援即時語音辨識與加密保護。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Este sistema de tradução oferece suporte a reconhecimento de voz em tempo real e proteção criptográfica.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>数字签名验证了模型权重的完整性。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A assinatura digital verificou a integridade dos pesos do modelo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>零信任架构防止未经授权的访问。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A arquitetura Zero Trust impede qualquer acesso não autorizado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>实时字幕引擎延迟低于一百毫秒。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O motor de legendas em tempo real opera com latência inferior a cem milissegundos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>神经网络通过自主训练不断进化。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A rede neural evolui continuamente por meio do autotreinamento.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>系统检测到异常网络攻击并自动封禁。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema detectou um ataque de rede anômalo e aplicou bloqueio automático.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>端到端加密保护用户隐私和数据安全。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A criptografia de ponta a ponta protege a privacidade dos usuários e a segurança dos dados.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>逆天改命需要无比坚定的道心。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Desafiar os céus e mudar o destino exige um Coração do Dao inabalável.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>他毫不犹豫地祭出了本命法宝。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Ele invocou seu tesouro mágico vital sem hesitar.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>只有强者才能在残酷的秘境中生存。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Apenas os fortes conseguem sobreviver no reino secreto implacável.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>神兽发出一声震动山河的怒吼。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A fera divina soltou um rugido que fez tremer montanhas e rios.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>古老的阵法正在逐渐崩塌。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A antiga formação arcana está desmoronando gradualmente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>师尊，弟子已经领悟了剑意。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Mestre, este discípulo já compreendeu a Intenção da Espada.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>魔尊苏醒，整个修真界陷入恐慌。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O Soberano Demônio despertou, mergulhando todo o mundo do cultivo em pânico.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>这位炼丹师炼制出了极品灵丹。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Este Alquimista refinou uma pílula espiritual de grau supremo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>他一剑斩断了苍穹的雷劫。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Com um único golpe de espada, ele partiu a Tribulação Celestial dos céus.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>天地灵气汇聚于丹田之中。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O Qi Espiritual do Céu e da Terra convergiu para o interior do Dantian.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ru-RU">
+        <seg>Добро пожаловать в систему перевода в реальном времени.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindo ao sistema de tradução em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="de-DE">
+        <seg>Willkommen im Echtzeit-Übersetzungssystem.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindo ao sistema de tradução em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>L'intelligence artificielle transforme notre monde.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial está transformando o nosso mundo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="fr-FR">
+        <seg>Bonjour à tous, bienvenue dans le programme.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Olá a todos, bem-vindos ao programa.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Necesitamos hablar sobre el futuro ahora mismo.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Precisamos falar sobre o futuro agora mesmo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>El sistema de traducción funciona en tiempo real.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema de tradução funciona em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="es-ES">
+        <seg>Hola amigos, esto es una prueba en vivo.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Olá amigos, isto é um teste ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>인공지능 번역 시스템이 시작되었습니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema de tradução por inteligência artificial foi iniciado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ko-KR">
+        <seg>안녕하세요 여러분, 실시간 번역 테스트입니다.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Olá a todos, este é um teste de tradução em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>魔力がどんどん高まっている！</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A energia mágica está aumentando cada vez mais!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>先輩、本当にありがとうございます。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Senpai, muito obrigado mesmo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>これはリアルタイム字幕翻訳システムです。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Este é um sistema de tradução de legendas em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ja-JP">
+        <seg>おはようございます、みんなさん！</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bom dia a todos!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>This open source project runs locally on CPU or GPU.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Este projeto de código aberto roda localmente em CPU ou GPU.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Export the synchronized subtitles as SRT and VTT.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Exporte as legendas sincronizadas em SRT e VTT.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Initialize the neural network and load the glossary.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Inicialize a rede neural e carregue o glossário.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>AtlasFlame translates multiple languages in real time.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O AtlasFlame traduz vários idiomas em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Everything will be revealed in the Tell All episode.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Tudo será revelado no episódio Especial de Reencontro.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>She applied for the K-1 visa to move to the United States.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Ela solicitou o visto K-1 para se mudar para os Estados Unidos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Please synchronize the subtitles right now.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Por favor, sincronize as legendas agora mesmo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Good evening and thank you for watching.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Boa noite e obrigado por assistir.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>The artificial intelligence subtitle system is live.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O sistema de legendas por inteligência artificial está ao vivo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>We need to talk about our future right now.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Precisamos conversar sobre o nosso futuro agora mesmo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>I cannot believe what just happened.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Eu não consigo acreditar no que acabou de acontecer.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="en-US">
+        <seg>Hello everyone, welcome back to the show!</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Olá pessoal, bem-vindos de volta ao programa!</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>歡迎使用即時字幕翻譯系統。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindo ao sistema de tradução de legendas em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-TW">
+        <seg>人工智慧正在改變世界。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial está mudando o mundo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>大语言模型可以理解复杂的语境。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Grandes Modelos de Linguagem conseguem compreender contextos complexos.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>请开启实时字幕翻译模式。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Por favor, ative o modo de tradução de legendas em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>谢谢你的帮助，我们明天见。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Obrigado pela sua ajuda, nos vemos amanhã.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>你好，很高兴认识你。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Olá, muito prazer em conhecer você.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>这个宗门真是卧虎藏龙。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Esta Seita realmente esconde talentos extraordinários.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>真相终究会水落石出。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A verdade acabará vindo à tona.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>无论发生什么，我们都不能半途而废。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Aconteça o que acontecer, não podemos desistir no meio do caminho.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>一石二鸟的策略非常聪明。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A estratégia de matar dois coelhos com uma cajadada só é muito inteligente.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>这个项目的代码完全开源。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>O código deste projeto é totalmente de código aberto.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>画蛇添足这个成语用来形容做了多余的事。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A expressão 'desenhar patas numa cobra' descreve fazer algo desnecessário que estraga o resultado.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>欢迎来到实时人工智能字幕翻译系统。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Bem-vindo ao sistema de tradução de legendas por inteligência artificial em tempo real.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>他的灵气已经达到了巅峰。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A Energia Espiritual dele já atingiu o ápice.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>这位剑修突破了元婴期，震惊了整个宗门。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>Este Cultivador da Espada alcançou o Estágio da Alma Nascente, chocando toda a Seita.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="zh-CN">
+        <seg>人工智能正在改变世界。</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial está mudando o mundo.</seg>
+      </tuv>
+    </tu>
+    <tu>
+      <prop type="x-atlasflame-engine">atlasflame_neural</prop>
+      <tuv xml:lang="ar">
+        <seg>هوش مصنوعی ترجمه همزمان با یادگیری مداوم فعال شده است.</seg>
+      </tuv>
+      <tuv xml:lang="pt-BR">
+        <seg>A inteligência artificial de tradução em tempo real com aprendizado contínuo foi ativada.</seg>
+      </tuv>
+    </tu>
+  </body>
+</tmx>

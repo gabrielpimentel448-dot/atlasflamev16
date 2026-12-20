@@ -1,0 +1,16 @@
+# Núcleo de IA (NVIDIA NIM / OpenAI-compatível + Google Gemini SDK)
+openai>=1.50.0
+google-genai>=1.0.0
+pydantic>=2.7.0
+pyyaml>=6.0.1
+
+# Navegação Autônoma Ao Vivo (Playwright)
+playwright>=1.48.0
+
+# Painel de Controle Web / API (opcional, para controlar pelo celular)
+fastapi>=0.115.0
+uvicorn>=0.30.0
+
+# Opcional — NVIDIA NeMo Agent Toolkit & Guardrails (instalar em ambiente Linux/PC com Python 3.11+)
+# nvidia-nat>=1.0.0
+# nemoguardrails>=0.10.0

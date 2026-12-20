@@ -1,0 +1,17 @@
+/data/data/com.termux/files/home/atlas_flame_v26/advanced_test_report.json
+/data/data/com.termux/files/home/atlas_flame_v26/consolidated_summary.json
+/data/data/com.termux/files/home/atlas_flame_v26/english_300_report.json
+/data/data/com.termux/files/home/atlas_flame_v26/export_all.sh
+/data/data/com.termux/files/home/atlas_flame_v26/extended_test_report.json
+/data/data/com.termux/files/home/atlas_flame_v26/intelligence/activate_connection.py
+/data/data/com.termux/files/home/atlas_flame_v26/intelligence/atlas_flame_intelligence.json
+/data/data/com.termux/files/home/atlas_flame_v26/intelligence/atlas_flame_intelligence.py
+/data/data/com.termux/files/home/atlas_flame_v26/run_300_english_tests.py
+/data/data/com.termux/files/home/atlas_flame_v26/run_800_multilang_tests.py
+/data/data/com.termux/files/home/atlas_flame_v26/run_advanced_tests.py
+/data/data/com.termux/files/home/atlas_flame_v26/run_extended_tests.py
+/data/data/com.termux/files/home/atlas_flame_v26/run_stress_tests.py
+/data/data/com.termux/files/home/atlas_flame_v26/run_translation_tests.py
+/data/data/com.termux/files/home/atlas_flame_v26/start_atlas_flame.sh
+/data/data/com.termux/files/home/atlas_flame_v26/stress_test_report.json
+/data/data/com.termux/files/home/atlas_flame_v26/test_translation_report.json

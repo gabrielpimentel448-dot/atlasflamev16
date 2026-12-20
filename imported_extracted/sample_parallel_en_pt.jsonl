@@ -1,0 +1,14 @@
+{"source": "Open-source neural machine translation empowers developers worldwide.", "target": "A tradução automática neural de código aberto capacita desenvolvedores no mundo todo."}
+{"source": "Keep all timestamps synchronized to the exact millisecond.", "target": "Mantenha todos os timestamps sincronizados no milissegundo exato."}
+{"source": "Fine-tuning a pretrained multilingual model reduces training costs drastically.", "target": "Fazer o ajuste fino de um modelo multilíngue pré-treinado reduz drasticamente os custos de treinamento."}
+{"source": "This engine runs completely offline on standard consumer hardware.", "target": "Este motor funciona totalmente offline em hardware doméstico comum."}
+{"source": "Always validate translation quality using BLEU, chrF++, and COMET metrics.", "target": "Sempre valide a qualidade da tradução usando as métricas BLEU, chrF++ e COMET."}
+{"source": "The wizard opened an ancient grimoire filled with forgotten runes.", "target": "O mago abriu um grimório antigo repleto de runas esquecidas."}
+{"source": "Quantizing Transformer weights to INT8 accelerates CPU inference up to four times.", "target": "Quantizar os pesos do Transformer para INT8 acelera a inferência em CPU em até quatro vezes."}
+{"source": "Preserve Markdown formatting, code blocks, and glossary terms untouched.", "target": "Preserve intactas a formatação Markdown, os blocos de código e os termos do glossário."}
+{"source": "Parallel corpus cleaning removes noisy pairs and duplicate sentences before training.", "target": "A limpeza de corpus paralelo remove pares ruidosos e frases duplicadas antes do treinamento."}
+{"source": "Modern browser runtimes execute WebAssembly and WebGPU models privately on the client.", "target": "Motores modernos de navegador executam modelos WebAssembly e WebGPU de forma privada no cliente."}
+{"source": "Low-Rank Adaptation allows fine-tuning billion-parameter models on a single GPU.", "target": "A Adaptação de Baixa Classificação permite ajustar modelos de bilhões de parâmetros em uma única GPU."}
+{"source": "Direct many-to-many models avoid translation errors caused by English pivoting.", "target": "Modelos diretos de muitos para muitos evitam erros de tradução causados pelo pivoteamento pelo inglês."}
+{"source": "Open-source neural machine translation empowers developers worldwide.", "target": "A tradução automática neural de código aberto capacita desenvolvedores no mundo todo."}
+{"source": "", "target": "Linha vazia que deve ser descartada na limpeza."}

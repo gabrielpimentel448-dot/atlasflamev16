@@ -1,0 +1,655 @@
+{
+  "ai_name": "AtlasFlame",
+  "codename": "Hyperion-Ascendant",
+  "version": "11.0.0",
+  "active_profile": "balanced_live",
+  "target_lang": "pt",
+  "source_lang": "auto",
+  "neural": {
+    "corpus_seed_path": "atlasflame/knowledge/corpus_seed.json",
+    "idioms_path": "atlasflame/knowledge/idioms_chengyu.json",
+    "user_memory_path": "output/atlasflame_user_memory.json",
+    "vocab_path": "output/atlasflame_bpe_vocab.json",
+    "fuzzy_threshold": 0.72,
+    "mbr_weights": {
+      "quality": 0.45,
+      "mbr_chrfpp": 0.35,
+      "cross_attention": 0.2
+    },
+    "weights_path": "output/training/atlasflame_hyperion_v11.npz",
+    "infonce_temperature": 0.12,
+    "hybrid_rrf": true,
+    "evolution_history_path": "output/training/evolution_history.json",
+    "self_evolution": {
+      "generations": 5,
+      "epochs_per_gen": 40,
+      "temperature": 0.08,
+      "base_lr": 0.045,
+      "weight_decay": 0.0001,
+      "retrain_bpe": true
+    }
+  },
+  "engine": {
+    "strategy": "auto",
+    "domain_routing": true,
+    "load_plugins": true,
+    "fallback_order": [
+      "nllb",
+      "llm",
+      "hunyuan",
+      "marian",
+      "sakura",
+      "libretranslate",
+      "seamless",
+      "cloud_api",
+      "atlasflame_neural"
+    ],
+    "cache_db": "output/atlasflame_v4_tm.sqlite",
+    "cache_ttl_hours": 720,
+    "context_window_size": 6,
+    "glossary_path": "atlasflame/catalog/glossario_multilingue_ptbr.json",
+    "max_workers": 4,
+    "quality_guard": {
+      "enabled": true,
+      "detect_cjk_leak": true,
+      "detect_broken_tags": true,
+      "min_length_ratio": 0.25,
+      "max_length_ratio": 4.2,
+      "auto_fallback_on_low_quality": true
+    },
+    "circuit_breaker": {
+      "failure_threshold": 3,
+      "recovery_timeout_sec": 45.0
+    },
+    "nllb": {
+      "model_dir": "models/nllb_ct2",
+      "tokenizer_id": "facebook/nllb-200-distilled-600M",
+      "device": "auto",
+      "compute_type": "int8",
+      "beam_size": 2
+    },
+    "hunyuan": {
+      "model_id": "tencent/HY-MT1.5-1.8B",
+      "max_new_tokens": 256
+    },
+    "llm": {
+      "base_url": "http://localhost:11434/v1",
+      "api_key_env": "OPENAI_API_KEY",
+      "model": "qwen2.5:7b",
+      "mode": "rapido",
+      "temperature": 0.2,
+      "timeout_sec": 20.0
+    },
+    "marian": {
+      "device": "auto",
+      "max_length": 512,
+      "num_beams": 4
+    },
+    "seamless": {
+      "model_id": "facebook/seamless-m4t-v2-large",
+      "device": "auto"
+    },
+    "sakura": {
+      "server_url": "http://127.0.0.1:8080/v1/chat/completions",
+      "model": "sakura-14b-qwen2.5",
+      "temperature": 0.15,
+      "timeout_sec": 25.0
+    },
+    "libretranslate": {
+      "mode": "http",
+      "endpoint": "http://127.0.0.1:5000/translate",
+      "api_key_env": "LIBRETRANSLATE_API_KEY",
+      "timeout_sec": 12.0
+    },
+    "cloud_api": {
+      "provider": "gemini",
+      "api_key_env": "GEMINI_API_KEY",
+      "model": "gemini-2.5-flash",
+      "endpoint": "",
+      "max_retries": 3,
+      "rate_per_sec": 8.0,
+      "timeout_sec": 20.0,
+      "fallback_providers": [
+        "deepseek",
+        "deepl",
+        "openrouter"
+      ]
+    },
+    "entities_path": "output/atlasflame_entities.json",
+    "audit_log_path": "output/atlasflame_audit.jsonl",
+    "strict_plugin_sandbox": true
+  },
+  "asr": {
+    "model_size": "small",
+    "device": "auto",
+    "compute_type": "int8",
+    "beam_size": 2,
+    "vad_filter": true
+  },
+  "audio": {
+    "sample_rate": 16000,
+    "chunk_ms": 30,
+    "vad_mode": "spectral",
+    "vad_energy_threshold": 0.015,
+    "voice_band_min_ratio": 0.32,
+    "zcr_max_threshold": 0.38,
+    "min_speech_sec": 0.55,
+    "silence_duration_sec": 0.5,
+    "max_segment_sec": 5.5,
+    "pre_roll_sec": 0.35,
+    "ffmpeg_reconnect": true,
+    "ffmpeg_reconnect_delay_sec": 5
+  },
+  "media": {
+    "manga_ocr_backend": "auto",
+    "office_bilingual_default": false,
+    "pdf_bilingual_default": true
+  },
+  "pipeline": {
+    "max_audio_queue": 32,
+    "max_text_queue": 64,
+    "drop_oldest_on_backpressure": true,
+    "deduplicate_overlap": true,
+    "enable_diarization": true,
+    "max_speakers": 4
+  },
+  "subtitles": {
+    "max_chars_per_line": 42,
+    "max_lines": 2,
+    "max_cps": 20.0,
+    "min_duration_ms": 1000,
+    "max_duration_ms": 6500,
+    "min_gap_ms": 40,
+    "sync_offset_ms": 0,
+    "bilingual_export": true,
+    "ass_style": {
+      "font_name": "DejaVu Sans",
+      "font_size": 22,
+      "primary_color": "&H00FFFFFF",
+      "secondary_color": "&H001F5AFF",
+      "outline_color": "&H00000000",
+      "back_color": "&H80000000",
+      "outline": 2,
+      "shadow": 1,
+      "margin_v": 28
+    },
+    "output_dir": "output"
+  },
+  "ui": {
+    "desktop_overlay": true,
+    "show_original_text": true,
+    "font_family": "DejaVu Sans",
+    "font_size": 20,
+    "opacity": 0.9,
+    "web_server": true,
+    "web_host": "0.0.0.0",
+    "web_port": 8765
+  },
+  "profiles": {
+    "ignis_omni_consensus": {
+      "description": "Consenso MBR (Minimum Bayes Risk): consulta múltiplos motores e escolhe o campeão por chrF++ + Guardrail + Cross-Attention.",
+      "engine": {
+        "strategy": "consensus",
+        "fallback_order": [
+          "hunyuan",
+          "llm",
+          "nllb",
+          "marian",
+          "atlasflame_neural"
+        ]
+      }
+    },
+    "ultra_low_latency": {
+      "description": "Latência mínima para TV/IPTV ao vivo e streams .m3u8.",
+      "asr": {
+        "model_size": "tiny",
+        "beam_size": 1,
+        "compute_type": "int8"
+      },
+      "audio": {
+        "silence_duration_sec": 0.35,
+        "max_segment_sec": 3.5,
+        "min_speech_sec": 0.4
+      },
+      "engine": {
+        "strategy": "nllb",
+        "nllb": {
+          "beam_size": 1
+        },
+        "llm": {
+          "mode": "rapido"
+        }
+      },
+      "pipeline": {
+        "max_audio_queue": 12,
+        "drop_oldest_on_backpressure": true
+      }
+    },
+    "balanced_live": {
+      "description": "Equilíbrio diário entre velocidade e qualidade neural com roteamento automático por domínio.",
+      "asr": {
+        "model_size": "small",
+        "beam_size": 2,
+        "compute_type": "int8"
+      },
+      "engine": {
+        "strategy": "auto",
+        "domain_routing": true
+      }
+    },
+    "cinema_quality": {
+      "description": "Máxima fidelidade literária e QC Broadcast para filmes, séries e .SRT/.VTT.",
+      "asr": {
+        "model_size": "large-v3-turbo",
+        "beam_size": 5,
+        "compute_type": "float16"
+      },
+      "engine": {
+        "strategy": "llm",
+        "llm": {
+          "mode": "reflexao",
+          "temperature": 0.25
+        }
+      },
+      "subtitles": {
+        "max_cps": 18.0,
+        "min_gap_ms": 60
+      }
+    },
+    "chinese_donghua_novel": {
+      "description": "Especialista em Chinês (Mandarim/Tradicional/Cantonês), chengyu, cultivo/xianxia e webnovels.",
+      "source_lang": "zh",
+      "asr": {
+        "model_size": "medium",
+        "beam_size": 3
+      },
+      "engine": {
+        "strategy": "hunyuan",
+        "fallback_order": [
+          "hunyuan",
+          "sakura",
+          "llm",
+          "nllb",
+          "atlasflame_neural"
+        ],
+        "llm": {
+          "model": "qwen2.5:14b",
+          "mode": "reflexao"
+        }
+      },
+      "subtitles": {
+        "bilingual_export": true,
+        "max_chars_per_line": 44
+      }
+    },
+    "manga_manhua_studio": {
+      "description": "Otimizado para traduzir páginas de Manhua/Mangá (Detecção de balões + OCR + OpenCV Inpainting + Typesetting).",
+      "source_lang": "zh",
+      "engine": {
+        "strategy": "sakura",
+        "fallback_order": [
+          "sakura",
+          "hunyuan",
+          "llm",
+          "atlasflame_neural"
+        ]
+      },
+      "media": {
+        "manga_ocr_backend": "auto"
+      }
+    },
+    "document_office_batch": {
+      "description": "Tradução paralela em lote de PDF, DOCX, XLSX, CSV, EPUB e repositórios de código.",
+      "engine": {
+        "strategy": "auto",
+        "max_workers": 6
+      },
+      "media": {
+        "office_bilingual_default": false,
+        "pdf_bilingual_default": true
+      }
+    },
+    "low_resource_cpu": {
+      "description": "Notebook sem GPU dedicada (Linux/Windows CPU-only INT8 + Ignis Neural).",
+      "asr": {
+        "model_size": "base",
+        "device": "cpu",
+        "compute_type": "int8",
+        "beam_size": 1
+      },
+      "engine": {
+        "strategy": "atlasflame_neural",
+        "max_workers": 2,
+        "nllb": {
+          "device": "cpu",
+          "beam_size": 1
+        }
+      },
+      "audio": {
+        "vad_mode": "rms"
+      }
+    },
+    "autonomous_watch_server": {
+      "description": "Modo Servidor Autônomo: monitora inbox/ -> outbox/, aplica Entity Lock, QC Broadcast e registra auditoria JSONL.",
+      "engine": {
+        "strategy": "auto",
+        "domain_routing": true,
+        "max_workers": 6
+      },
+      "pipeline": {
+        "enable_diarization": true
+      }
+    },
+    "fortress_24h_always_on": {
+      "description": "Blindagem Máxima 24/7: AES-256-GCM + Ed25519 + WAF/IPS + Auth Bearer/HMAC + Auto-Ban + Daemon Watchdog + Auto-Evolução.",
+      "engine": {
+        "strategy": "auto",
+        "domain_routing": true,
+        "max_workers": 6,
+        "strict_plugin_sandbox": true
+      },
+      "pipeline": {
+        "enable_diarization": true
+      },
+      "daemon": {
+        "heartbeat_interval_sec": 3.0,
+        "auto_evolve_enabled": true,
+        "auto_evolve_min_new_pairs": 2
+      },
+      "security": {
+        "enabled": true,
+        "require_api_auth": true,
+        "rate_limit_per_min": 90,
+        "ban_threshold_strikes": 3,
+        "block_prompt_injection": true,
+        "verify_model_signature_on_load": true
+      }
+    },
+    "notebook_linux_eco": {
+      "description": "Otimizado para Notebook Linux (CPU-only, baixo uso de RAM): usa Gemini/DeepSeek via Cofre AES-256-GCM ou Ollama local com fallback instantâneo para Ignis v4 offline.",
+      "asr": {
+        "model_size": "base",
+        "device": "cpu",
+        "compute_type": "int8",
+        "beam_size": 1
+      },
+      "audio": {
+        "vad_mode": "rms"
+      },
+      "engine": {
+        "strategy": "auto",
+        "domain_routing": true,
+        "max_workers": 2,
+        "fallback_order": [
+          "cloud_api",
+          "llm",
+          "atlasflame_neural"
+        ],
+        "llm": {
+          "base_url": "http://127.0.0.1:11434/v1",
+          "model": "qwen2.5:3b",
+          "mode": "rapido"
+        }
+      },
+      "daemon": {
+        "heartbeat_interval_sec": 8.0,
+        "auto_evolve_enabled": true,
+        "auto_evolve_interval_sec": 3600.0,
+        "auto_evolve_min_new_pairs": 5
+      },
+      "security": {
+        "enabled": true,
+        "require_api_auth": false,
+        "rate_limit_per_min": 120,
+        "ban_threshold_strikes": 4,
+        "block_prompt_injection": true,
+        "verify_model_signature_on_load": true
+      }
+    },
+    "hyperion_super_live": {
+      "description": "Super-Orquestração Cognitiva Hyperion em Tempo Real: Vídeos, Áudios, Programas de TV/IPTV e Músicas (.LRC/.SRT/.VTT/.ASS) com Diarização, Broadcast QC e Escudo Anti-Hacker.",
+      "asr": {
+        "model_size": "base",
+        "device": "auto",
+        "compute_type": "int8",
+        "beam_size": 2
+      },
+      "audio": {
+        "vad_mode": "spectral"
+      },
+      "engine": {
+        "strategy": "auto",
+        "domain_routing": true,
+        "max_workers": 4,
+        "strict_plugin_sandbox": true
+      },
+      "pipeline": {
+        "enable_diarization": true,
+        "max_speakers": 6
+      },
+      "daemon": {
+        "heartbeat_interval_sec": 4.0,
+        "auto_evolve_enabled": true,
+        "auto_evolve_min_new_pairs": 3
+      },
+      "security": {
+        "enabled": true,
+        "require_api_auth": false,
+        "rate_limit_per_min": 180,
+        "ban_threshold_strikes": 4,
+        "block_prompt_injection": true,
+        "verify_model_signature_on_load": true
+      }
+    },
+    "hyperion_nexus_v7": {
+      "description": "Arquitetura Nexus v7.0 de 7 Camadas Interligadas: 13 Motores, Memória Adaptativa SQLite WAL, Voz SimulStreaming LocalAgreement, 46 Projetos Open-Source & Escudo Zero-Trust.",
+      "asr": {
+        "model_size": "base",
+        "device": "auto",
+        "compute_type": "int8",
+        "beam_size": 2
+      },
+      "audio": {
+        "vad_mode": "spectral"
+      },
+      "engine": {
+        "strategy": "auto",
+        "domain_routing": true,
+        "max_workers": 4,
+        "strict_plugin_sandbox": true
+      },
+      "pipeline": {
+        "enable_diarization": true,
+        "max_speakers": 6
+      },
+      "daemon": {
+        "heartbeat_interval_sec": 4.0,
+        "auto_evolve_enabled": true,
+        "auto_evolve_min_new_pairs": 3
+      },
+      "security": {
+        "enabled": true,
+        "require_api_auth": false,
+        "rate_limit_per_min": 240,
+        "ban_threshold_strikes": 4,
+        "block_prompt_injection": true,
+        "verify_model_signature_on_load": true
+      }
+    },
+    "hyperion_apex_v8": {
+      "description": "AtlasFlame AI v8.0 Hyperion-Apex: 8 Camadas Interligadas, 16 Idiomas (incl. ko-KP/ko-KR/fa/he), NVIDIA NIM/NeMo + Gemini v6, Testes Salvos & Progresso Contínuo 24/7.",
+      "asr": {
+        "model_size": "base",
+        "device": "auto",
+        "compute_type": "int8",
+        "beam_size": 2
+      },
+      "audio": {
+        "vad_mode": "spectral"
+      },
+      "engine": {
+        "strategy": "auto",
+        "domain_routing": true,
+        "max_workers": 4,
+        "strict_plugin_sandbox": true
+      },
+      "pipeline": {
+        "enable_diarization": true,
+        "max_speakers": 6
+      },
+      "daemon": {
+        "heartbeat_interval_sec": 4.0,
+        "auto_evolve_enabled": true,
+        "auto_evolve_min_new_pairs": 2
+      },
+      "security": {
+        "enabled": true,
+        "require_api_auth": false,
+        "rate_limit_per_min": 240,
+        "ban_threshold_strikes": 4,
+        "block_prompt_injection": true,
+        "verify_model_signature_on_load": true
+      }
+    },
+    "hyperion_sovereign_v9": {
+      "description": "AtlasFlame AI v9.0 Hyperion-Sovereign: 9 Camadas Cognitivas Estruturadas, Grafo Semântico Multilíngue, Auto-Crítica Reflexiva, Planejador 6-Estágios & Monitor de Saúde.",
+      "asr": {
+        "model_size": "base",
+        "device": "auto",
+        "compute_type": "int8",
+        "beam_size": 2
+      },
+      "audio": {
+        "vad_mode": "spectral"
+      },
+      "engine": {
+        "strategy": "auto",
+        "domain_routing": true,
+        "max_workers": 4,
+        "strict_plugin_sandbox": true
+      },
+      "pipeline": {
+        "enable_diarization": true,
+        "max_speakers": 6
+      },
+      "daemon": {
+        "heartbeat_interval_sec": 4.0,
+        "auto_evolve_enabled": true,
+        "auto_evolve_min_new_pairs": 2
+      },
+      "security": {
+        "enabled": true,
+        "require_api_auth": false,
+        "rate_limit_per_min": 240,
+        "ban_threshold_strikes": 4,
+        "block_prompt_injection": true,
+        "verify_model_signature_on_load": true
+      }
+    },
+    "hyperion_omni_v10": {
+      "description": "AtlasFlame AI v10.0 Hyperion-Omni: 9 Camadas Cognitivas, 17 Idiomas (incl. pt/zh/zh-tw/ko/fa/he), 400 Pares Treinados & Bateria de 4.200+ Testes Multilíngues.",
+      "asr": {
+        "model_size": "base",
+        "device": "auto",
+        "compute_type": "int8",
+        "beam_size": 2
+      },
+      "audio": {
+        "vad_mode": "spectral"
+      },
+      "engine": {
+        "strategy": "auto",
+        "domain_routing": true,
+        "max_workers": 4,
+        "strict_plugin_sandbox": true
+      },
+      "pipeline": {
+        "enable_diarization": true,
+        "max_speakers": 6
+      },
+      "daemon": {
+        "heartbeat_interval_sec": 4.0,
+        "auto_evolve_enabled": true,
+        "auto_evolve_min_new_pairs": 2
+      },
+      "security": {
+        "enabled": true,
+        "require_api_auth": false,
+        "rate_limit_per_min": 240,
+        "ban_threshold_strikes": 4,
+        "block_prompt_injection": true,
+        "verify_model_signature_on_load": true
+      }
+    },
+    "hyperion_ascendant_v11": {
+      "description": "AtlasFlame AI v11.0 Hyperion-Ascendant: Destilação de Conhecimento Multilíngue (450 pares / 17 idiomas), Treinamento Contínuo em Loop 30-Min (`train-loop-30m`) & 4.700 Testes.",
+      "asr": {
+        "model_size": "base",
+        "device": "auto",
+        "compute_type": "int8",
+        "beam_size": 2
+      },
+      "audio": {
+        "vad_mode": "spectral"
+      },
+      "engine": {
+        "strategy": "auto",
+        "domain_routing": true,
+        "max_workers": 4,
+        "strict_plugin_sandbox": true
+      },
+      "pipeline": {
+        "enable_diarization": true,
+        "max_speakers": 6
+      },
+      "daemon": {
+        "heartbeat_interval_sec": 4.0,
+        "auto_evolve_enabled": true,
+        "auto_evolve_min_new_pairs": 2
+      },
+      "security": {
+        "enabled": true,
+        "require_api_auth": false,
+        "rate_limit_per_min": 240,
+        "ban_threshold_strikes": 4,
+        "block_prompt_injection": true,
+        "verify_model_signature_on_load": true
+      }
+    }
+  },
+  "watch_folder": {
+    "inbox_dir": "inbox",
+    "outbox_dir": "outbox",
+    "poll_interval_sec": 2.0,
+    "bilingual": false
+  },
+  "chunker": {
+    "max_chunk_chars": 900
+  },
+  "daemon": {
+    "heartbeat_interval_sec": 5.0,
+    "auto_evolve_enabled": true,
+    "auto_evolve_interval_sec": 1800.0,
+    "auto_evolve_min_new_pairs": 3,
+    "state_path": "output/runtime_state.json",
+    "enable_web_studio": true
+  },
+  "security": {
+    "enabled": true,
+    "cipher": "aes-256-gcm",
+    "vault_path": "output/security/atlasflame_secrets.afvault",
+    "key_dir": "output/security",
+    "security_log_path": "output/security/security_audit_chain.jsonl",
+    "require_api_auth": false,
+    "rate_limit_per_min": 180,
+    "max_body_bytes": 262144,
+    "ban_threshold_strikes": 4,
+    "ban_duration_sec": 300.0,
+    "block_prompt_injection": true,
+    "hmac_max_skew_sec": 300,
+    "verify_model_signature_on_load": true,
+    "tls_enabled": false,
+    "tls_cert_path": "output/security/atlasflame_tls_cert.pem",
+    "tls_key_path": "output/security/atlasflame_tls_key.pem"
+  }
+}

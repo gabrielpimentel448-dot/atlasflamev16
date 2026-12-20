@@ -1,0 +1,740 @@
+{
+  "catalog_name": "Catálogo Completo Open-Source de IAs de Tradução, Voz Tempo Real, Navegador, OCR e Treinamento",
+  "version": "4.0.0",
+  "categories": [
+    "inferencia_offline",
+    "modelos_multilingues_nmt",
+    "llms_traducao",
+    "treinamento_frameworks",
+    "curadoria_dados_corpus",
+    "avaliacao_metricas",
+    "navegador_e_extensoes",
+    "multimodal_midia_documentos",
+    "voz_tempo_real_asr"
+  ],
+  "projects": [
+    {
+      "id": "argos-translate",
+      "name": "Argos Translate",
+      "category": "inferencia_offline",
+      "github": "https://github.com/argosopentech/argos-translate",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "CTranslate2",
+        "SentencePiece"
+      ],
+      "hardware": "CPU (leve) ou GPU",
+      "supports_training": false,
+      "summary": "Tradução neural 100% offline com pacotes .argosmodel; motor base do LibreTranslate."
+    },
+    {
+      "id": "libretranslate",
+      "name": "LibreTranslate",
+      "category": "inferencia_offline",
+      "github": "https://github.com/LibreTranslate/LibreTranslate",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Python",
+        "Flask",
+        "Argos Translate"
+      ],
+      "hardware": "CPU ou GPU",
+      "supports_training": false,
+      "summary": "Servidor API REST e interface Web auto-hospedável de tradução open-source."
+    },
+    {
+      "id": "ltengine",
+      "name": "LibreTranslate LTEngine",
+      "category": "llms_traducao",
+      "github": "https://github.com/LibreTranslate/LTEngine",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Rust",
+        "llama.cpp"
+      ],
+      "hardware": "CPU / GPU (GGUF)",
+      "supports_training": false,
+      "summary": "Motor em Rust + llama.cpp para tradução via LLMs GGUF locais compatível com a API LibreTranslate."
+    },
+    {
+      "id": "ctranslate2",
+      "name": "OpenNMT CTranslate2",
+      "category": "inferencia_offline",
+      "github": "https://github.com/OpenNMT/CTranslate2",
+      "license": "MIT",
+      "stack": [
+        "C++",
+        "Python",
+        "CUDA",
+        "AVX2"
+      ],
+      "hardware": "CPU INT8 / GPU FP16",
+      "supports_training": false,
+      "summary": "Motor C++ de inferência ultrarrápida com quantização INT8/FP16 para NLLB, Marian, OpenNMT e Whisper."
+    },
+    {
+      "id": "nllb-200",
+      "name": "Meta NLLB-200 (Fairseq)",
+      "category": "modelos_multilingues_nmt",
+      "github": "https://github.com/facebookresearch/fairseq",
+      "huggingface": "facebook/nllb-200-distilled-600M",
+      "license": "CC-BY-NC-4.0 / MIT (código)",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Transformers"
+      ],
+      "hardware": "CPU (600M) / GPU (1.3B, 3.3B, 54B MoE)",
+      "supports_training": true,
+      "summary": "Tradução neural direta entre 200 idiomas, incluindo idiomas de baixos recursos."
+    },
+    {
+      "id": "madlad-400",
+      "name": "Google MADLAD-400",
+      "category": "modelos_multilingues_nmt",
+      "github": "https://github.com/google-research/google-research",
+      "huggingface": "google/madlad400-3b-mt",
+      "license": "Apache-2.0",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "T5/Transformers"
+      ],
+      "hardware": "GPU (3B / 7B / 10B)",
+      "supports_training": true,
+      "summary": "Família de modelos T5 multilíngues cobrindo mais de 400 idiomas com excelente desempenho em pares raros."
+    },
+    {
+      "id": "m2m-100",
+      "name": "Meta M2M-100",
+      "category": "modelos_multilingues_nmt",
+      "github": "https://github.com/facebookresearch/fairseq/tree/main/examples/m2m_100",
+      "huggingface": "facebook/m2m100_418M",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Transformers"
+      ],
+      "hardware": "CPU ou GPU (418M / 1.2B)",
+      "supports_training": true,
+      "summary": "Primeiro modelo multilíngue many-to-many não centrado em inglês, traduzindo diretamente entre 100 idiomas."
+    },
+    {
+      "id": "opus-mt",
+      "name": "Helsinki-NLP OPUS-MT",
+      "category": "modelos_multilingues_nmt",
+      "github": "https://github.com/Helsinki-NLP/Opus-MT",
+      "huggingface": "Helsinki-NLP/opus-mt-tc-big-en-pt",
+      "license": "Apache-2.0 / CC-BY-4.0",
+      "stack": [
+        "Python",
+        "MarianNMT",
+        "Transformers"
+      ],
+      "hardware": "CPU muito rápido (~300MB/par)",
+      "supports_training": true,
+      "summary": "Mais de 1.000 modelos leves e especializados treinados no corpus OPUS."
+    },
+    {
+      "id": "hunyuan-mt",
+      "name": "Tencent HY-MT1.5 / Hunyuan-MT",
+      "category": "llms_traducao",
+      "github": "https://github.com/Tencent-Hunyuan/HY-MT",
+      "huggingface": "tencent/HY-MT1.5-1.8B",
+      "license": "Tencent Hunyuan Open License",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "vLLM",
+        "GGUF",
+        "LLaMA-Factory"
+      ],
+      "hardware": "CPU/Edge (1.8B GGUF/INT4) ou GPU (7B FP8/BF16)",
+      "supports_training": true,
+      "summary": "Modelos especializados de 1.8B e 7B para 33+ idiomas com intervenção terminológica, contexto e preservação de tags."
+    },
+    {
+      "id": "tower-llm",
+      "name": "Unbabel TowerLLM / TowerInstruct",
+      "category": "llms_traducao",
+      "github": "https://github.com/deep-spin/tower-eval",
+      "huggingface": "Unbabel/TowerInstruct-7B-v0.2",
+      "license": "CC-BY-NC-4.0 / Apache-2.0 (código)",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Transformers",
+        "vLLM"
+      ],
+      "hardware": "GPU 8GB+ (4-bit) / 16GB+ (FP16)",
+      "supports_training": true,
+      "summary": "LLMs multilíngues especializados em tradução, pós-edição, estimativa de qualidade e glossários."
+    },
+    {
+      "id": "alma-r",
+      "name": "ALMA / ALMA-R",
+      "category": "llms_traducao",
+      "github": "https://github.com/fe1ixxu/ALMA",
+      "huggingface": "haoranxu/ALMA-7B-R",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "LoRA",
+        "CPO"
+      ],
+      "hardware": "GPU 8GB+ (4-bit)",
+      "supports_training": true,
+      "summary": "Paradigma de fine-tuning em dois estágios + CPO (Contrastive Preference Optimization) para LLMs de tradução."
+    },
+    {
+      "id": "agentic-translation-company",
+      "name": "Agentic AI Translation Company",
+      "category": "llms_traducao",
+      "github": "https://github.com/Max-Lee-explore/agentic-ai-translation-company",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "Multi-Agent",
+        "LLM"
+      ],
+      "hardware": "CPU/GPU via LLM local ou API",
+      "supports_training": false,
+      "summary": "Arquitetura multiagente com papéis de tradutor, revisor terminológico e editor final."
+    },
+    {
+      "id": "eole-opennmt",
+      "name": "Eole (Sucessor do OpenNMT-py)",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/eole-nlp/eole",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "LoRA",
+        "FlashAttention"
+      ],
+      "hardware": "GPU (1+ GPUs)",
+      "supports_training": true,
+      "summary": "Framework modular moderno dos criadores do OpenNMT-py para treinar NMT, LLMs e estimadores de qualidade."
+    },
+    {
+      "id": "opennmt-py",
+      "name": "OpenNMT-py",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/OpenNMT/OpenNMT-py",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "PyTorch"
+      ],
+      "hardware": "GPU",
+      "supports_training": true,
+      "summary": "Framework clássico de treinamento Transformer NMT e fine-tuning LoRA/4-bit com exportação direta para CTranslate2."
+    },
+    {
+      "id": "marian-nmt",
+      "name": "MarianNMT",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/marian-nmt/marian",
+      "license": "MIT",
+      "stack": [
+        "C++",
+        "CUDA",
+        "Intel MKL"
+      ],
+      "hardware": "Multi-GPU (treino) / CPU (inferência)",
+      "supports_training": true,
+      "summary": "Framework C++ de altíssima eficiência usado pela Microsoft, Mozilla (Bergamot) e Helsinki-NLP."
+    },
+    {
+      "id": "fairseq2",
+      "name": "Meta fairseq2",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/facebookresearch/fairseq2",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "C++",
+        "PyTorch"
+      ],
+      "hardware": "GPU",
+      "supports_training": true,
+      "summary": "Sucessor moderno do fairseq da Meta para treinar modelos de tradução, fala e linguagem em larga escala."
+    },
+    {
+      "id": "sockeye",
+      "name": "AWS Sockeye",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/awslabs/sockeye",
+      "license": "Apache-2.0",
+      "stack": [
+        "Python",
+        "PyTorch"
+      ],
+      "hardware": "GPU",
+      "supports_training": true,
+      "summary": "Framework de produção da Amazon para treinamento e inferência rápida de modelos Sequence-to-Sequence."
+    },
+    {
+      "id": "joeynmt",
+      "name": "JoeyNMT",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/joeynmt/joeynmt",
+      "license": "Apache-2.0",
+      "stack": [
+        "Python",
+        "PyTorch"
+      ],
+      "hardware": "CPU / GPU (didático e pesquisa)",
+      "supports_training": true,
+      "summary": "Framework minimalista e altamente legível para aprender e prototipar arquiteturas NMT do zero."
+    },
+    {
+      "id": "opus-mt-train",
+      "name": "OPUS-MT-train",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/Helsinki-NLP/OPUS-MT-train",
+      "license": "MIT",
+      "stack": [
+        "Makefile",
+        "Marian",
+        "Python"
+      ],
+      "hardware": "GPU",
+      "supports_training": true,
+      "summary": "Receitas completas para baixar dados do OPUS, tokenizar com SentencePiece e treinar modelos multilíngues."
+    },
+    {
+      "id": "mt-finetune-nllb",
+      "name": "MT-Finetune-NLLB (DSFSI)",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/dsfsi/mt-finetune-nllb",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "Transformers",
+        "COMET",
+        "SacreBLEU"
+      ],
+      "hardware": "GPU",
+      "supports_training": true,
+      "summary": "Pipeline completo para fine-tuning de NLLB-200, incluindo adição de novos tokens de idioma e avaliação automática."
+    },
+    {
+      "id": "finetune-translation-nmt-llm",
+      "name": "Finetune Translation (NLLB + Llama)",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/barbaroo/finetune_translation",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "YAML",
+        "LoRA",
+        "NLLB",
+        "Llama"
+      ],
+      "hardware": "GPU",
+      "supports_training": true,
+      "summary": "Configurações reproduzíveis para fine-tuning comparativo de NLLB-200 e LLMs com dados paralelos e sintéticos."
+    },
+    {
+      "id": "llama-factory",
+      "name": "LLaMA-Factory",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/hiyouga/LLaMA-Factory",
+      "license": "Apache-2.0",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "LoRA",
+        "QLoRA",
+        "DeepSpeed"
+      ],
+      "hardware": "GPU (1+ GPUs)",
+      "supports_training": true,
+      "summary": "Suite unificada de fine-tuning (SFT, LoRA, DPO, ORPO) usada oficialmente para treinar modelos como Hunyuan-MT e Qwen."
+    },
+    {
+      "id": "sentencepiece",
+      "name": "Google SentencePiece",
+      "category": "curadoria_dados_corpus",
+      "github": "https://github.com/google/sentencepiece",
+      "license": "Apache-2.0",
+      "stack": [
+        "C++",
+        "Python"
+      ],
+      "hardware": "CPU",
+      "supports_training": true,
+      "summary": "Tokenizador subword independente de idioma (BPE e Unigram) essencial para treinar modelos NMT do zero."
+    },
+    {
+      "id": "opusfilter",
+      "name": "Helsinki-NLP OpusFilter",
+      "category": "curadoria_dados_corpus",
+      "github": "https://github.com/Helsinki-NLP/OpusFilter",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "YAML",
+        "OpusTools"
+      ],
+      "hardware": "CPU / GPU",
+      "supports_training": true,
+      "summary": "Toolkit configurável em YAML para filtrar, limpar e combinar corpora paralelos (idioma, alinhamento, embeddings)."
+    },
+    {
+      "id": "bicleaner",
+      "name": "Bitextor Bicleaner",
+      "category": "curadoria_dados_corpus",
+      "github": "https://github.com/bitextor/bicleaner",
+      "license": "GPL-3.0",
+      "stack": [
+        "Python",
+        "KenLM"
+      ],
+      "hardware": "CPU",
+      "supports_training": true,
+      "summary": "Classificador para detectar e pontuar pares de frases ruidosos ou mal alinhados em corpora paralelos."
+    },
+    {
+      "id": "unbabel-comet",
+      "name": "Unbabel COMET & XCOMET",
+      "category": "avaliacao_metricas",
+      "github": "https://github.com/Unbabel/COMET",
+      "license": "Apache-2.0",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "XLM-R"
+      ],
+      "hardware": "CPU / GPU",
+      "supports_training": true,
+      "summary": "Métrica neural estado da arte para avaliação de tradução com referência (COMET), sem referência (CometKiwi) e XCOMET."
+    },
+    {
+      "id": "sacrebleu",
+      "name": "SacreBLEU",
+      "category": "avaliacao_metricas",
+      "github": "https://github.com/mjpost/sacrebleu",
+      "license": "Apache-2.0",
+      "stack": [
+        "Python"
+      ],
+      "hardware": "CPU",
+      "supports_training": false,
+      "summary": "Padrão oficial WMT para métricas reproduzíveis BLEU, chrF, chrF++ e TER com assinatura de versão."
+    },
+    {
+      "id": "mozilla-translations",
+      "name": "Mozilla Firefox Translations (Bergamot)",
+      "category": "navegador_e_extensoes",
+      "github": "https://github.com/mozilla/translations",
+      "license": "MPL-2.0",
+      "stack": [
+        "C++",
+        "WebAssembly",
+        "JavaScript",
+        "Marian"
+      ],
+      "hardware": "CPU no Navegador (WASM)",
+      "supports_training": true,
+      "summary": "Pipeline completo de treinamento de modelos destilados + inferência local em WebAssembly no navegador."
+    },
+    {
+      "id": "transformers-js",
+      "name": "Hugging Face Transformers.js",
+      "category": "navegador_e_extensoes",
+      "github": "https://github.com/huggingface/transformers.js",
+      "license": "Apache-2.0",
+      "stack": [
+        "JavaScript",
+        "ONNX Runtime Web",
+        "WebGPU/WASM"
+      ],
+      "hardware": "Navegador (WebGPU ou WASM)",
+      "supports_training": false,
+      "summary": "Executa modelos ONNX quantizados (NLLB-200, OPUS-MT, M2M100) diretamente no navegador sem backend."
+    },
+    {
+      "id": "translate-browser-extension",
+      "name": "TRANSLATE! Browser Extension (WASM/WebGPU)",
+      "category": "navegador_e_extensoes",
+      "github": "https://github.com/MikkoParkkola/translate-browser-extension",
+      "license": "MIT",
+      "stack": [
+        "TypeScript",
+        "WebAssembly",
+        "WebGPU",
+        "Manifest V3"
+      ],
+      "hardware": "Navegador (Chrome & Firefox)",
+      "supports_training": false,
+      "summary": "Extensão completa para páginas dinâmicas (MutationObserver) e PDFs com OPUS-MT, TranslateGemma, NLLB-200 e WebMCP."
+    },
+    {
+      "id": "sakutto",
+      "name": "Sakutto On-Device LLM Extension",
+      "category": "navegador_e_extensoes",
+      "github": "https://github.com/jammaru/sakutto",
+      "license": "MIT",
+      "stack": [
+        "TypeScript",
+        "wllama",
+        "WebGPU",
+        "WASM"
+      ],
+      "hardware": "Navegador (WebGPU / CPU local)",
+      "supports_training": false,
+      "summary": "Extensão open-source 100% local-first usando PLaMo via wllama para páginas, seleções, legendas de vídeo e PDFs."
+    },
+    {
+      "id": "kiss-translator",
+      "name": "KISS Translator",
+      "category": "navegador_e_extensoes",
+      "github": "https://github.com/fishjar/kiss-translator",
+      "license": "GPL-3.0",
+      "stack": [
+        "JavaScript",
+        "Browser Extension",
+        "Userscript"
+      ],
+      "hardware": "Navegador (Chrome / Firefox / Edge / Tampermonkey)",
+      "supports_training": false,
+      "summary": "Extensão e userscript open-source de tradução bilíngue lado a lado com suporte a APIs locais e customizadas."
+    },
+    {
+      "id": "seamless-m4t",
+      "name": "Meta SeamlessM4T v2",
+      "category": "multimodal_midia_documentos",
+      "github": "https://github.com/facebookresearch/seamless_communication",
+      "huggingface": "facebook/seamless-m4t-v2-large",
+      "license": "CC-BY-NC-4.0 / MIT (código)",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "fairseq2",
+        "Audio"
+      ],
+      "hardware": "GPU recomendada",
+      "supports_training": true,
+      "summary": "Tradução unificada Texto-Texto, Fala-Texto, Texto-Fala e Fala-Fala para ~100 idiomas."
+    },
+    {
+      "id": "manga-image-translator",
+      "name": "Manga Image Translator",
+      "category": "multimodal_midia_documentos",
+      "github": "https://github.com/zyddnys/manga-image-translator",
+      "license": "GPL-3.0",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "OCR",
+        "Inpainting"
+      ],
+      "hardware": "GPU recomendada",
+      "supports_training": false,
+      "summary": "Detecta balões de mangá/HQ, faz OCR, apaga texto com inpainting, traduz e renderiza tipografia."
+    },
+    {
+      "id": "pyvideotrans",
+      "name": "pyVideoTrans",
+      "category": "multimodal_midia_documentos",
+      "github": "https://github.com/jianchang512/pyvideotrans",
+      "license": "GPL-3.0",
+      "stack": [
+        "Python",
+        "FFmpeg",
+        "Whisper",
+        "TTS",
+        "WebUI"
+      ],
+      "hardware": "CPU ou GPU NVIDIA/AMD",
+      "supports_training": false,
+      "summary": "Workflow completo para tradução de vídeos: reconhecimento de fala, tradução de legendas, dublagem multi-voz e sincronia."
+    },
+    {
+      "id": "videolingo",
+      "name": "VideoLingo",
+      "category": "multimodal_midia_documentos",
+      "github": "https://github.com/Huanshere/VideoLingo",
+      "license": "Apache-2.0",
+      "stack": [
+        "Python",
+        "WhisperX",
+        "LLM",
+        "TTS"
+      ],
+      "hardware": "GPU recomendada",
+      "supports_training": false,
+      "summary": "Pipeline completo de transcrição, tradução contextual de legendas, alinhamento palavra-a-palavra e dublagem."
+    },
+    {
+      "id": "pdfmathtranslate",
+      "name": "PDFMathTranslate",
+      "category": "multimodal_midia_documentos",
+      "github": "https://github.com/PDFMathTranslate/PDFMathTranslate",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Python",
+        "DocLayout-YOLO",
+        "Ollama/Local"
+      ],
+      "hardware": "CPU / GPU",
+      "supports_training": false,
+      "summary": "Tradução bilíngue de artigos e livros PDF preservando layout, tabelas e fórmulas matemáticas."
+    },
+    {
+      "id": "bilingual-book-maker",
+      "name": "Bilingual Book Maker",
+      "category": "multimodal_midia_documentos",
+      "github": "https://github.com/yihong0618/bilingual_book_maker",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "EPUB/TXT"
+      ],
+      "hardware": "CPU (via API local ou Ollama)",
+      "supports_training": false,
+      "summary": "Traduz e-books (.epub, .txt, .srt) completos para formato bilíngue usando modelos de IA."
+    },
+    {
+      "id": "google-translategemma",
+      "name": "Google TranslateGemma (+ Local Service / Web UI / MCP)",
+      "category": "llms_traducao",
+      "github": "https://github.com/neosun100/translategemma",
+      "huggingface": "google/translategemma-4b-it",
+      "license": "Gemma Terms / MIT (serviço)",
+      "stack": [
+        "Python",
+        "Ollama",
+        "Docker",
+        "REST API",
+        "MCP",
+        "WebGPU"
+      ],
+      "hardware": "CPU/GPU 4B / 12B / 27B (chunk_size=100)",
+      "supports_training": true,
+      "summary": "Modelos abertos de tradução da família Gemma para 55 idiomas com chunking inteligente, streaming, REST API, Web UI e integração MCP."
+    },
+    {
+      "id": "bytedance-seed-x-7b",
+      "name": "ByteDance Seed-X-7B (Instruct / PPO / Reward Model)",
+      "category": "llms_traducao",
+      "github": "https://github.com/ByteDance-Seed/Seed-X-7B",
+      "huggingface": "ByteDance-Seed/Seed-X-PPO-7B",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "vLLM",
+        "PPO",
+        "4-bit/8-bit"
+      ],
+      "hardware": "GPU 8GB+ (4-bit/8-bit) / 16GB+ (FP16)",
+      "supports_training": true,
+      "summary": "Série open-source de tradução multilíngue de 7B com Instruct, RL/PPO e Reward Model avaliada em FLORES-200 e WMT-25 (sem chat template)."
+    },
+    {
+      "id": "ufal-simulstreaming",
+      "name": "UFAL SimulStreaming (Whisper + EuroLLM Simultaneous)",
+      "category": "voz_tempo_real_asr",
+      "github": "https://github.com/ufal/SimulStreaming",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "PyTorch",
+        "Whisper",
+        "EuroLLM-9B",
+        "TCP Streaming"
+      ],
+      "hardware": "GPU recomendada (baixa latência)",
+      "supports_training": false,
+      "summary": "Tradução simultânea de áudio em tempo real fundindo WhisperStreaming + Simul-Whisper (99 idiomas) em cascata com EuroLLM (35 idiomas)."
+    },
+    {
+      "id": "systran-faster-whisper",
+      "name": "SYSTRAN Faster-Whisper (CTranslate2 ASR & Speech Translation)",
+      "category": "voz_tempo_real_asr",
+      "github": "https://github.com/SYSTRAN/faster-whisper",
+      "license": "MIT",
+      "stack": [
+        "Python",
+        "CTranslate2",
+        "INT8/FP16",
+        "VAD"
+      ],
+      "hardware": "CPU INT8 ou GPU CUDA (até 4x mais rápido)",
+      "supports_training": false,
+      "summary": "Reimplementação ultrarrápida do Whisper em CTranslate2 que alimenta WhisperX, WhisperLive, speaches e pipelines de tradução ao vivo."
+    },
+    {
+      "id": "modernmt",
+      "name": "ModernMT (Neural Adaptive Machine Translation)",
+      "category": "treinamento_frameworks",
+      "github": "https://github.com/modernmt/modernmt",
+      "license": "LGPL-3.0",
+      "stack": [
+        "Python",
+        "Java",
+        "Fairseq Transformer",
+        "REST API"
+      ],
+      "hardware": "GPU / Cluster distribuído",
+      "supports_training": true,
+      "summary": "Tradução neural adaptativa baseada em Fairseq que se adapta em tempo real ao contexto e aprende continuamente com memórias de tradução e correções."
+    },
+    {
+      "id": "funstory-babeldoc",
+      "name": "BabelDOC (Scientific PDF Translation & Bilingual Library)",
+      "category": "multimodal_midia_documentos",
+      "github": "https://github.com/funstory-ai/BabelDOC",
+      "license": "AGPL-3.0",
+      "stack": [
+        "Python",
+        "Rust",
+        "PDF Layout IR",
+        "OCR",
+        "Glossary CSV"
+      ],
+      "hardware": "CPU / GPU (CLI, API Python e PDFMathTranslate-next)",
+      "supports_training": false,
+      "summary": "Biblioteca e CLI para tradução de artigos/PDFs preservando layout, fórmulas, glossário CSV dinâmico e saída bilíngue lado a lado."
+    },
+    {
+      "id": "pot-desktop",
+      "name": "Pot Desktop (Cross-Platform Selection & OCR Translator)",
+      "category": "multimodal_midia_documentos",
+      "github": "https://github.com/pot-app/pot-desktop",
+      "license": "GPL-3.0",
+      "stack": [
+        "Rust",
+        "Tauri",
+        "OCR",
+        "Ollama",
+        "Windows/macOS/Linux/Wayland"
+      ],
+      "hardware": "Desktop CPU (integração Ollama offline)",
+      "supports_training": false,
+      "summary": "Aplicativo desktop multiplataforma (incluindo Linux Wayland/KDE/Gnome) para tradução por seleção de tela e OCR com Ollama local."
+    },
+    {
+      "id": "traduzir-paginas-web",
+      "name": "Traduzir-paginas-web (TWP Browser Extension)",
+      "category": "navegador_e_extensoes",
+      "github": "https://github.com/FilipePS/Traduzir-paginas-web",
+      "license": "MPL-2.0",
+      "stack": [
+        "JavaScript",
+        "WebExtension",
+        "Firefox/Chrome/Edge/Android"
+      ],
+      "hardware": "Navegador Desktop e Mobile",
+      "supports_training": false,
+      "summary": "Extensão open-source popular para tradução de páginas web em tempo real (inclusive Firefox Android) com código modular MV2/MV3."
+    }
+  ]
+}

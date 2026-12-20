@@ -1,0 +1,47 @@
+[Script Info]
+Title: Legendas IA PT-BR (Sistema Integrado v3.0)
+ScriptType: v4.00+
+PlayResX: 1280
+PlayResY: 720
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,DejaVu Sans,22,&H00FFFFFF,&H00B8C4D9,&H00000000,&H80000000,-1,0,0,0,100,100,0,0,1,2,1,2,30,30,28,1
+Style: Original,DejaVu Sans,16,&H00B8C4D9,&H00FFFFFF,&H00000000,&H80000000,0,-1,0,0,100,100,0,0,1,1,1,2,30,30,10,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.50,0:00:03.70,Default,,0,0,0,,Bem-vindos de volta à transmissão ao vivo, temos notícias de última hora hoje à noite.
+Dialogue: 0,0:00:00.50,0:00:03.70,Original,,0,0,0,,Welcome back to the live broadcast, we have breaking news tonight.
+Dialogue: 1,0:00:03.90,0:00:07.10,Default,,0,0,0,,Eu fiz as malas e cruzei o oceano só para ficar com você.
+Dialogue: 0,0:00:03.90,0:00:07.10,Original,,0,0,0,,I packed my bags and flew across the ocean just to be with you.
+Dialogue: 1,0:00:07.30,0:00:10.50,Default,,0,0,0,,Muito obrigado por participar do nosso podcast hoje, é uma honra.
+Dialogue: 0,0:00:07.30,0:00:10.50,Original,,0,0,0,,Thank you so much for joining our podcast today, it is an honor.
+Dialogue: 1,0:00:10.70,0:00:13.90,Default,,0,0,0,,Boa noite a todos, bem-vindos ao nosso programa ao vivo.
+Dialogue: 0,0:00:10.70,0:00:13.90,Original,,0,0,0,,Buenas noches a todos, bienvenidos a nuestro programa en vivo.
+Dialogue: 1,0:00:14.10,0:00:17.30,Default,,0,0,0,,Como uma luz que corta a escuridão, corra em direção ao futuro!
+Dialogue: 0,0:00:14.10,0:00:17.30,Original,,0,0,0,,闇を切り裂く光のように、未来へ駆け抜けろ！
+Dialogue: 1,0:00:17.50,0:00:20.70,Default,,0,0,0,,Bem-vindos ao programa ao vivo desta noite.
+Dialogue: 0,0:00:17.50,0:00:20.70,Original,,0,0,0,,오늘 밤 생방송 쇼에 오신 것을 환영합니다.
+Dialogue: 1,0:00:20.90,0:00:24.10,Default,,0,0,0,,Bem-vindos ao programa ao vivo desta noite, o conteúdo incrível começa já.
+Dialogue: 0,0:00:20.90,0:00:24.10,Original,,0,0,0,,欢迎收看今晚的直播节目，精彩内容马上开始。
+Dialogue: 1,0:00:24.30,0:00:27.50,Default,,0,0,0,,Bem-vindos à transmissão ao vivo do festival de música desta noite.
+Dialogue: 0,0:00:24.30,0:00:27.50,Original,,0,0,0,,歡迎來到今晚的音樂盛典現場直播。
+Dialogue: 1,0:00:27.70,0:00:30.90,Default,,0,0,0,,Sob o céu de Paris, a música faz nossos corações baterem mais forte.
+Dialogue: 0,0:00:27.70,0:00:30.90,Original,,0,0,0,,Sous le ciel de Paris, la musique fait battre nos cœurs.
+Dialogue: 1,0:00:31.10,0:00:34.30,Default,,0,0,0,,A inteligência artificial traduz vídeos e músicas sem atraso.
+Dialogue: 0,0:00:31.10,0:00:34.30,Original,,0,0,0,,Die künstliche Intelligenz übersetzt Videos und Musik ohne Verzögerung.
+Dialogue: 1,0:00:34.50,0:00:37.70,Default,,0,0,0,,Bem-vindos à transmissão ao vivo do nosso programa.
+Dialogue: 0,0:00:34.50,0:00:37.70,Original,,0,0,0,,Добро пожаловать в прямой эфир нашей программы.
+Dialogue: 1,0:00:37.90,0:00:41.10,Default,,0,0,0,,Boa noite a todos, bem-vindos à transmissão ao vivo desta noite.
+Dialogue: 0,0:00:37.90,0:00:41.10,Original,,0,0,0,,Buonasera a tutti, benvenuti alla diretta di questa sera.
+Dialogue: 1,0:00:41.30,0:00:44.50,Default,,0,0,0,,Bem-vindos à transmissão ao vivo do nosso programa desta noite.
+Dialogue: 0,0:00:41.30,0:00:44.50,Original,,0,0,0,,مرحباً بكم في البث المباشر لبرنامجنا الليلة.
+Dialogue: 1,0:00:44.70,0:00:47.90,Default,,0,0,0,,Bem-vindos todos ao programa ao vivo desta noite.
+Dialogue: 0,0:00:44.70,0:00:47.90,Original,,0,0,0,,आज रात के लाइव शो में आप सभी का स्वागत है।
+Dialogue: 1,0:00:48.10,0:00:51.30,Default,,0,0,0,,Bem-vindos ao nosso programa de transmissão ao vivo desta noite.
+Dialogue: 0,0:00:48.10,0:00:51.30,Original,,0,0,0,,Bu akşamki canlı yayın programımıza hoş geldiniz.
+Dialogue: 1,0:00:51.50,0:00:54.70,Default,,0,0,0,,Bem-vindos à transmissão ao vivo do nosso festival de música desta noite.
+Dialogue: 0,0:00:51.50,0:00:54.70,Original,,0,0,0,,Welkom bij de live uitzending van ons muziekfestival vanavond.

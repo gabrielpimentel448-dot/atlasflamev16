@@ -1,0 +1,44 @@
+# Configuração no padrão NVIDIA NeMo Agent Toolkit (NAT / AgentIQ)
+# Repositório oficial: https://github.com/NVIDIA/NeMo-Agent-Toolkit
+general:
+  use_uvloop: true
+
+llms:
+  nvidia_nim_principal:
+    _type: nim
+    model_name: meta/llama-3.3-70b-instruct
+    base_url: https://integrate.api.nvidia.com/v1
+    temperature: 0.2
+    max_tokens: 1024
+
+  nvidia_nim_raciocinio:
+    _type: nim
+    model_name: nvidia/llama-3.1-nemotron-70b-instruct
+    base_url: https://integrate.api.nvidia.com/v1
+    temperature: 0.1
+    max_tokens: 2048
+
+functions:
+  consultar_base_inteligencia:
+    _type: custom
+    description: "Recupera trechos do perfil e da Base de Inteligência do usuário."
+  ranquear_ofertas_swagbucks:
+    _type: custom
+    description: "Ordena cartões clicáveis em SB pelo maior retorno SB/min."
+  executar_navegacao_playwright:
+    _type: custom
+    description: "Mapeia DOM, preenche campos e avança páginas sob política de guardrails."
+  conector_gemini_multimodal:
+    _type: custom
+    description: "Aciona Gemini API para visão/OCR, JSON estruturado e Computer Use."
+
+workflow:
+  _type: rewoo_agent
+  llm_name: nvidia_nim_principal
+  tool_names:
+    - consultar_base_inteligencia
+    - ranquear_ofertas_swagbucks
+    - executar_navegacao_playwright
+    - conector_gemini_multimodal
+  verbose: true
+  max_iterations: 15
