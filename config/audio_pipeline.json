@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "sample_rate": 16000,
+  "channels": 1,
+  "sample_format": "pcm_s16le",
+  "vad": {
+    "minimum_duration_seconds": 0.35,
+    "minimum_rms": 320.0,
+    "minimum_zero_crossing_rate": 0.015,
+    "maximum_zero_crossing_rate": 0.45
+  },
+  "asr": {
+    "language": "auto",
+    "model_size": "small",
+    "provider_order": ["faster_whisper", "whisper_cpp", "groq", "openai"],
+    "timeout_seconds": 30
+  },
+  "translation": {
+    "base_url": "http://127.0.0.1:8787",
+    "path": "/v1/ia/traduzir",
+    "target_language": "pt-BR"
+  },
+  "booster": {
+    "base_url": "http://127.0.0.1:8768",
+    "path": "/boost",
+    "timeout_seconds": 15
+  },
+  "credentials": {
+    "access_token_env": "ATLAS_ACCESS_TOKEN",
+    "groq_api_key_env": "GROQ_API_KEY",
+    "openai_api_key_env": "OPENAI_API_KEY"
+  }
+}

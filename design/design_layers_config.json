@@ -1,0 +1,26 @@
+{
+  "schema_version": 1,
+  "name": "atlas_flame_tv_dashboard_v16",
+  "canvas": {
+    "background": "#02050d",
+    "accent": "#38bdf8",
+    "text": "#f8fafc",
+    "muted": "#94a3b8"
+  },
+  "logo": {
+    "file": "atlas_flame_logo_layered.svg",
+    "layers": [
+      "layer-1-background",
+      "layer-2-aura",
+      "layer-3-flame",
+      "layer-4-wordmark",
+      "layer-5-caption"
+    ]
+  },
+  "dashboard": {
+    "title": "Atlas Flame AI v16 — Painel Multi-Camadas Android TV",
+    "api_origin": "same-host",
+    "booster_port": 8768,
+    "cards": ["audio_live", "subtitles_auto", "tv_global"]
+  }
+}
