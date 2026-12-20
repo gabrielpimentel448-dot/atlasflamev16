@@ -14,9 +14,4 @@ android {
         versionCode = 26
         versionName = "26.0"
     }
-
-    sourceSets.getByName("main") {
-        manifest.srcFile("../AndroidManifest.xml")
-        java.setSrcDirs(listOf(".."))
-    }
 }
