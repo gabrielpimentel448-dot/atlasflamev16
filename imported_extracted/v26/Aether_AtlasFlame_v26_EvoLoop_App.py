@@ -22,7 +22,9 @@ import argparse
 import base64
 import hashlib
 import hmac
+import ipaddress
 import json
+import os
 import re
 import secrets
 import socket
@@ -401,7 +403,12 @@ class GameWeaveEngine:
 
 
 ENGINE = GameWeaveEngine()
-APP_BYTES = zlib.decompress(base64.b64decode(EMBEDDED_APP_B64))
+APP_FILE = Path(__file__).with_name("app_v26_atlasflame_tv.html")
+APP_BYTES = (
+    APP_FILE.read_bytes()
+    if APP_FILE.is_file()
+    else zlib.decompress(base64.b64decode(EMBEDDED_APP_B64))
+)
 
 
 def start_udp_discovery(http_port: int = 8080, udp_port: int = 8766) -> None:
@@ -412,6 +419,11 @@ def start_udp_discovery(http_port: int = 8080, udp_port: int = 8766) -> None:
             sock.bind(("0.0.0.0", udp_port))
             while True:
                 data, addr = sock.recvfrom(512)
+                try:
+                    if not ipaddress.ip_address(addr[0]).is_private:
+                        continue
+                except ValueError:
+                    continue
                 if b"ATLASFLAME" in data or b"DISCOVER" in data or b"GAME" in data:
                     sock.sendto(json.dumps({"service": "Aether-AtlasFlame-v23-GAME-WEAVE", "http_port": http_port}).encode("utf-8"), addr)
         except Exception:
@@ -428,12 +440,37 @@ class GameWeaveHandler(BaseHTTPRequestHandler):
         self.send_response(status)
         self.send_header("Content-Type", "application/json; charset=utf-8")
         self.send_header("Content-Length", str(len(raw)))
-        self.send_header("Access-Control-Allow-Origin", "*")
         self.end_headers()
         self.wfile.write(raw)
 
+    def _local_network_client(self) -> bool:
+        bound_host = self.server.server_address[0]
+        if bound_host in {"127.0.0.1", "::1", "localhost"}:
+            return True
+        try:
+            client_ip = ipaddress.ip_address(self.client_address[0].split("%", 1)[0])
+        except ValueError:
+            return False
+        return client_ip.is_loopback or client_ip.is_private
+
+    def _authorized(self) -> bool:
+        token = os.getenv("ATLAS_ACCESS_TOKEN", "")
+        bound_host = self.server.server_address[0]
+        if not token:
+            return bound_host in {"127.0.0.1", "::1", "localhost"}
+        return hmac.compare_digest(
+            self.headers.get("X-Atlas-Key", "").encode("utf-8"),
+            token.encode("utf-8"),
+        )
+
     def do_GET(self) -> None:
+        if not self._local_network_client():
+            self._send_json({"error": "Acesso fora da rede local"}, status=403)
+            return
         path = urllib.parse.urlparse(self.path).path
+        if not self._authorized():
+            self._send_json({"error": "Não autorizado"}, status=401)
+            return
         if path in ("/", "/index.html"):
             self.send_response(200)
             self.send_header("Content-Type", "text/html; charset=utf-8")
@@ -504,8 +541,28 @@ class GameWeaveHandler(BaseHTTPRequestHandler):
         self._send_json({"error": "Rota não encontrada"}, status=404)
 
     def do_POST(self) -> None:
-        length = int(self.headers.get("Content-Length", "0") or "0")
-        body = json.loads(self.rfile.read(length).decode("utf-8")) if length > 0 else {}
+        if not self._local_network_client():
+            self._send_json({"error": "Acesso fora da rede local"}, status=403)
+            return
+        if not self._authorized():
+            self._send_json({"error": "Não autorizado"}, status=401)
+            return
+        try:
+            length = int(self.headers.get("Content-Length", "0") or "0")
+        except ValueError:
+            self._send_json({"error": "Content-Length inválido"}, status=400)
+            return
+        if length < 0 or length > 1_048_576:
+            self._send_json({"error": "Payload excede o limite"}, status=413)
+            return
+        try:
+            body = json.loads(self.rfile.read(length).decode("utf-8")) if length > 0 else {}
+        except (UnicodeDecodeError, json.JSONDecodeError):
+            self._send_json({"error": "JSON inválido"}, status=400)
+            return
+        if not isinstance(body, dict):
+            self._send_json({"error": "O corpo deve ser um objeto JSON"}, status=400)
+            return
         if self.path == "/api/game/event":
             self._send_json(ENGINE.game_bridge.process_event(str(body.get("text", "")), src_lang=str(body.get("src_lang", "auto")), channel=str(body.get("channel", "dialogue"))))
             return
@@ -528,7 +585,15 @@ class GameWeaveHandler(BaseHTTPRequestHandler):
         self._send_json({"error": "Rota POST desconhecida"}, status=404)
 
 
-def run_server(host: str = "0.0.0.0", port: int = 8080) -> None:
+def run_server(host: str = "127.0.0.1", port: int = 8080) -> None:
+    access_token = os.getenv("ATLAS_ACCESS_TOKEN", "")
+    if host not in {"127.0.0.1", "::1", "localhost"} and (
+        len(access_token) < 24 or not access_token.isascii()
+    ):
+        raise SystemExit(
+            "ATLAS_ACCESS_TOKEN precisa ter ao menos 24 caracteres "
+            "para expor a interface fora do loopback"
+        )
     start_udp_discovery(http_port=port, udp_port=8766)
     ThreadingHTTPServer.allow_reuse_address = True
     srv = ThreadingHTTPServer((host, port), GameWeaveHandler)
@@ -544,7 +609,7 @@ def run_server(host: str = "0.0.0.0", port: int = 8080) -> None:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Aether-AtlasFlame v26.0 EVO-LOOP")
     parser.add_argument("--serve", action="store_true")
-    parser.add_argument("--host", default="0.0.0.0")
+    parser.add_argument("--host", default="127.0.0.1")
     parser.add_argument("--port", type=int, default=8080)
     parser.add_argument("--diagnose", action="store_true")
     parser.add_argument("--export-tv-project", default="", help="Extrai a estrutura completa de projeto-traducao/ para a pasta indicada")
