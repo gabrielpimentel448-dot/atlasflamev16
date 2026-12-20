@@ -56,13 +56,6 @@ class MainActivity : Activity() {
                     inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_VARIATION_PASSWORD
                     setText(defaultValue.orEmpty())
                 }
-
-                private fun isTrustedUiOrigin(uri: Uri): Boolean {
-                    val trusted = allowedUiOrigin ?: return false
-                    return uri.scheme == trusted.scheme &&
-                        uri.host == trusted.host &&
-                        uri.port == trusted.port
-                }
                 AlertDialog.Builder(this@MainActivity)
                     .setTitle("Atlas Flame")
                     .setMessage(message)
@@ -82,6 +75,13 @@ class MainActivity : Activity() {
         } else {
             promptForAccessToken(savedUrl)
         }
+    }
+
+    private fun isTrustedUiOrigin(uri: Uri): Boolean {
+        val trusted = allowedUiOrigin ?: return false
+        return uri.scheme == trusted.scheme &&
+            uri.host == trusted.host &&
+            uri.port == trusted.port
     }
 
     private fun promptForServerUrl() {
