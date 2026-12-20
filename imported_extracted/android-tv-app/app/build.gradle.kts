@@ -7,16 +7,20 @@ android {
     namespace = "com.atlasflame.tv"
     compileSdk = 35
 
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+
+    kotlinOptions {
+        jvmTarget = "17"
+    }
+
     defaultConfig {
         applicationId = "com.atlasflame.tv"
         minSdk = 26
         targetSdk = 34
         versionCode = 26
         versionName = "26.0"
-    }
-
-    sourceSets.getByName("main") {
-        manifest.srcFile("../AndroidManifest.xml")
-        java.setSrcDirs(listOf(".."))
     }
 }
