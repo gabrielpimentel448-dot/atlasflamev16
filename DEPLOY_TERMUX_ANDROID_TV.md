@@ -50,14 +50,30 @@ port-forwarding. Use HTTPS if the network is not trusted.
 
 ## Android TV
 
-Build the standalone Android project from `imported_extracted/android-tv-app`
-with JDK 17, Android SDK 35, and Gradle 8.7 or newer:
+The release APK is built and signed by the `Build Android TV APK` GitHub Actions
+workflow. Before running it, add these repository Actions secrets under
+**Settings → Secrets and variables → Actions**:
+
+- `ANDROID_RELEASE_KEYSTORE_BASE64`: Base64-encoded release keystore.
+- `ANDROID_RELEASE_STORE_PASSWORD`: keystore password.
+- `ANDROID_RELEASE_KEY_ALIAS`: signing key alias.
+- `ANDROID_RELEASE_KEY_PASSWORD`: signing key password.
+
+Run the workflow manually to create a downloadable release artifact. To publish
+a GitHub Release, push a version tag such as `v26.0.1`; the workflow attaches
+the signed APK automatically. Keep the keystore and passwords backed up
+securely: all future APK updates must use the same signing key.
+
+The release uses version code `27` and version name `26.0.1`, is non-debuggable,
+and enables R8 code shrinking and resource shrinking. The debug build variant is
+disabled; only signed release APKs are generated. The app currently has no
+reflection or JNI use requiring custom ProGuard keep rules.
+
+Install the published release APK on a paired TV with:
 
 ```sh
-cd imported_extracted/android-tv-app
-gradle --no-daemon assembleDebug
 adb connect 192.168.15.42:5555
-adb -s 192.168.15.42:5555 install -r app/build/outputs/apk/debug/app-debug.apk
+adb -s 192.168.15.42:5555 install -r app-release.apk
 ```
 
 At first launch, enter `http://<TERMUX_LAN_IP>:8080/`. The v26 page calls
@@ -71,4 +87,13 @@ The UDP code currently present in the v26 Python app only handles discovery
 messages, not these control commands. A compatible receiver on the TV is
 required before UDP can be considered a working control fallback; ADB remains
 the verified command path. Keep the two devices on a trusted LAN and do not
-forward ports `8080` or `8787` to the public internet.
+forward ports `8080`, `8787`, or `8768` to the public internet.
+
+## Audio and subtitle package
+
+The additional audio/ASR/subtitle modules and layered dashboard are documented
+in [`README_AUDIO_SUBTITLES.md`](README_AUDIO_SUBTITLES.md). The optional TV
+booster listens on loopback at port `8768` by default; to access it from the TV,
+bind it to `0.0.0.0` only with the same `ATLAS_ACCESS_TOKEN` and exact
+`ATLAS_ALLOWED_ORIGIN` used by the UI. See [`deploy/README.md`](deploy/README.md)
+for ASR backend setup and the limits around TV audio capture.

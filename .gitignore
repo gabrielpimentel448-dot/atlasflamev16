@@ -6,9 +6,20 @@
 *.sqlite3-shm
 *.sqlite-wal
 *.sqlite-shm
+*.sqlite
+*.sqlite3
+*.db
 *.tar.gz
+*.apk
+*.aab
+*.jks
+*.keystore
+models/
+*.gguf
 __pycache__/
 *.pyc
+**/.gradle/
+**/build/
 .DS_Store
 
 .env

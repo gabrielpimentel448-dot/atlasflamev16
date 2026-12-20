@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>Atlas Flame AI v16 — Painel Android TV</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      --panel: rgba(8, 22, 48, .92);
+      --cyan: #38bdf8;
+      --blue: #0284c7;
+      --text: #f8fafc;
+      --muted: #94a3b8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 20px;
+      background: radial-gradient(circle at 50% 0, #0b2447, #030712 55%, #010308);
+      color: var(--text);
+      font: 18px/1.45 "Segoe UI", Roboto, sans-serif;
+    }
+    .wrap { max-width: 960px; margin: auto; }
+    .logo { display: block; width: min(100%, 700px); margin: 0 auto 20px; border-radius: 18px; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 14px; }
+    .card {
+      padding: 18px;
+      border: 1px solid rgba(56, 189, 248, .7);
+      border-radius: 16px;
+      background: var(--panel);
+      box-shadow: 0 0 18px rgba(14, 165, 233, .2);
+    }
+    h2 { margin: 0 0 8px; color: #bae6fd; font-size: 1rem; letter-spacing: 1px; }
+    p { min-height: 3.2em; margin: 0 0 14px; color: var(--muted); font-size: .9rem; }
+    button {
+      width: 100%; padding: 12px; border: 0; border-radius: 10px;
+      background: linear-gradient(90deg, var(--blue), var(--cyan));
+      color: #020617; font: inherit; font-weight: 800; cursor: pointer;
+    }
+    button:focus-visible { outline: 3px solid white; outline-offset: 3px; }
+    pre { min-height: 3em; padding: 14px; border: 1px solid #164e63; border-radius: 12px; overflow: auto; color: #7dd3fc; }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <img class="logo" src="atlas_flame_logo_layered.svg" alt="Atlas Flame AI">
+    <section class="grid" aria-label="Controles do Atlas Flame">
+      <article class="card">
+        <h2>Som e reconhecimento de fala</h2>
+        <p>VAD acústico e ASR local ou remoto, quando um backend estiver configurado.</p>
+        <button onclick="request('/status')">Verificar booster</button>
+      </article>
+      <article class="card">
+        <h2>Legendas automatizadas</h2>
+        <p>Quebra em até duas linhas, controle de duração e exportação SRT, VTT e ASS.</p>
+        <button onclick="request('/boost', {text: 'Atlas Flame: legendas ativas.', src_lang: 'pt', package: ''})">Testar legenda</button>
+      </article>
+      <article class="card">
+        <h2>Android TV</h2>
+        <p>Ativa as preferências de legendas de acessibilidade da TV por ADB.</p>
+        <button onclick="request('/tv/native/enable', {locale: 'pt-BR'})">Ativar preferências de legenda</button>
+      </article>
+    </section>
+    <pre id="out" role="status" aria-live="polite">Pronto. Booster local esperado em http://&lt;IP-TERMUX&gt;:8768</pre>
+  </main>
+  <script>
+    const output = document.getElementById("out");
+    const apiBase = `${location.protocol}//${location.hostname}:8768`;
+    async function request(path, payload) {
+      output.textContent = "Conectando…";
+      try {
+        const response = await fetch(`${apiBase}${path}`, {
+          method: payload ? "POST" : "GET",
+          headers: {
+            "X-Atlas-Key": window.__atlasAccessToken || "",
+            ...(payload ? {"Content-Type": "application/json"} : {})
+          },
+          ...(payload ? {body: JSON.stringify(payload)} : {})
+        });
+        const body = await response.json();
+        output.textContent = JSON.stringify(body, null, 2);
+        if (!response.ok) output.textContent = `HTTP ${response.status}\n${output.textContent}`;
+      } catch (error) {
+        output.textContent = `Falha ao conectar ao booster na porta 8768: ${error}`;
+      }
+    }
+  </script>
+</body>
+</html>
