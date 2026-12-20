@@ -12,5 +12,8 @@ __pycache__/
 .DS_Store
 
 .env
+.env.*
+!.env.example
 secrets.env
+*.env
 *.local.json

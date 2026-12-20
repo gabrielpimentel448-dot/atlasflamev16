@@ -566,7 +566,7 @@
         position: document.getElementById('subPos').value,
       };
       try {
-        const res = await fetch('/api/subtitle/style', {
+        const res = await atlasFetch('/api/subtitle/style', {
           method: 'POST',
           headers: { 'Content-Type': 'application/json' },
           body: JSON.stringify(payload),
@@ -588,20 +588,56 @@
       btn.style.color = '#6ee7b7';
     }
 
+    let atlasAccessToken = null;
+
+    async function atlasFetch(url, options = {}) {
+      if (!atlasAccessToken) {
+        atlasAccessToken = window.__atlasAccessToken ||
+          window.prompt('Token de acesso do servidor Atlas (não é a chave do provedor):');
+      }
+      if (!atlasAccessToken) throw new Error('Token de acesso obrigatório.');
+      const response = await fetch(url, {
+        ...options,
+        headers: { ...(options.headers || {}), 'X-Atlas-Key': atlasAccessToken },
+      });
+      if (response.status === 401) {
+        atlasAccessToken = null;
+        throw new Error('Token inválido; tente novamente.');
+      }
+      return response;
+    }
+
     async function translateLive() {
-      const text = document.getElementById('liveInput').value;
-      const res = await fetch('/api/translate', {
-        method: 'POST',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ text, src_lang: 'auto', tgt_lang: 'pt-BR', mode: 'android_tv_live' }),
-      }).then(r => r.json());
-      document.getElementById('liveSample').textContent = res.translated_text;
-      historyLog.unshift(`[${new Date().toLocaleTimeString()}] ${res.detected_lang} → pt-BR: ${res.translated_text}`);
-      document.getElementById('histBox').textContent = historyLog.slice(0, 20).join('\n');
+      const text = document.getElementById('liveInput').value.trim();
+      if (!text) {
+        document.getElementById('liveSample').textContent = 'Digite um texto para traduzir.';
+        return;
+      }
+      try {
+        const apiUrl = `http://${window.location.hostname}:8787/v1/ia/traduzir`;
+        const response = await atlasFetch(apiUrl, {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/json',
+          },
+          body: JSON.stringify({ texto: text, idioma_alvo: 'pt-BR' }),
+        });
+        const result = await response.json();
+        if (response.status === 401) {
+          atlasAccessToken = null;
+          throw new Error('Token inválido; tente novamente.');
+        }
+        if (!response.ok) throw new Error(result.detail || 'Falha no servidor de tradução.');
+        document.getElementById('liveSample').textContent = result.traducao;
+        historyLog.unshift(`[${new Date().toLocaleTimeString()}] auto → pt-BR: ${result.traducao}`);
+        document.getElementById('histBox').textContent = historyLog.slice(0, 20).join('\n');
+      } catch (error) {
+        document.getElementById('liveSample').textContent = `Falha na tradução: ${error.message}`;
+      }
     }
 
     async function loadDiagnostics() {
-      const res = await fetch('/api/network/diagnostics').then(r => r.json());
+      const res = await atlasFetch('/api/network/diagnostics').then(r => r.json());
       document.getElementById('diagBox').textContent = JSON.stringify(res, null, 2);
     }
 
